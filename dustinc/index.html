@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0a0f2a">
+<title>먼지 주식회사 - 반짝 청소 방치형</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="cv"></canvas>
+
+  <section id="s-title" class="scr on">
+    <div class="logo">
+      <div class="l1">먼지</div>
+      <div class="l2">주식회사</div>
+      <div class="l3">반짝 청소 방치형</div>
+    </div>
+    <div class="tbtns">
+      <button id="b-start" class="btn xl">시작하기</button>
+      <button id="b-new" class="btn sm" style="display:none">새로 시작</button>
+      <button id="b-set" class="btn sm">설정</button>
+    </div>
+    <div class="foot">DevPark 프로토타입 · 광고 없음 · 오프라인 보상</div>
+  </section>
+
+  <section id="s-main" class="scr">
+    <div id="mleft">
+      <div id="mtop">
+        <div class="chip gem"><i class="gemico"></i><b id="mgem">0</b></div>
+        <div class="chip soap" id="msoapc"><i class="soapico"></i><b id="msoap">0</b></div>
+        <div class="chip dps"><small>초당</small><b id="mdps">0</b></div>
+        <button id="menub" class="sq">☰</button>
+      </div>
+      <div id="hero">
+        <div id="sidebtns">
+          <button id="mailb" class="ib"><img src="" alt="" id="mailimg"><span>우편</span><em id="mailn"></em></button>
+          <button id="evb" class="ib"><img src="" alt="" id="evimg"><span>이벤트</span><em id="evn"></em></button>
+        </div>
+      </div>
+    </div>
+    <div id="dock">
+      <div id="goRow">
+        <div id="zsel">
+          <button id="zprev" class="zb">◀</button>
+          <div class="zt"><b id="zval">구역 1</b><small id="zbest">최고 구역 1</small></div>
+          <button id="znext" class="zb">▶</button>
+        </div>
+        <button id="gobtn" class="go"><span class="gt">청소 출동!</span><small>제한시간 60초</small><i id="hint" class="hint">▼ 눌러서 시작</i></button>
+      </div>
+      <div id="panel">
+        <div id="p0" class="pg on"></div>
+        <div id="p1" class="pg"></div>
+        <div id="p2" class="pg"></div>
+        <div id="p3" class="pg"></div>
+      </div>
+      <div id="tabs"></div>
+    </div>
+  </section>
+
+  <section id="s-game" class="scr">
+    <div id="ghud">
+      <button id="gpause" class="sq">II</button>
+      <div class="gmid">
+        <div class="gline"><b id="hdep">구역 1</b><b id="htm">60초</b></div>
+        <div class="gbar"><div id="htf" class="tf"></div></div>
+        <div class="gline sm"><span id="hlvl">Lv.1</span><div class="xbar"><div id="hxf"></div></div></div>
+      </div>
+      <div class="chip soap" id="hsoap"><i class="soapico"></i><div class="hv"><b id="hsoapv">0</b><small id="hadd">+0</small></div></div>
+    </div>
+    <div id="hdps" class="hdps">초당 0</div>
+    <div id="gslots"></div>
+    <div id="perk"></div>
+  </section>
+
+  <section id="s-result" class="scr">
+    <div class="rcard">
+      <h2 id="rtitle">청소 완료!</h2>
+      <div id="rstats"></div>
+      <div class="rsub">보물 상자를 열어보세요</div>
+      <div id="chests"></div>
+      <div class="rbtns">
+        <button id="ropen" class="btn">모두 열기</button>
+        <button id="rback" class="btn xl" disabled>본부로</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="wipe"></div>
+  <div id="modal"><div class="card"><h3 id="mtitle"></h3><div id="mbody"></div><button id="mclose">닫기</button></div></div>
+</div>
+<script src="js/art.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/core.js"></script>
+<script src="js/scene.js"></script>
+<script>
+document.getElementById('mailimg').src=Art.icon('mail');
+document.getElementById('evimg').src=Art.icon('event');
+</script>
+<script src="js/ui.js"></script>
+</body>
+</html>
