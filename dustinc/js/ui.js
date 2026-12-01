@@ -341,11 +341,14 @@ UI.result=()=>{
   chestList=[];
   const newRec=R.depth>prevBest;
   rtitle.textContent=newRec?'신기록! 구역 '+R.depth:'퇴근 성공!';
-  if(R.rival){const win=R.depth>=R.rt;rtitle.textContent=win?'라이벌 승리!':'라이벌에게 패배';if(win){S.gem+=2;rtitle.textContent+=' 반짝+2';}}
+  if(R.rival){const win=R.depth>=R.rt;rtitle.textContent=win?'라이벌 승리!':'라이벌에게 패배';if(win){S.gem+=2;S.rw++;rtitle.textContent+=' 반짝+2';}}
   while(rstats.firstChild)rstats.removeChild(rstats.firstChild);
   [['처치한 먼지',R.kills],['최대 연쇄','x'+R.maxCombo],['도달 구역',R.depth],['획득 비누',fmt(R.soap)],['반짝 먼지',R.gbHit]].forEach(a=>{
-    const l=mk('div','rs',undefined,rstats);mk('span','',a[0],l);mk('b','',String(a[1]),l);
+    const l=mk('div','rs',undefined,rstats);mk('span','',a[0],l);const bv=mk('b','',String(a[1]),l);
+    const raw=typeof a[1]==='number'?a[1]:null;
+    if(raw!==null&&raw>0&&a[0]!=='획득 비누'){let st=0;const iv=setInterval(()=>{st++;bv.textContent=String(Math.round(raw*Math.min(1,st/18)));if(st>=18)clearInterval(iv);},40);}
   });
+  if(R.maxCombo>S.maxCombo)S.maxCombo=R.maxCombo;
   const n=3+(R.bossKills>0?1:0);
   for(let i=0;i<n;i++){
     const b=mk('button','chest',undefined,chestsEl);
@@ -386,6 +389,27 @@ const refreshTitle=()=>{
   $('b-start').textContent=sv?'이어하기':'시작하기';
   $('b-new').style.display=sv?'block':'none';
 };
+const streakCheck=()=>{
+  const k=dayKey();
+  if(S.lastDay===k)return;
+  const y=new Date();y.setDate(y.getDate()-1);
+  const yk=y.getFullYear()+'-'+y.getMonth()+'-'+y.getDate();
+  S.streak=S.lastDay===yk?S.streak+1:1;S.lastDay=k;
+  const g=Math.min(5,S.streak);S.gem+=g;S.soap+=200*S.streak;save();refreshMain();
+  openModal('출근 도장 '+S.streak+'일 연속!',b=>{
+    const row=mk('div','stamps',undefined,b);
+    for(let i=1;i<=7;i++)mk('div','stamp'+(i<=((S.streak-1)%7)+1?' on':''),String(i),row);
+    mk('div','box','오늘의 보상: 반짝 +'+g+', 비누 +'+fmt(200*S.streak),b);
+  });
+  Snd.sfx('chest');
+};
+const recModal=()=>{
+  openModal('내 기록',b=>{
+    [['최고 구역',S.best],['총 처치',fmt(S.kills)],['출동 횟수',S.runs],['최대 연쇄','x'+S.maxCombo],['라이벌 승리',S.rw],['출근 연속',S.streak+'일'],['대청소',S.resets]].forEach(a=>{
+      const l=mk('div','ml',undefined,b);mk('span','',a[0],l);mk('b','',String(a[1]),l);
+    });
+  });
+};
 const toMain=cont=>{
   Snd.startMusic();
   if(cont){const l=loadS();if(l){S=l;}}
@@ -393,6 +417,7 @@ const toMain=cont=>{
   Snd.st.sfx=S.sound!==false;Snd.st.music=S.music!==false;
   recalc();dayCheck();
   if(cont)offline();
+  setTimeout(streakCheck,cont?1500:0);
   save();
   go('main',()=>{
     refreshMain();
@@ -404,6 +429,7 @@ $('b-start').addEventListener('click',()=>{Snd.sfx('buy');go('mode');});
 $('m-back').addEventListener('click',()=>{Snd.sfx('tap');go('title',refreshTitle);});
 $('m-solo').addEventListener('click',()=>{setMode(false);Snd.sfx('buy');toMain(hasSave());});
 $('m-rival').addEventListener('click',()=>{setMode(true);Snd.sfx('buy');toMain(hasSave());});
+$('recb').addEventListener('click',recModal);
 $('modeb').addEventListener('click',()=>{setMode(!rivalOn);Snd.sfx('tap');refreshMain();});
 let armNew=false;
 $('b-new').addEventListener('click',()=>{

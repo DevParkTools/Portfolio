@@ -46,6 +46,7 @@
         <div id="sidebtns">
           <button id="mailb" class="ib"><img src="" alt="" id="mailimg"><span>우편</span><em id="mailn"></em></button>
           <button id="modeb" class="ib"><img src="" alt="" id="modeimg"><span id="modet">솔로</span></button>
+          <button id="recb" class="ib"><img src="" alt="" id="recimg"><span>기록</span></button>
           <button id="evb" class="ib"><img src="" alt="" id="evimg"><span>이벤트</span><em id="evn"></em></button>
         </div>
       </div>
@@ -111,6 +112,7 @@
 document.getElementById('mailimg').src=Ico.url('mail');
 document.getElementById('evimg').src=Ico.url('gift');
 document.getElementById('modeimg').src=Ico.url('swords');
+document.getElementById('recimg').src=Ico.url('trophy');
 document.getElementById('mbackimg').src=Ico.url('chevL');
 ['solo','rival','multi'].forEach(function(k){document.getElementById('mi-'+k).src=Ico.url({solo:'clock',rival:'swords',multi:'users'}[k]);});
 </script>

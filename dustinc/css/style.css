@@ -188,3 +188,18 @@ button:disabled{opacity:.45;cursor:default}
 .mcard em{margin-left:auto;font-style:normal;background:#ffd45e;color:#5a3a00;border-radius:999px;padding:5px 11px;font-size:13px;font-weight:800;white-space:nowrap}
 .hrival{position:absolute;left:50%;top:calc(env(safe-area-inset-top) + 112px);transform:translateX(-50%);display:none;background:rgba(10,16,40,.7);color:#ffd45e;padding:3px 12px;border-radius:12px;font-size:13px;font-weight:800;pointer-events:none;white-space:nowrap}
 .hrival.on{display:block}
+
+.stamps{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-bottom:8px}
+.stamp{aspect-ratio:1;border-radius:50%;border:3px dashed #5566a8;display:flex;align-items:center;justify-content:center;font-weight:800;color:#8fa0d8;font-size:15px}
+.stamp.on{border:3px solid #ff5a5a;color:#ff5a5a;background:rgba(255,90,90,.15);transform:rotate(-12deg);animation:stampin .45s both}
+@keyframes stampin{0%{transform:scale(2.4) rotate(-40deg);opacity:0}60%{transform:scale(.9) rotate(-12deg);opacity:1}100%{transform:scale(1) rotate(-12deg)}}
+.pg.on{animation:pgin .22s ease-out}
+@keyframes pgin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+button:active:not(:disabled){transform:translateY(2px) scale(.97)}
+.rs b{transition:color .2s}
+.mcard{transition:transform .15s}.mcard:not(:disabled):hover{transform:scale(1.015)}
+.row.flash,.buy.can{will-change:transform}
+#sidebtns{gap:5px;top:4px}
+.ib{width:50px;padding:3px 1px 2px;font-size:10px}
+.ib img{width:24px;height:24px}
+@media (max-height:700px){#sidebtns{flex-direction:row;flex-wrap:wrap;width:108px;justify-content:flex-end}}
