@@ -37,7 +37,7 @@ const modes=mk('div','modes',undefined,p0);
   b.addEventListener('click',()=>{S.buy=a[0];Snd.sfx('tap');refreshMain();});
   modeBtns.push([a[0],b]);
 });
-const rows=[];const SH=['세제','속도','분사구','광택','수금','연쇄'];
+const rows=[];const SH=['망치','속도','해머','급소','수당','연타'];
 DEFS.forEach((d,i)=>{
   const row=mk('div','row',undefined,p0);
   img(Ico.url(d.k),'ic',row);
@@ -107,7 +107,7 @@ const pbtn=mk('button','big',undefined,p3);
 let armPrestige=false;
 const pickTrait=id=>{S.traits[id]=(S.traits[id]||0)+1;S.pick=false;recalc();closeModal();refreshMain();save();Snd.sfx('level');};
 const traitModal=()=>{
-  openModal('대청소 특성 선택',b=>{
+  openModal('재건축 특성 선택',b=>{
     const pool=TR.slice();
     for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=pool[i];pool[i]=pool[j];pool[j]=t;}
     pool.slice(0,3).forEach(t=>{
@@ -144,7 +144,7 @@ const eventModal=()=>{
 };
 const menuModal=()=>{
   openModal('설정',b=>{
-    mk('div','box','자동으로 청소하는 로봇을 키우는 방치형입니다. 본부에서 업그레이드하고 [청소 출동]으로 60초 동안 먼지를 치우세요. 출동 중 화면 탭=직접 닦기, 반짝 먼지 탭=보너스. PC: 숫자 1~5 스킬, P 일시정지.',b);
+    mk('div','box','자동으로 망치질하는 로봇을 키우는 방치형입니다. 본부에서 업그레이드하고 [철거 시작]으로 60초 동안 블록를 치우세요. 작업 중 화면 탭=직접 부수기, 금빛 블록 탭=보너스. PC: 숫자 1~5 스킬, P 일시정지.',b);
     const sb=mk('button','mb',Snd.st.sfx?'효과음 켜짐':'효과음 꺼짐',b);
     sb.addEventListener('click',()=>{Snd.st.sfx=!Snd.st.sfx;S.sound=Snd.st.sfx;sb.textContent=Snd.st.sfx?'효과음 켜짐':'효과음 꺼짐';});
     const mb=mk('button','mb',Snd.st.music?'배경음 켜짐':'배경음 꺼짐',b);
@@ -158,7 +158,7 @@ const menuModal=()=>{
     });
   });
 };
-const tabN=['청소','연구','정령','대청소'],tabI=['sponge','bulb','paw','bucket'];
+const tabN=['철거','연구','인부','재건축'],tabI=['sponge','bulb','paw','bucket'];
 const pages=[p0,p1,p2,p3],tabBtns=[];
 let tab=0;
 tabN.forEach((n,i)=>{
@@ -173,7 +173,7 @@ $('znext').addEventListener('click',()=>{const a=zoneList(),i=Math.min(a.length-
 $('mailb').addEventListener('click',()=>{
   if(S.mail<=0){Snd.sfx('no');return;}
   S.soap+=S.mail;
-  openModal('우편함',b=>{mk('div','box','비누 '+fmt(S.mail)+'을 받았어요.',b);});
+  openModal('보급함',b=>{mk('div','box','자재 '+fmt(S.mail)+'을 받았어요.',b);});
   S.mail=0;Snd.sfx('chest');save();refreshMain();
 });
 $('evb').addEventListener('click',eventModal);
@@ -238,7 +238,7 @@ const refreshHud=()=>{
   setT(hdep,'구역 '+R.depth+(boss?' 보스':' '+R.cleared+'/5'));
   setT(hlvl,'Lv.'+R.lvl);
   const hr=$('hrival');
-  if(R.rival){const f=Math.min(1,R.t/R.dur),rd=Math.round(R.startDepth+(R.rt-R.startDepth)*Math.pow(f,.85));setT(hr,'김과장 '+rd+'F  vs  나 '+R.depth+'F');setC(hr,'hrival on');}else setC(hr,'hrival');
+  if(R.rival){const f=Math.min(1,R.t/R.dur),rd=Math.round(R.startDepth+(R.rt-R.startDepth)*Math.pow(f,.85));setT(hr,'김소장 '+rd+'F  vs  나 '+R.depth+'F');setC(hr,'hrival on');}else setC(hr,'hrival');
   const xw=Math.min(100,Math.round(R.xp/R.need*100))+'%';
   if(hxf._w!==xw){hxf._w=xw;hxf.style.width=xw;}
   setT(hdps,'초당 '+fmt(dps()));
@@ -261,7 +261,7 @@ const refreshMain=()=>{
   const cn=claimable(),en=$('evn');setT(en,cn>0?String(cn):'');en.style.display=cn>0?'block':'none';
   setT($('zval'),'구역 '+S.startZ);
   setT($('zbest'),'최고 구역 '+S.best);
-  setT($('gobtn').querySelector('small'),rivalOn?'라이벌 대결':'퇴근까지 60초');
+  setT($('gobtn').querySelector('small'),rivalOn?'라이벌 대결':'제한시간 60초');
   setC($('hint'),S.runs===0?'hint on':'hint');
   tabBtns.forEach((b,i)=>setC(b,i===tab?'on':''));
   pages.forEach((p,i)=>setC(p,'pg'+(i===tab?' on':'')));
@@ -275,7 +275,7 @@ const refreshMain=()=>{
     });
   }else if(tab===1){
     const tc=treeCost();
-    let msg='성장 트리 - 반짝 '+fmt(S.gem)+'개 보유. 대청소를 해도 유지돼요. 칸을 한 번 눌러 확인, 한 번 더 눌러 해금.';
+    let msg='성장 트리 - 반짝 '+fmt(S.gem)+'개 보유. 재건축를 해도 유지돼요. 칸을 한 번 눌러 확인, 한 번 더 눌러 해금.';
     if(sel>=0){
       const st=treeOwn(sel)?'해금됨':treeAvail(sel)?'해금 가능 (반짝 '+tc+')':'인접한 칸을 먼저 해금하세요';
       msg+='\n선택: '+TD[TT[sel%8]]+' / '+st;
@@ -284,7 +284,7 @@ const refreshMain=()=>{
     for(let i=0;i<TN;i++)setC(nodes[i],'nd'+(treeOwn(i)?' own':treeAvail(i)?' avail':'')+(i===sel?' sel':''));
   }else if(tab===2){
     const sc=sumCost();
-    setT(sbox,'정령 편성 '+S.eq.length+'/3. 같은 정령을 또 뽑으면 카드가 쌓여 효과가 커져요. 소환은 비누로 합니다.');
+    setT(sbox,'정령 편성 '+S.eq.length+'/3. 같은 정령을 또 뽑으면 카드가 쌓여 효과가 커져요. 소환은 자재로 합니다.');
     setT(sbtn1,'소환 x1  ('+fmt(sc)+')');
     setT(sbtn10,'소환 x10  (약 '+fmt(sc*(Math.pow(1.12,10)-1)/.12)+')');
     setD(sbtn1,S.soap<sc);setD(sbtn10,S.soap<sc);
@@ -298,12 +298,12 @@ const refreshMain=()=>{
     });
   }else{
     const g=sparkleGain();
-    setT(pinfo,'대청소(환생): 최고 구역 15부터 가능. 지금 하면 반짝 +'+g+' (누적 '+S.sparkle+', 최고 구역 '+S.best+'). 누적 반짝 1개당 위력 +25%, 대청소 때마다 특성 1개를 고릅니다.');
+    setT(pinfo,'재건축(환생): 최고 구역 15부터 가능. 지금 하면 반짝 +'+g+' (누적 '+S.sparkle+', 최고 구역 '+S.best+'). 누적 반짝 1개당 위력 +25%, 재건축 때마다 특성 1개를 고릅니다.');
     let tt='획득한 특성:',any=false;
     for(const t of TR){if(S.traits[t.id]){tt+='\n'+t.name+' x'+S.traits[t.id]+' ('+t.desc+')';any=true;}}
     if(!any)tt+=' 없음';
     setT(ptr,tt);setD(pbtn,g<1);
-    setT(pbtn,armPrestige?'한 번 더 누르면 대청소 실행':'대청소 하기');
+    setT(pbtn,armPrestige?'한 번 더 누르면 재건축 실행':'재건축 하기');
   }
 };
 UI.tick=()=>{
@@ -327,7 +327,7 @@ const openChest=(i)=>{
   Snd.sfx('chest');
   c.el.classList.add('open');
   while(c.el.firstChild)c.el.removeChild(c.el.firstChild);
-  if(rw.t==='soap'){img(Art.icon('gold'),'cic',c.el);mk('b','','비누 '+fmt(rw.v),c.el);}
+  if(rw.t==='soap'){img(Art.icon('gold'),'cic',c.el);mk('b','','자재 '+fmt(rw.v),c.el);}
   else if(rw.t==='gem'){gemIco(c.el).classList.add('lg');mk('b','','반짝 +'+rw.v,c.el);}
   else{img(Art.spiritURL(rw.id),'cic',c.el);const s=SPI.filter(x=>x.id===rw.id)[0];mk('b','',s.name+' 카드',c.el);}
   flash(.25,'255,240,200');
@@ -340,13 +340,13 @@ UI.result=()=>{
   while(chestsEl.firstChild)chestsEl.removeChild(chestsEl.firstChild);
   chestList=[];
   const newRec=R.depth>prevBest;
-  rtitle.textContent=newRec?'신기록! 구역 '+R.depth:'퇴근 성공!';
+  rtitle.textContent=newRec?'신기록! 구역 '+R.depth:'철거 완료!';
   if(R.rival){const win=R.depth>=R.rt;rtitle.textContent=win?'라이벌 승리!':'라이벌에게 패배';if(win){S.gem+=2;S.rw++;rtitle.textContent+=' 반짝+2';}}
   while(rstats.firstChild)rstats.removeChild(rstats.firstChild);
-  [['처치한 먼지',R.kills],['최대 연쇄','x'+R.maxCombo],['도달 구역',R.depth],['획득 비누',fmt(R.soap)],['반짝 먼지',R.gbHit]].forEach(a=>{
+  [['부순 블록',R.kills],['최대 연쇄','x'+R.maxCombo],['도달 구역',R.depth],['획득 자재',fmt(R.soap)],['금빛 블록',R.gbHit]].forEach(a=>{
     const l=mk('div','rs',undefined,rstats);mk('span','',a[0],l);const bv=mk('b','',String(a[1]),l);
     const raw=typeof a[1]==='number'?a[1]:null;
-    if(raw!==null&&raw>0&&a[0]!=='획득 비누'){let st=0;const iv=setInterval(()=>{st++;bv.textContent=String(Math.round(raw*Math.min(1,st/18)));if(st>=18)clearInterval(iv);},40);}
+    if(raw!==null&&raw>0&&a[0]!=='획득 자재'){let st=0;const iv=setInterval(()=>{st++;bv.textContent=String(Math.round(raw*Math.min(1,st/18)));if(st>=18)clearInterval(iv);},40);}
   });
   if(R.maxCombo>S.maxCombo)S.maxCombo=R.maxCombo;
   const n=3+(R.bossKills>0?1:0);
@@ -372,7 +372,7 @@ const offline=()=>{
   if(!(gain>0))return;
   S.mail+=gain;
   const h=Math.floor(el/3600),m=Math.floor(el%3600/60);
-  setTimeout(()=>openModal('우편함 도착',b=>{mk('div','box','자리를 비운 '+(h?h+'시간 ':'')+m+'분 동안 로봇이 청소했어요. 우편함에서 비누 '+fmt(gain)+'을 받을 수 있어요.',b);}),900);
+  setTimeout(()=>openModal('보급함 도착',b=>{mk('div','box','자리를 비운 '+(h?h+'시간 ':'')+m+'분 동안 로봇이 철거했어요. 보급함에서 자재 '+fmt(gain)+'을 받을 수 있어요.',b);}),900);
 };
 const beginRun=()=>{
   Snd.startMusic();
@@ -396,16 +396,16 @@ const streakCheck=()=>{
   const yk=y.getFullYear()+'-'+y.getMonth()+'-'+y.getDate();
   S.streak=S.lastDay===yk?S.streak+1:1;S.lastDay=k;
   const g=Math.min(5,S.streak);S.gem+=g;S.soap+=200*S.streak;save();refreshMain();
-  openModal('출근 도장 '+S.streak+'일 연속!',b=>{
+  openModal('작업 일지 '+S.streak+'일 연속!',b=>{
     const row=mk('div','stamps',undefined,b);
     for(let i=1;i<=7;i++)mk('div','stamp'+(i<=((S.streak-1)%7)+1?' on':''),String(i),row);
-    mk('div','box','오늘의 보상: 반짝 +'+g+', 비누 +'+fmt(200*S.streak),b);
+    mk('div','box','오늘의 보상: 반짝 +'+g+', 자재 +'+fmt(200*S.streak),b);
   });
   Snd.sfx('chest');
 };
 const recModal=()=>{
   openModal('내 기록',b=>{
-    [['최고 구역',S.best],['총 처치',fmt(S.kills)],['출동 횟수',S.runs],['최대 연쇄','x'+S.maxCombo],['라이벌 승리',S.rw],['출근 연속',S.streak+'일'],['대청소',S.resets]].forEach(a=>{
+    [['최고 구역',S.best],['총 처치',fmt(S.kills)],['작업 횟수',S.runs],['최대 연쇄','x'+S.maxCombo],['라이벌 승리',S.rw],['작업 연속',S.streak+'일'],['재건축',S.resets]].forEach(a=>{
       const l=mk('div','ml',undefined,b);mk('span','',a[0],l);mk('b','',String(a[1]),l);
     });
   });
@@ -451,15 +451,15 @@ const shareCard=()=>{
   const bg=g.createLinearGradient(0,0,720,720);bg.addColorStop(0,'#ff9a4d');bg.addColorStop(.6,'#ff4d6d');bg.addColorStop(1,'#7a3cff');
   g.fillStyle=bg;g.fillRect(0,0,720,720);
   g.fillStyle='rgba(255,255,255,.12)';for(let i=0;i<14;i++){g.beginPath();g.arc((i*97)%720,(i*181)%720,18+(i%4)*10,0,6.283);g.fill();}
-  g.textAlign='center';g.fillStyle='#fff';g.font='700 34px sans-serif';g.fillText('먼지 주식회사 · 오늘의 퇴근 인증',360,70);
+  g.textAlign='center';g.fillStyle='#fff';g.font='700 34px sans-serif';g.fillText('철거 주식회사 · 오늘의 철거 인증',360,70);
   const q=g.createRadialGradient(320,250,10,360,300,150);q.addColorStop(0,'#d9fbff');q.addColorStop(.5,'#7fe8ff');q.addColorStop(1,'#2a9bc4');
   g.fillStyle=q;g.strokeStyle='#1b6a8a';g.lineWidth=8;g.beginPath();g.arc(360,300,150,0,6.283);g.fill();g.stroke();
   g.fillStyle='#fff';[[310,290],[410,290]].forEach(e=>{g.beginPath();g.arc(e[0],e[1],30,0,6.283);g.fill();});
   g.fillStyle='#1a2350';[[316,294],[416,294]].forEach(e=>{g.beginPath();g.arc(e[0],e[1],15,0,6.283);g.fill();});
   g.strokeStyle='#1a2350';g.lineWidth=9;g.lineCap='round';g.beginPath();g.moveTo(320,350);g.quadraticCurveTo(360,390,400,350);g.stroke();
   g.fillStyle='#fff';g.font='700 92px sans-serif';g.fillText('구역 '+R.depth,360,520);
-  g.font='700 38px sans-serif';g.fillText('먼지 '+R.kills+'마리 · 최대 연쇄 x'+R.maxCombo,360,580);
-  g.font='700 34px sans-serif';g.fillStyle='#ffe27a';g.fillText('나는 60초 만에 퇴근했다. 너는?',360,660);
+  g.font='700 38px sans-serif';g.fillText('블록 '+R.kills+'개 · 최대 연쇄 x'+R.maxCombo,360,580);
+  g.font='700 34px sans-serif';g.fillStyle='#ffe27a';g.fillText('나는 60초 만에 이만큼 부쉈다. 너는?',360,660);
   return c;
 };
 $('rshare').addEventListener('click',()=>{
@@ -467,7 +467,7 @@ $('rshare').addEventListener('click',()=>{
   shareCard().toBlob(b=>{
     if(!b)return;
     const f=new File([b],'dustinc.png',{type:'image/png'});
-    if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'먼지 주식회사'}).catch(()=>{});return;}
+    if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'철거 주식회사'}).catch(()=>{});return;}
     const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='dustinc.png';document.body.appendChild(a);a.click();document.body.removeChild(a);
   });
 });

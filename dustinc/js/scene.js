@@ -8,7 +8,7 @@ let rivalOn=false,wl=null,inChain=false;
 let happyT=0,combo=0,comboT=0,skCd={},coinTX=40,coinTY=30,coinN=0,inExp=false,bannerT=0,bannerS='';
 const rnd=(a,b)=>a+Math.random()*(b-a);
 const zoneOf=d=>Math.floor((d-1)/10)%4;
-const BN=['먼지 대장','곰팡이 왕','진드기 군주','얼룩 마왕'];
+const BN=['벽돌 대장','콘크리트 왕','유리 군주','강철 마왕'];
 const updHero=()=>{
   const e=document.getElementById('hero');
   if(e){const r=e.getBoundingClientRect();if(r.width>0)heroR={x:r.left,y:r.top,w:r.width,h:r.height};}
@@ -131,7 +131,7 @@ const pickPerk=p=>{
   Snd.sfx('buy');
   if(R.xp>=R.need)levelUp();
 };
-const SAY=['월요일 또 왔어?','회의 잡았어요','퇴근 5분 전 보고','확인 부탁드려요','ㅇㅋ? 수정요','야근 가자~','급한 건데요','참조에 넣었어요'];
+const SAY=['여기 철거 구역입니다','안전모 쓰셨죠?','난 아직 멀쩡해!','벽 두께 30cm','철근 박혀있음','허가 받았어요?','공사 중 소음 주의','부수지 마세요!'];
 const cityL=(()=>{
   const cache={};
   const mk=(w,h,seed,col,wc)=>{
