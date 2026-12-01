@@ -197,6 +197,21 @@ display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overf
 .game.playable { position: relative; }
 .play-badge { display: inline-block; white-space: nowrap; margin-top: auto; padding: 2px 6px; border-radius: 999px; background: #16a34a; color: #fff; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.01em; }
 .pill { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 0.66rem; font-weight: 700; }
+.gp-sec { margin: 4px 0 12px; padding: 14px 14px 12px; border-radius: 16px; background: linear-gradient(120deg, #0f9d58, #22c55e); color: #fff; }
+.gp-sec h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 800; color: #fff; }
+.gp-sec p { margin: 0; font-size: 0.78rem; opacity: 0.92; line-height: 1.45; }
+.games.featured { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+.game.gp { padding: 18px 10px 12px; gap: 8px; border: 2px solid #16a34a; background: linear-gradient(rgba(22, 163, 74, 0.13), rgba(22, 163, 74, 0.02)), var(--card); }
+.game.gp img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); }
+.game.gp strong { font-size: 0.88rem; min-height: 2.6em; }
+.game.gp .gp-desc { font-size: 0.68rem; color: var(--sub); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; min-height: 4.2em; }
+.game.gp .play-badge.gp-badge { background: linear-gradient(120deg, #0f9d58, #22c55e); padding: 5px 12px; font-size: 0.72rem; }
+.games.featured .game.gp::after { content: "GOOGLE PLAY"; color: #0f9d58; background: none; -webkit-text-fill-color: #0f9d58; }
+.games.featured .game.gp, .games.featured .game.gp:hover { border: 2px solid #16a34a; background: linear-gradient(rgba(22, 163, 74, 0.13), rgba(22, 163, 74, 0.02)), var(--card); }
+.games.featured .game.gp.new, .games.featured .game.gp.hot { box-shadow: 0 0 0 1px #16a34a; }
+@media (min-width: 560px) { .games.featured { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .games.featured { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.sec-web { margin-top: 6px; }
 .more-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .more { display: block; padding: 11px 6px; border-radius: 12px; background: var(--chip); text-align: center; font-size: 0.82rem; font-weight: 700; }
 .tagline {
@@ -1834,6 +1849,11 @@ ko: {
 ui: {
 secGames: "🎮 게임",
 secUtils: "🧰 유틸리티",
+secPlay: "▶ 구글 플레이 출시작",
+secWeb: "🌐 웹에서 바로 플레이",
+hintPlay: "스토어에서 받아 즐기는 대표 게임이에요. 카드를 누르면 상세와 스토어 링크가 열려요",
+gpBadge: "구글 플레이 ▶",
+hookPlay: "구글 플레이 출시작 {n}개 보기",
 stats: [["45+", "스토어 출시"], ["100+", "크몽 의뢰"], ["4.9", "평점"], ["7년", "개발 경력"]],
 title: "박성현 | 게임 개발자",
 name: "박성현 | 게임 개발자",
@@ -1891,6 +1911,11 @@ en: {
 ui: {
 secGames: "🎮 Games",
 secUtils: "🧰 Utilities",
+secPlay: "▶ Released on Google Play",
+secWeb: "🌐 Play instantly on the web",
+hintPlay: "My main games, available on the store. Tap a card for details and store links",
+gpBadge: "Google Play ▶",
+hookPlay: "See {n} games on Google Play",
 stats: [["45+", "Releases"], ["100+", "Kmong orders"], ["4.9", "Rating"], ["7 yrs", "Experience"]],
 title: "Sunghyun Park | Game Developer",
 name: "Sunghyun Park | Game Developer",
@@ -2646,6 +2671,11 @@ ja: {
 ui: {
 secGames: "🎮 ゲーム",
 secUtils: "🧰 ユーティリティ",
+secPlay: "▶ Google Play配信作品",
+secWeb: "🌐 Webですぐ遊べる",
+hintPlay: "ストアで配信中の代表作です。カードをタップすると詳細とストアリンクが開きます",
+gpBadge: "Google Play ▶",
+hookPlay: "Google Play配信ゲーム{n}本を見る",
 stats: [["45+", "リリース"], ["100+", "Kmong依頼"], ["4.9", "評価"], ["7年", "開発経験"]],
 title: "パク・ソンヒョン | ゲーム開発者",
 name: "パク・ソンヒョン | ゲーム開発者",
@@ -3401,6 +3431,11 @@ zh: {
 ui: {
 secGames: "🎮 游戏",
 secUtils: "🧰 实用工具",
+secPlay: "▶ Google Play 上架作品",
+secWeb: "🌐 网页即点即玩",
+hintPlay: "商店中的主打游戏。点击卡片查看详情和商店链接",
+gpBadge: "Google Play ▶",
+hookPlay: "查看 {n} 款 Google Play 游戏",
 stats: [["45+", "上架项目"], ["100+", "Kmong委托"], ["4.9", "评分"], ["7年", "开发经验"]],
 title: "朴成贤 | 游戏开发者",
 name: "朴成贤 | 游戏开发者",
@@ -4332,14 +4367,14 @@ const hook = hookOld.cloneNode(false);
 hook.hidden = false;
 hookOld.replaceWith(hook);
 let playable = 0;
-for (let i = 0; i < D.works.length; i++) if (D.works[i].url && D.works[i].kind !== "util") playable++;
+for (let i = 0; i < D.works.length; i++) if (isGP(D.works[i])) playable++;
 if (playable) {
-hook.textContent = fmt(U.hook, { n: playable });
+hook.textContent = fmt(U.hookPlay, { n: playable });
 hook.appendChild(el("span", null, "▶"));
 hook.addEventListener("click", function () {
-const chip = document.querySelector('#panel-works .chip[data-cat="바로 플레이"]');
-if (chip) chip.click();
-document.getElementById("tabs").scrollIntoView({ behavior: "smooth", block: "start" });
+const sec = document.getElementById("gpSection");
+if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+else document.getElementById("tabs").scrollIntoView({ behavior: "smooth", block: "start" });
 });
 } else {
 hook.hidden = true;
@@ -4626,7 +4661,7 @@ dlg.appendChild(stores);
 dlg.showModal();
 }
 
-const CATS = ["전체", "바로 플레이", "구글 플레이", "액션", "RPG·전략", "퍼즐·캐주얼"];
+const CATS = ["전체", "바로 플레이", "액션", "RPG·전략", "퍼즐·캐주얼"];
 const GENRE_RULES = [
 ["액션", /액션|AOS|서바이버|아케이드|플랫포머|대전|슈팅/],
 ["RPG·전략", /RPG|전략|모험|시뮬레이션|방치형|카드|보드게임/],
@@ -4647,6 +4682,12 @@ if (GENRE_RULES[i][0] === cat) return GENRE_RULES[i][1].test(w.genre);
 return false;
 }
 
+function isGP(w) {
+if (!w.stores) return false;
+for (let i = 0; i < w.stores.length; i++) if (/play\.google\.com/.test(w.stores[i].url)) return true;
+return false;
+}
+
 function buildGame(i) {
 const w = D.works[i];
 const direct = w.url && !w.stores;
@@ -4655,10 +4696,15 @@ const b = el("button", "game p-" + plat);
 b.type = "button";
 b.dataset.index = i;
 b.setAttribute("aria-label", direct ? fmt(U.playAria, { n: w.name }) : fmt(U.detail, { n: w.name }));
-b.appendChild(img(w.icon, null, w.name, 52, 52, BOX_FALLBACK));
+const gp = isGP(w);
+b.appendChild(img(w.icon, null, w.name, gp ? 76 : 52, gp ? 76 : 52, BOX_FALLBACK));
 b.appendChild(el("strong", null, w.name));
 b.appendChild(el("span", "pill", w.genre));
-if (w.url) {
+if (gp) {
+b.classList.add("gp");
+b.appendChild(el("span", "gp-desc", w.desc));
+b.appendChild(el("span", "play-badge gp-badge", U.gpBadge));
+} else if (w.url) {
 b.classList.add("playable");
 b.appendChild(el("span", "play-badge", U.playBadge));
 }
@@ -4672,9 +4718,17 @@ return b;
 
 function buildWorks() {
 const wrap = el("div");
-wrap.appendChild(el("p", "hint", U.hintWorks));
 const utilSlot = el("div");
-wrap.appendChild(el("h3", "sec-head", U.secGames));
+const gpBox = el("div", "gp-sec");
+gpBox.id = "gpSection";
+gpBox.appendChild(el("h3", null, U.secPlay));
+gpBox.appendChild(el("p", null, U.hintPlay));
+wrap.appendChild(gpBox);
+const gpGrid = el("div", "games featured");
+wrap.appendChild(gpGrid);
+const webHead = el("h3", "sec-head sec-web", U.secWeb);
+wrap.appendChild(webHead);
+wrap.appendChild(el("p", "hint", U.hintWorks));
 
 const chips = el("div", "chips");
 chips.setAttribute("role", "group");
@@ -4700,6 +4754,8 @@ games.push(g);
 if (D.works[i].kind === "util") {
 utilGrid.appendChild(g);
 utilCount++;
+} else if (isGP(D.works[i])) {
+gpGrid.appendChild(g);
 } else {
 grid.appendChild(g);
 }
@@ -4721,7 +4777,7 @@ const cat = c.dataset.cat;
 for (let i = 0; i < chipBtns.length; i++) chipBtns[i].setAttribute("aria-pressed", chipBtns[i] === c ? "true" : "false");
 let shown = 0;
 for (let i = 0; i < games.length; i++) {
-if (BASE.works[i].kind === "util") continue;
+if (BASE.works[i].kind === "util" || isGP(BASE.works[i])) continue;
 const ok = workMatches(BASE.works[i], cat);
 games[i].hidden = !ok;
 if (ok) shown++;
