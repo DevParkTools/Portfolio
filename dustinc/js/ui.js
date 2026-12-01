@@ -4,7 +4,7 @@ const setT=(e,v)=>{if(e._v!==v){e._v=v;e.textContent=v;}};
 const setC=(e,v)=>{if(e._c!==v){e._c=v;e.className=v;}};
 const setD=(e,v)=>{if(e._d!==v){e._d=v;e.disabled=v;}};
 const img=(src,cls,par)=>{const e=document.createElement('img');e.src=src;e.className=cls||'';e.draggable=false;if(par)par.appendChild(e);return e;};
-const scrs={title:$('s-title'),main:$('s-main'),game:$('s-game'),result:$('s-result')};
+const scrs={title:$('s-title'),mode:$('s-mode'),main:$('s-main'),game:$('s-game'),result:$('s-result')};
 const wipe=$('wipe');
 const go=(name,cb)=>{
   wipe.className='in';
@@ -237,6 +237,8 @@ const refreshHud=()=>{
   const boss=R.depth%10===0;
   setT(hdep,'구역 '+R.depth+(boss?' 보스':' '+R.cleared+'/5'));
   setT(hlvl,'Lv.'+R.lvl);
+  const hr=$('hrival');
+  if(R.rival){const f=Math.min(1,R.t/R.dur),rd=Math.round(R.startDepth+(R.rt-R.startDepth)*Math.pow(f,.85));setT(hr,'김과장 '+rd+'F  vs  나 '+R.depth+'F');setC(hr,'hrival on');}else setC(hr,'hrival');
   const xw=Math.min(100,Math.round(R.xp/R.need*100))+'%';
   if(hxf._w!==xw){hxf._w=xw;hxf.style.width=xw;}
   setT(hdps,'초당 '+fmt(dps()));
@@ -259,6 +261,7 @@ const refreshMain=()=>{
   const cn=claimable(),en=$('evn');setT(en,cn>0?String(cn):'');en.style.display=cn>0?'block':'none';
   setT($('zval'),'구역 '+S.startZ);
   setT($('zbest'),'최고 구역 '+S.best);
+  setT($('gobtn').querySelector('small'),rivalOn?'라이벌 대결':'퇴근까지 60초');
   setC($('hint'),S.runs===0?'hint on':'hint');
   tabBtns.forEach((b,i)=>setC(b,i===tab?'on':''));
   pages.forEach((p,i)=>setC(p,'pg'+(i===tab?' on':'')));
@@ -337,7 +340,8 @@ UI.result=()=>{
   while(chestsEl.firstChild)chestsEl.removeChild(chestsEl.firstChild);
   chestList=[];
   const newRec=R.depth>prevBest;
-  rtitle.textContent=newRec?'신기록! 구역 '+R.depth:'청소 완료!';
+  rtitle.textContent=newRec?'신기록! 구역 '+R.depth:'퇴근 성공!';
+  if(R.rival){const win=R.depth>=R.rt;rtitle.textContent=win?'라이벌 승리!':'라이벌에게 패배';if(win){S.gem+=2;rtitle.textContent+=' 반짝+2';}}
   while(rstats.firstChild)rstats.removeChild(rstats.firstChild);
   [['처치한 먼지',R.kills],['최대 연쇄','x'+R.maxCombo],['도달 구역',R.depth],['획득 비누',fmt(R.soap)],['반짝 먼지',R.gbHit]].forEach(a=>{
     const l=mk('div','rs',undefined,rstats);mk('span','',a[0],l);mk('b','',String(a[1]),l);
@@ -395,7 +399,12 @@ const toMain=cont=>{
     if(S.pick)traitModal();
   });
 };
-$('b-start').addEventListener('click',()=>{Snd.sfx('buy');toMain(hasSave());});
+const setMode=r=>{rivalOn=r;setT($('modet'),r?'라이벌':'솔로');};
+$('b-start').addEventListener('click',()=>{Snd.sfx('buy');go('mode');});
+$('m-back').addEventListener('click',()=>{Snd.sfx('tap');go('title',refreshTitle);});
+$('m-solo').addEventListener('click',()=>{setMode(false);Snd.sfx('buy');toMain(hasSave());});
+$('m-rival').addEventListener('click',()=>{setMode(true);Snd.sfx('buy');toMain(hasSave());});
+$('modeb').addEventListener('click',()=>{setMode(!rivalOn);Snd.sfx('tap');refreshMain();});
 let armNew=false;
 $('b-new').addEventListener('click',()=>{
   const b=$('b-new');
@@ -410,3 +419,29 @@ requestAnimationFrame(loop);
 window.__dust={S:()=>S,R,go,toMain,beginRun,startRun,endRun,update:gameUpdate,useSkill,pickPerk,PERKS,openChest,dps,buyUp,summon,treeBuy,prestige,sparkleGain,blobs,perkEl};
 
 document.querySelectorAll('.gemico,.soapico').forEach(e=>{const g=e.classList.contains('gemico');e.style.cssText='background:url("'+Ico.url(g?'gem':'soap')+'") center/contain no-repeat;clip-path:none;border-radius:0';});
+
+const shareCard=()=>{
+  const c=document.createElement('canvas');c.width=720;c.height=720;const g=c.getContext('2d');
+  const bg=g.createLinearGradient(0,0,720,720);bg.addColorStop(0,'#ff9a4d');bg.addColorStop(.6,'#ff4d6d');bg.addColorStop(1,'#7a3cff');
+  g.fillStyle=bg;g.fillRect(0,0,720,720);
+  g.fillStyle='rgba(255,255,255,.12)';for(let i=0;i<14;i++){g.beginPath();g.arc((i*97)%720,(i*181)%720,18+(i%4)*10,0,6.283);g.fill();}
+  g.textAlign='center';g.fillStyle='#fff';g.font='700 34px sans-serif';g.fillText('먼지 주식회사 · 오늘의 퇴근 인증',360,70);
+  const q=g.createRadialGradient(320,250,10,360,300,150);q.addColorStop(0,'#d9fbff');q.addColorStop(.5,'#7fe8ff');q.addColorStop(1,'#2a9bc4');
+  g.fillStyle=q;g.strokeStyle='#1b6a8a';g.lineWidth=8;g.beginPath();g.arc(360,300,150,0,6.283);g.fill();g.stroke();
+  g.fillStyle='#fff';[[310,290],[410,290]].forEach(e=>{g.beginPath();g.arc(e[0],e[1],30,0,6.283);g.fill();});
+  g.fillStyle='#1a2350';[[316,294],[416,294]].forEach(e=>{g.beginPath();g.arc(e[0],e[1],15,0,6.283);g.fill();});
+  g.strokeStyle='#1a2350';g.lineWidth=9;g.lineCap='round';g.beginPath();g.moveTo(320,350);g.quadraticCurveTo(360,390,400,350);g.stroke();
+  g.fillStyle='#fff';g.font='700 92px sans-serif';g.fillText('구역 '+R.depth,360,520);
+  g.font='700 38px sans-serif';g.fillText('먼지 '+R.kills+'마리 · 최대 연쇄 x'+R.maxCombo,360,580);
+  g.font='700 34px sans-serif';g.fillStyle='#ffe27a';g.fillText('나는 60초 만에 퇴근했다. 너는?',360,660);
+  return c;
+};
+$('rshare').addEventListener('click',()=>{
+  Snd.sfx('tap');
+  shareCard().toBlob(b=>{
+    if(!b)return;
+    const f=new File([b],'dustinc.png',{type:'image/png'});
+    if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'먼지 주식회사'}).catch(()=>{});return;}
+    const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='dustinc.png';document.body.appendChild(a);a.click();document.body.removeChild(a);
+  });
+});

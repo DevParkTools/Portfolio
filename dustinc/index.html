@@ -25,6 +25,15 @@
     <div class="foot">DevPark 프로토타입 · 광고 없음 · 오프라인 보상</div>
   </section>
 
+  <section id="s-mode" class="scr">
+    <div class="mhead"><button id="m-back" class="sq"><img id="mbackimg" alt=""></button><h2>오늘의 출근 모드</h2></div>
+    <div class="mcards">
+      <button id="m-solo" class="mcard solo"><img class="mi" id="mi-solo" alt=""><div><b>솔로 출근</b><small>60초 안에 최대한 올라가고 퇴근</small></div></button>
+      <button id="m-rival" class="mcard rival"><img class="mi" id="mi-rival" alt=""><div><b>라이벌 대결</b><small>김과장의 기록보다 높이 올라가면 승리</small></div></button>
+      <button id="m-multi" class="mcard multi" disabled><img class="mi" id="mi-multi" alt=""><div><b>멀티 출근</b><small>같이 청소하는 온라인 모드</small></div><em>곧 열려요</em></button>
+    </div>
+  </section>
+
   <section id="s-main" class="scr">
     <div id="mleft">
       <div id="mtop">
@@ -36,6 +45,7 @@
       <div id="hero">
         <div id="sidebtns">
           <button id="mailb" class="ib"><img src="" alt="" id="mailimg"><span>우편</span><em id="mailn"></em></button>
+          <button id="modeb" class="ib"><img src="" alt="" id="modeimg"><span id="modet">솔로</span></button>
           <button id="evb" class="ib"><img src="" alt="" id="evimg"><span>이벤트</span><em id="evn"></em></button>
         </div>
       </div>
@@ -70,6 +80,7 @@
       <div class="chip soap" id="hsoap"><i class="soapico"></i><div class="hv"><b id="hsoapv">0</b><small id="hadd">+0</small></div></div>
     </div>
     <div id="hdps" class="hdps">초당 0</div>
+    <div id="hrival" class="hrival"></div>
     <div id="gslots"></div>
     <div id="perk"></div>
   </section>
@@ -81,6 +92,7 @@
       <div class="rsub">보물 상자를 열어보세요</div>
       <div id="chests"></div>
       <div class="rbtns">
+        <button id="rshare" class="btn">공유</button>
         <button id="ropen" class="btn">모두 열기</button>
         <button id="rback" class="btn xl" disabled>본부로</button>
       </div>
@@ -98,6 +110,9 @@
 <script>
 document.getElementById('mailimg').src=Ico.url('mail');
 document.getElementById('evimg').src=Ico.url('gift');
+document.getElementById('modeimg').src=Ico.url('swords');
+document.getElementById('mbackimg').src=Ico.url('chevL');
+['solo','rival','multi'].forEach(function(k){document.getElementById('mi-'+k).src=Ico.url({solo:'clock',rival:'swords',multi:'users'}[k]);});
 </script>
 <script src="js/ui.js"></script>
 </body>
