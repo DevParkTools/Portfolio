@@ -104,7 +104,7 @@ const rateOf=l=>Math.min(10,2+l*.1);
 const multiOf=l=>1+l;
 const goldOf=l=>1+l*.1;
 const pMult=()=>1+S.sparkle*.25;
-const hpOf=d=>6*Math.pow(1.18,d-1)*(d%10===0?6:1);
+const hpOf=d=>6*Math.pow(1.2,d-1)*(d%10===0?6:1);
 const goldMul=()=>goldOf(S.lv.gold)*B.g*P.g;
 const rewardOf=hp=>hp*.3*goldMul();
 const critC=()=>Math.min(.85,.05+S.lv.crit*.01+B.c+P.c);
