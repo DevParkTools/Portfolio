@@ -13,52 +13,52 @@ const S0=()=>({soap:150,gem:0,best:1,startZ:1,sparkle:0,resets:0,kills:0,summons
   lv:{pow:0,rate:0,multi:0,crit:0,gold:0,combo:0},tree:[],sp:{},eq:[],traits:{},
   m:{day:'',kill:0,sum:0,dep:1,got:[]},t:Date.now(),buy:1,sound:true,music:true});
 const SPI=[
-  {id:'bub',name:'방울 요정',r:1,w:30,fx:n=>'위력 +'+(n*15)+'%'},
-  {id:'owl',name:'털이 부엉이',r:1,w:25,fx:n=>'분사 속도 +'+(n*.15).toFixed(2)},
-  {id:'whale',name:'수세미 고래',r:2,w:20,fx:n=>'비누 +'+(n*12)+'%'},
-  {id:'fox',name:'걸레 여우',r:2,w:13,fx:n=>'광택 확률 +'+n+'%'},
-  {id:'dragon',name:'빗자루 용',r:3,w:8,fx:n=>'연쇄 효율 +'+(n*.4).toFixed(1)+'%'},
-  {id:'ele',name:'청소기 코끼리',r:4,w:4,fx:n=>'우편 효율 +'+(n*3)+'%'}
+  {id:'bub',name:'망치 요정',r:1,w:30,fx:n=>'위력 +'+(n*15)+'%'},
+  {id:'owl',name:'안전모 부엉이',r:1,w:25,fx:n=>'타격 속도 +'+(n*.15).toFixed(2)},
+  {id:'whale',name:'굴착 고래',r:2,w:20,fx:n=>'자재 +'+(n*12)+'%'},
+  {id:'fox',name:'렌치 여우',r:2,w:13,fx:n=>'급소 확률 +'+n+'%'},
+  {id:'dragon',name:'크레인 용',r:3,w:8,fx:n=>'연쇄 효율 +'+(n*.4).toFixed(1)+'%'},
+  {id:'ele',name:'불도저 코끼리',r:4,w:4,fx:n=>'보급 효율 +'+(n*3)+'%'}
 ];
 const SPW=SPI.reduce((a,s)=>a+s.w,0);
 const TR=[
-  {id:'fx',name:'거품 폭주',desc:'위력 x1.3'},
-  {id:'gd',name:'황금 걸레',desc:'비누 x1.3'},
-  {id:'sp',name:'연타 장인',desc:'분사 속도 +0.5'},
-  {id:'lu',name:'행운 먼지',desc:'대청소 반짝 +1'}
+  {id:'fx',name:'해머 폭주',desc:'위력 x1.3'},
+  {id:'gd',name:'황금 헬멧',desc:'자재 x1.3'},
+  {id:'sp',name:'연타 장인',desc:'타격 속도 +0.5'},
+  {id:'lu',name:'행운 벽돌',desc:'재건축 반짝 +1'}
 ];
 const TT=['pow','gold','rate','crit','pow','gold','combo','pow'];
-const TD={pow:'위력 x1.3',gold:'비누 x1.25',rate:'분사 속도 +0.3',crit:'광택 확률 +2%',combo:'연쇄 효율 +1%'};
+const TD={pow:'위력 x1.3',gold:'자재 x1.25',rate:'타격 속도 +0.3',crit:'급소 확률 +2%',combo:'연쇄 효율 +1%'};
 const TCOLS=5,TN=20;
 const SK=[
-  {id:'bomb',name:'거품 폭탄',cd:12},
-  {id:'ray',name:'소독 광선',cd:25,dur:6},
-  {id:'rain',name:'비누 비',cd:30},
+  {id:'bomb',name:'다이너마이트',cd:12},
+  {id:'ray',name:'레이저 절단',cd:25,dur:6},
+  {id:'rain',name:'철근 비',cd:30},
   {id:'boost',name:'부스터',cd:40,dur:8},
-  {id:'mop',name:'대걸레',cd:20,need:15}
+  {id:'mop',name:'철거 크레인',cd:20,need:15}
 ];
 const MS=[
-  {k:'kill',name:'먼지 200마리 청소',goal:200,gem:1,val:s=>s.m.kill},
+  {k:'kill',name:'블록 200개 철거',goal:200,gem:1,val:s=>s.m.kill},
   {k:'sum',name:'정령 5회 소환',goal:5,gem:1,val:s=>s.m.sum},
   {k:'dep',name:'구역 20 도달',goal:20,gem:2,val:s=>s.m.dep}
 ];
 const DEFS=[
-  {k:'pow',name:'세제 농도',base:10,g:1.15,desc:l=>'거품 위력 '+fmt(dmgOf(l))},
-  {k:'rate',name:'분사 속도',base:25,g:1.2,max:80,desc:l=>'초당 '+rateOf(l).toFixed(1)+'발'},
-  {k:'multi',name:'분사구 개수',base:150,g:4,max:5,desc:l=>'한 번에 '+multiOf(l)+'발'},
-  {k:'crit',name:'광택 코팅',base:80,g:1.25,max:50,desc:l=>'광택(3배) 확률 '+Math.round((.05+l*.01)*100)+'%'},
-  {k:'gold',name:'비누 수금 계약',base:50,g:1.3,desc:l=>'비누 획득 x'+goldOf(l).toFixed(1)},
-  {k:'combo',name:'연쇄 코치',base:300,g:1.35,max:30,desc:l=>'연쇄당 위력 +'+((.02+l*.004)*100).toFixed(1)+'%'}
+  {k:'pow',name:'망치 강도',base:10,g:1.15,desc:l=>'망치 위력 '+fmt(dmgOf(l))},
+  {k:'rate',name:'타격 속도',base:25,g:1.2,max:80,desc:l=>'초당 '+rateOf(l).toFixed(1)+'발'},
+  {k:'multi',name:'해머 개수',base:150,g:4,max:5,desc:l=>'한 번에 '+multiOf(l)+'발'},
+  {k:'crit',name:'급소 타격',base:80,g:1.25,max:50,desc:l=>'급소(3배) 확률 '+Math.round((.05+l*.01)*100)+'%'},
+  {k:'gold',name:'철거 수당',base:50,g:1.3,desc:l=>'자재 획득 x'+goldOf(l).toFixed(1)},
+  {k:'combo',name:'연타 코치',base:300,g:1.35,max:30,desc:l=>'연쇄당 위력 +'+((.02+l*.004)*100).toFixed(1)+'%'}
 ];
 const PERKS=[
-  {id:'d',ic:'pow',name:'거품 농축',desc:'위력 x1.35',ap:p=>{p.d*=1.35;}},
-  {id:'r',ic:'rate',name:'고속 분사',desc:'분사 속도 +0.8',ap:p=>{p.r+=.8;}},
+  {id:'d',ic:'pow',name:'망치 강화',desc:'위력 x1.35',ap:p=>{p.d*=1.35;}},
+  {id:'r',ic:'rate',name:'고속 타격',desc:'타격 속도 +0.8',ap:p=>{p.r+=.8;}},
   {id:'m',ic:'multi',name:'쌍발 노즐',desc:'한 번에 +1발',ap:p=>{p.m+=1;}},
-  {id:'c',ic:'crit',name:'광택 왁스',desc:'광택 확률 +10%',ap:p=>{p.c+=.1;}},
-  {id:'g',ic:'gold',name:'비누 자석',desc:'비누 x1.4',ap:p=>{p.g*=1.4;}},
+  {id:'c',ic:'crit',name:'급소 훈련',desc:'급소 확률 +10%',ap:p=>{p.c+=.1;}},
+  {id:'g',ic:'gold',name:'자재 자석',desc:'자재 x1.4',ap:p=>{p.g*=1.4;}},
   {id:'cb',ic:'combo',name:'연쇄 증폭',desc:'연쇄당 위력 +1.5%',ap:p=>{p.cb+=.015;}},
-  {id:'ex',ic:'bomb',name:'폭발 거품',desc:'처치 시 주변에 폭발',ap:p=>{p.ex+=1;}},
-  {id:'gb',ic:'event',name:'반짝 사냥',desc:'반짝 먼지 더 자주, 더 크게',ap:p=>{p.gb+=1;}},
+  {id:'ex',ic:'bomb',name:'폭발 해머',desc:'처치 시 주변에 폭발',ap:p=>{p.ex+=1;}},
+  {id:'gb',ic:'event',name:'금빛 블록 사냥',desc:'금빛 블록 더 자주, 더 크게',ap:p=>{p.gb+=1;}},
   {id:'tm',ic:'rate',name:'연장 근무',desc:'제한 시간 +8초',ap:p=>{p.tm+=8;}}
 ];
 const B={d:1,g:1,r:0,c:0,cb:0,o:0};
