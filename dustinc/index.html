@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#0a0f2a">
-<title>먼지 주식회사 - 반짝 청소 방치형</title>
+<title>먼지 주식회사 - 퇴근 청소부</title>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,7 +15,7 @@
     <div class="logo">
       <div class="l1">먼지</div>
       <div class="l2">주식회사</div>
-      <div class="l3">반짝 청소 방치형</div>
+      <div class="l3">퇴근 청소부</div>
     </div>
     <div class="tbtns">
       <button id="b-start" class="btn xl">시작하기</button>
@@ -47,7 +47,7 @@
           <div class="zt"><b id="zval">구역 1</b><small id="zbest">최고 구역 1</small></div>
           <button id="znext" class="zb">▶</button>
         </div>
-        <button id="gobtn" class="go"><span class="gt">청소 출동!</span><small>제한시간 60초</small><i id="hint" class="hint">▼ 눌러서 시작</i></button>
+        <button id="gobtn" class="go"><span class="gt">출근!</span><small>퇴근까지 60초</small><i id="hint" class="hint">▼ 눌러서 시작</i></button>
       </div>
       <div id="panel">
         <div id="p0" class="pg on"></div>
@@ -91,12 +91,13 @@
   <div id="modal"><div class="card"><h3 id="mtitle"></h3><div id="mbody"></div><button id="mclose">닫기</button></div></div>
 </div>
 <script src="js/art.js"></script>
+<script src="js/icons.js"></script>
 <script src="js/audio.js"></script>
 <script src="js/core.js"></script>
 <script src="js/scene.js"></script>
 <script>
-document.getElementById('mailimg').src=Art.icon('mail');
-document.getElementById('evimg').src=Art.icon('event');
+document.getElementById('mailimg').src=Ico.url('mail');
+document.getElementById('evimg').src=Ico.url('gift');
 </script>
 <script src="js/ui.js"></script>
 </body>

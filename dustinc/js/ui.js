@@ -37,10 +37,10 @@ const modes=mk('div','modes',undefined,p0);
   b.addEventListener('click',()=>{S.buy=a[0];Snd.sfx('tap');refreshMain();});
   modeBtns.push([a[0],b]);
 });
-const rows=[];
+const rows=[];const SH=['세제','속도','분사구','광택','수금','연쇄'];
 DEFS.forEach((d,i)=>{
   const row=mk('div','row',undefined,p0);
-  img(Art.icon(d.k),'ic',row);
+  img(Ico.url(d.k),'ic',row);
   const t=mk('div','t',undefined,row);
   const nm=mk('b','',undefined,t),ds=mk('span','',undefined,t);
   const bt=mk('button','buy',undefined,row);
@@ -59,7 +59,7 @@ grid.id='grid';
 const nodes=[];
 for(let i=0;i<TN;i++){
   const b=mk('button','nd',undefined,grid);
-  img(Art.icon(TT[i%8]),'ndi',b);
+  img(Ico.url(['pow','rate','multi','crit','gold','combo','bolt2','star'][i%8]),'ndi',b);
   b.addEventListener('click',()=>{
     if(sel===i){if(treeBuy(i)){Snd.sfx('level');save();}else Snd.sfx('no');}else{sel=i;Snd.sfx('tap');}
     refreshMain();
@@ -158,12 +158,12 @@ const menuModal=()=>{
     });
   });
 };
-const tabN=['청소','연구','정령','대청소'],tabI=['clean','tree','paw','cycle'];
+const tabN=['청소','연구','정령','대청소'],tabI=['sponge','bulb','paw','bucket'];
 const pages=[p0,p1,p2,p3],tabBtns=[];
 let tab=0;
 tabN.forEach((n,i)=>{
   const b=mk('button','',undefined,$('tabs'));
-  img(Art.icon(tabI[i]),'ti',b);mk('span','',n,b);
+  img(Ico.url(tabI[i]),'ti',b);mk('span','',n,b);
   b.addEventListener('click',()=>{tab=i;Snd.sfx('tap');refreshMain();});
   tabBtns.push(b);
 });
@@ -182,7 +182,7 @@ $('b-set').addEventListener('click',menuModal);
 const slotEls=[];
 SK.forEach((k,i)=>{
   const b=mk('button','slot',undefined,$('gslots'));
-  img(Art.icon(k.id),'si',b);
+  img(Ico.url(k.id),'si',b);
   const key=mk('span','key',String(i+1),b);
   const cd=mk('div','cd',undefined,b),tm=mk('div','tm',undefined,b),lk=mk('div','lk',undefined,b);
   b.addEventListener('pointerdown',e=>{e.stopPropagation();useSkill(i);});
@@ -266,7 +266,7 @@ const refreshMain=()=>{
     modeBtns.forEach(a=>setC(a[1],S.buy===a[0]?'on':''));
     DEFS.forEach((d,i)=>{
       const l=S.lv[d.k],r=rows[i],maxed=d.max!==undefined&&l>=d.max;
-      setT(r.nm,d.name+'  Lv.'+l);setT(r.ds,d.desc(l));
+      setT(r.nm,SH[i]+' Lv'+l);setT(r.ds,d.desc(l));
       if(maxed){setT(r.bt,'MAX');setD(r.bt,true);setC(r.bt,'buy max');}
       else{const c=costOf(i,l);setD(r.bt,false);setT(r.bt,fmt(c));setC(r.bt,'buy'+(S.soap>=c?' can':''));}
     });
@@ -408,3 +408,5 @@ $('b-start').addEventListener('pointerdown',()=>Snd.startMusic(),{once:true});
 resize();ambInit();refreshTitle();recalc();
 requestAnimationFrame(loop);
 window.__dust={S:()=>S,R,go,toMain,beginRun,startRun,endRun,update:gameUpdate,useSkill,pickPerk,PERKS,openChest,dps,buyUp,summon,treeBuy,prestige,sparkleGain,blobs,perkEl};
+
+document.querySelectorAll('.gemico,.soapico').forEach(e=>{const g=e.classList.contains('gemico');e.style.cssText='background:url("'+Ico.url(g?'gem':'soap')+'") center/contain no-repeat;clip-path:none;border-radius:0';});
