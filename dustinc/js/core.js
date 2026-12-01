@@ -9,7 +9,7 @@ const fmt=n=>{
   return v.toFixed(v<10?2:v<100?1:0)+UNITS[e];
 };
 const dayKey=()=>{const d=new Date();return d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate();};
-const S0=()=>({soap:150,gem:0,best:1,startZ:1,sparkle:0,resets:0,kills:0,summons:0,runs:0,mail:0,pick:false,firstCard:true,
+const S0=()=>({soap:150,gem:0,best:1,startZ:1,sparkle:0,resets:0,kills:0,summons:0,runs:0,mail:0,pick:false,firstCard:true,streak:0,lastDay:'',rw:0,maxCombo:0,
   lv:{pow:0,rate:0,multi:0,crit:0,gold:0,combo:0},tree:[],sp:{},eq:[],traits:{},
   m:{day:'',kill:0,sum:0,dep:1,got:[]},t:Date.now(),buy:1,sound:true,music:true});
 const SPI=[
@@ -104,7 +104,7 @@ const rateOf=l=>Math.min(10,2+l*.1);
 const multiOf=l=>1+l;
 const goldOf=l=>1+l*.1;
 const pMult=()=>1+S.sparkle*.25;
-const hpOf=d=>6*Math.pow(1.2,d-1)*(d%10===0?6:1);
+const hpOf=d=>6*Math.pow(1.22,d-1)*(d%10===0?6:1);
 const goldMul=()=>goldOf(S.lv.gold)*B.g*P.g;
 const rewardOf=hp=>hp*.3*goldMul();
 const critC=()=>Math.min(.85,.05+S.lv.crit*.01+B.c+P.c);
