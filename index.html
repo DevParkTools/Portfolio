@@ -419,6 +419,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .game.card.pinned .play-badge { margin-top: 0; }
 .panel [hidden] { display: none !important; }
 .game.card[hidden] { display: none; }
+.top-games { margin-bottom: 12px; }
 .plats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 12px; }
 .plat { min-height: 38px; padding: 0 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--sub); font-size: 0.78rem; font-weight: 800; cursor: pointer; }
 .plat[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -4908,7 +4909,7 @@ if (gp) {
 b.appendChild(img(w.icon, null, w.name, 76, 76, BOX_FALLBACK));
 } else {
 b.classList.add("card");
-if (plat === "maple") b.classList.add("pinned");
+if (plat === "maple" || plat === "roblox") b.classList.add("pinned");
 const hasShot = SHOTS.has(repo);
 const box = el("span", hasShot ? "shot" : "shot noshot");
 const pic = img(hasShot ? "assets/shots/" + repo + ".jpg" : w.icon, null, w.name, hasShot ? 400 : 64, hasShot ? 300 : 64, BOX_FALLBACK);
@@ -4953,6 +4954,8 @@ platBtns.push(t);
 platRow.appendChild(t);
 }
 wrap.appendChild(platRow);
+const topGrid = el("div", "games cards top-games");
+wrap.appendChild(topGrid);
 const utilSlot = el("div");
 const gpBox = el("div", "gp-sec");
 gpBox.id = "gpSection";
@@ -4986,7 +4989,11 @@ let utilCount = 0;
 for (let i = 0; i < D.works.length; i++) {
 const g = buildGame(i);
 games.push(g);
-if (D.works[i].kind === "util") {
+if (g.classList.contains("p-roblox")) {
+topGrid.prepend(g);
+} else if (g.classList.contains("p-maple")) {
+topGrid.appendChild(g);
+} else if (D.works[i].kind === "util") {
 utilGrid.appendChild(g);
 utilCount++;
 } else if (isGP(D.works[i])) {
@@ -5017,7 +5024,7 @@ let total = 0;
 for (let i = 0; i < games.length; i++) {
 const o = BASE.works[i];
 let ok = curPlat === "all" || kinds[i] === curPlat;
-if (ok && webOn && o.kind !== "util" && !isGP(o)) ok = workMatches(o, curCat) || /maplestoryworlds/.test(o.url || "");
+if (ok && webOn && kinds[i] !== "etc" && o.kind !== "util" && !isGP(o)) ok = workMatches(o, curCat);
 if (ok) total++;
 games[i].hidden = !ok;
 }
