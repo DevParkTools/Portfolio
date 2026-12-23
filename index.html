@@ -420,6 +420,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .panel [hidden] { display: none !important; }
 .game.card[hidden] { display: none; }
 .top-games { margin-bottom: 12px; }
+.games.featured .game.gp { padding: 0 0 10px; justify-content: flex-start; }
+.games.featured .game.gp .shot { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; border-radius: 10px 10px 0 0; overflow: hidden; background: #0f172a; }
+.games.featured .game.gp .shot img { width: 100%; height: 100%; border-radius: 0; box-shadow: none; object-fit: contain; }
+.games.featured .game.gp .shot.noshot img { width: 76px; height: 76px; border-radius: 18px; }
+.games.featured .game.gp strong { padding: 0 4px; }
+.games.featured .game.gp .gp-desc { padding: 0 6px; }
+.dlg-shots { display: flex; gap: 8px; margin: 0 0 12px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.dlg-shots img { flex: 0 0 auto; width: auto; height: 220px; max-width: 100%; border-radius: 10px; object-fit: contain; scroll-snap-align: start; }
 .plats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 12px; }
 .plat { min-height: 38px; padding: 0 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--sub); font-size: 0.78rem; font-weight: 800; cursor: pointer; }
 .plat[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
@@ -427,7 +435,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .games.cards, .games.featured { gap: 6px; }
 .game.card:not(.pinned), .games.featured .game.gp { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .game.card:not(.pinned) strong { padding: 0 3px; font-size: 0.72rem; line-height: 1.3; }
-.game.card:not(.pinned) .gp-desc, .games.featured .game.gp .gp-desc { display: none; }
+.game.card:not(.pinned) .gp-desc { display: none; }
+.games.featured .game.gp .gp-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 0; padding: 0 2px; font-size: 0.6rem; }
 .game.card:not(.pinned)::after { top: 3px; right: 3px; padding: 1px 4px; font-size: 0.42rem; }
 .game.card:not(.pinned) .play-badge { max-width: calc(100% - 6px); white-space: normal; }
 .games.featured .game.gp { padding: 14px 4px 8px; }
@@ -4848,6 +4857,12 @@ dlg.appendChild(img(w.icon, "dlg-icon", w.name, 76, 76, BOX_FALLBACK));
 dlg.appendChild(el("h3", null, w.name));
 dlg.appendChild(el("span", "pill", w.genre));
 if (w.desc) dlg.appendChild(el("p", null, w.desc));
+const shots = gpShots(w);
+if (shots.length) {
+const strip = el("div", "dlg-shots");
+for (let i = 0; i < shots.length; i++) strip.appendChild(img(shots[i], null, w.name, 140, 250, BOX_FALLBACK));
+dlg.appendChild(strip);
+}
 const stores = el("div", "stores");
 if (w.url) stores.appendChild(link(w.url, "btn", U.playWeb));
 for (let i = 0; i < w.stores.length; i++) {
@@ -4895,6 +4910,32 @@ return false;
 
 const SHOTS = new Set(["Mini_ArenaDuo","AuroraJump","Chewy-Cookie-Shop","ColorBomb","CrystalPinball","DragonRide","GlassBreak","LavaSurf","Mini_AnimalChoir","Mini_ArmCannon","Mini_BeltFighter","Mini_BlockDrop","Mini_BounceBall","Mini_BrickBreaker","Mini_CheerRhythm","Mini_ClimbDash","Mini_CommuteBrawl","Mini_CommuteWar","Mini_DatingApp","Mini_DeepDelve","Mini_DigQuest","Mini_DropletDepths","Mini_HeroRTS","Mini_KkomuriGarden","Mini_LanternKnight","Mini_MondayBreaker","Mini_MonsterQuest","Mini_NightShiftCastle","Mini_OvertimeDungeon","Mini_RageMaze","Mini_RunGun","Mini_SideBySideRun","Mini_SkyAce","Mini_SoulStory","Mini_SpeedRunner","Mini_StarFleet","Mini_StudyTimer","Mini_SwordAdventure","Mini_VersusFighter","Mini_Voca","Mini_WaterBalloon","Mini_WaxFactory","MirrorBeam","MoonDate","PlanetMerge","SlimeArmy","ThunderChain"]);
 
+const GP_SHOTS = {
+windchess: ["pcsb/AEecphZOwLoyLAYidYPjrDx4eSZHVfwkwvsSMrs4jlWikFD9Jw7Db9fpak1i0jtBveo14KGdUX3zOAV_BLIB1VDJ_ga_1K_T_A", "pcsb/AEecphZ4Su441oRTPYhXB73oJ84VqgFS1oQDAzmji3eNEox5w4_xU84k4u2OkCKQi6S4i2CZDzwG3pNIEvC9a8Oq2Fi9cuR0HoM", "pcsb/AEecphZtmp7NZxRtOFgIfc1ay9JiXXrAwzlg9KbqkEUcYzyptOdZtXDQQXhGKPTqB3UN4hy92K_GAsnUoervcVCeyMF4gs2XhSse"],
+superhardgame: ["zG1d1A8CDoddxX9KH05DHiWlicV1hzUVchyi4-AsT1FxNWcFYOfhjU5spHrpcspQkRUk4oaTIdbg8UiWY3NP", "BTp86I0Id11oIX3mKqo7amoqhaJVIFlO5bZ80Ob2m05EhfY3JwWtrj5T2xV_Q7rT-Om9ZsYkoqXGshxnCqIkow", "UIWjuAEl7BwLj2IASkO__uVUr1P_R9oen_ESLkVULSnmtCM_kkWfAp_BtjiC3oV3-TteyLEhnIjwwpW9XCPh"],
+gosuoflife: ["JksOrHLRwulnsyijgahM1-1HRD1aK8Vlj_bGYALEBrogytAyIdtSqIwfe5mMrPX7xKhECKN5aJZBNdOBGgc6", "SE1GSJ3gM6Zf2cDwOeX0ihTCY15xfpxLbIpMXgr4WsQbS_J2aR7zW0aEMwtvBdMbRfwsFzchYokS0I1xFskjhnU", "TcETIg7EUFyCNli6z66Yy9sjV7B2EvGHBTqM6X5UIPv_I-Txc9tHNENtQjqqE03LJnaTH2BGQufb0WUeIN8eSbY"],
+fortyfable: ["CdNaZY6kquadv5W6K88ua3jZJ0K85OaXlYlBFMmoodrSjoOz3d_bHpGM2gyHZY6BiJR30jSyYA3JSze4PiA7WA", "cSd8xPz3H9CtREJMvQbXcMkZRHMfDS72S1I9ly1bMy_ITDzl2N0NQQmqeFolrheA0emXvW7zL2JVVzLAEtYqmQ", "gEIxdDR-KJrAIxvLc-r7M7oSeMuinyYBiHAbvqNq0XqYn93BUuGJ0fS7AbxJ6o_Y-6AxQ_Dmwgbg4w_GlZF_"],
+workyday: ["bJBUyNT2F7eOVB71UtIX3zVM9Thu6klxB_oRfgNnFBPX0MY7hXz0lDPM8NZzFjvsIU6sC3KXNYz4_JXgxjktmQ", "FsygqRntCO8IsGHfML0n15FpyPGvWJZehmIF67eBFfxW2xLtllRxSSa67CKIwg7SkPd4viDrKc9zoH-_bj9sxg"],
+seekcats: ["_V4EBGd-McghxRklIYj2zE9X1kVS4K17OiVqH4CC8JKo1KTWnHiNzfmPdKwHd69CzSEcOpOAmx7AmefPbbap", "suuVKhbOvvyvn-VbJAxW31rZ7-jG74P0dWt8xTFi4OwLFgK7ZnBOxqw5TLkbidomjVh3Nc47Y8Aab2gvBUxec7U", "EobhTPAcQX8mFvNrehIrhe9ehNMmkP5FQyXwspXe4DmXr71wZNYDl3RQrZs-qIGN2ZSrzdSIUbVQphCalK5s7Q"],
+brickbreaker: ["L10dPTmCigNyZlWkoXllUBI8BGZwYUiiFrbhL664H5emcNo-ZXehpEhrXOZ3FfeldEKfKEpYHWyVEoa_LkDr", "OVZpyLMkS0O3VuSAPgUcr5APz3dOe_lzJDQpohVwXRgZdJmm-5bcN2hJ0i9Xup-2KwG3lcODcRRHW8M9hMeaAw", "RJfsVtcGgZIogE1Zc5HwZZnsoTSp42A76v2nx4RaxNNvaQI7ghZ0uqVqVZIr7SGL4SNvi82pgmkATypkdIRxDfM"],
+dungeonfrontshop: ["iVEMTrp0mzIN_u4LSr8r9RThXoDG2BlPxx2g-5BR94GpFyZ2nmlcDE8D1OtX9bB3umFxelT1Gr_sISOqixwrcsc", "cFtbHAtvYte_bMl1_hjdmzjz-E8uH4_BK34JHSLQwXh3WoeO093ovkEUxRwZcUZPLgYzRe_w0yA11xevQJ7SPT0", "e7wMB9I8GBK3_6LM2gVkaPr4eX0NqbHvKX5P0QTefMx62LtVvjAATP4Jpa4Phxz_KT6vSsAI0PMJoUCRMr9_Rg"],
+kingdomdefensem: ["c5HLH3RC8U1unBhDaeoCyLUDZGsJkCwxa3fR7z5LlCnRaIKTl_90QpiCD1LlZFor7_60efU2DLBndcTA33a-oA", "76o9NDNzIBtR7y0BNwDoN_eGxvwnxnycoDyrn1auQR_kazJM-fv9oGrkPv9vTIOtO87xXlqA8DnGnquT9PNK104", "ulLmtyFlPKzW9OPyGQvg_7pnslD036UcpknTZWdXAjVZ0iANxUSWGdETa_j300mGAhxiYheFHqC5ge2mB7KM"],
+minesweeper: ["qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R_ujj1M7UXavNbwdzWV5I8pdccOiqfzbFxhcnkEsOj8ZRpkHHurJw", "WUWE_w3pfA-fzzON32AR_7Bj62OrvdCLCKE-yd4vffkwSmshmR3OQPkdl-Tm7tAIv-u16OX-OdilfuKCpaInolk", "tFiU_2c5M6ePCfCDtDO7Kqhx19rcDCjB3jCsMihlq6WYMDvWjXIfBfMbGsTJd_dIsWUzDhKKsMVhPrAZmuDw6A"],
+runehand: ["exspj5sf31i1APLcLnJN0cc44JiF_rMwRFl_uh-pb7bc74aKTl3psQQcATig64AwrxxrpG3ruwviwTgObFho", "7m6cXxdFEN8822I6ZrOp0G8iwWtZ5KO1iIzWDRenyfVW6AZpf9ILQtGQG012VHIQon293_Cpb6wpeJPjhIMsAw", "av0PIZxForepUxH_EaNR8lhIS6XHWryXQQUQqhepMkxhSgGZVrEDkOclNSMwX_aQ8w80LVETV2gxySTGp7DOyg"],
+doveincity: ["bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC395CQ6TxvfJqR4UioNKPoIUGvRXg5OYXeFujkxQ0SZG3Hzbchkds", "jrWdITBgzF0_yOVzInP5HvhhzkoKM35Vu13JdeDuCKtOx0fo-deq7sNLL0NRpAKZqLcp3P77UlMPqba9g2ln", "c9g53w7z62PRQDCvXy-NVBlejZJQrleD77UgpNg4q6YaRkR4usvKCXVXbOYbI_RfNQ588GObvUbYlDNutJIYvQ"],
+toucharcade: ["nRd-5sCBjVhzsHcDf9ecIPNI5a_VK9RRz1m07JWJbvzmhDpfaPaqPrgnwjaWGDroYFSbQdwXiOG3svCWNeRkHg", "UUd8pJYuTtlZ9tjtE_XjLhqzEqG78x1wNdG_9yT_2ETFwaHje4q0xZAeXMoHVOI2HI5GvD_VDd7SARDDtBgByg", "oS4CzohE3bSEKDk5f434OyvWqYRo06SR9yjYvgKMkrHEW4MLBqinXr43n44EOg5o_91dQSuKo7YKW2asFzAx3rY"],
+foodtruck: ["suQ7DG8rDIu-tIgpyW0hieDHReGevTPTyvq7LHRCmvRg43mxT_Lp4w1KYbgsHuLrpcrzyx84B8Nptg663FqB", "R_UMRiuD1pFUddNlUuuGWuiCdV5ooodg2Ka4JJe_KbvNpIMuqQXMH3Aq1fxg134YSP6xTt018wIYhTpDWaQm", "Bk78a9gXv7CE4NxvsdeU4tc91H1SUjSulzHgGEXGRGw9FStzEiLrXBFTo3NiY-QpSiyux_UCurasstGiZ-wBlAg"]
+};
+
+function gpShots(w) {
+if (!w.stores) return [];
+for (let i = 0; i < w.stores.length; i++) {
+const m = w.stores[i].url.match(/play\.google\.com.*[?&]id=[\w.]*?(\w+)(?:&|$)/);
+if (m && GP_SHOTS[m[1]]) return GP_SHOTS[m[1]].map(function (s) { return "https://play-lh.googleusercontent.com/" + s + "=w526"; });
+}
+return [];
+}
+
 function buildGame(i) {
 const w = D.works[i];
 const direct = w.url && !w.stores;
@@ -4906,7 +4947,12 @@ b.setAttribute("aria-label", direct ? fmt(U.playAria, { n: w.name }) : fmt(U.det
 const gp = isGP(w);
 const repo = !gp && w.url ? (w.url.match(/devparktools\.github\.io\/([^/]+)\//) || [])[1] : null;
 if (gp) {
-b.appendChild(img(w.icon, null, w.name, 76, 76, BOX_FALLBACK));
+const shot = gpShots(w)[0];
+const box = el("span", shot ? "shot" : "shot noshot");
+const pic = img(shot || w.icon, null, w.name, shot ? 300 : 76, shot ? 300 : 76, BOX_FALLBACK);
+pic.loading = "lazy";
+box.appendChild(pic);
+b.appendChild(box);
 } else {
 b.classList.add("card");
 if (plat === "maple" || plat === "roblox") b.classList.add("pinned");
@@ -4918,7 +4964,7 @@ box.appendChild(pic);
 b.appendChild(box);
 }
 b.appendChild(el("strong", null, w.name));
-if (!gp) b.appendChild(el("span", "gp-desc", w.desc));
+b.appendChild(el("span", "gp-desc", w.desc));
 b.appendChild(el("span", "pill", w.genre));
 if (gp) {
 b.classList.add("gp");
