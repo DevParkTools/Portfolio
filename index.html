@@ -419,17 +419,19 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .game.card.pinned .play-badge { margin-top: 0; }
 .panel [hidden] { display: none !important; }
 .game.card[hidden] { display: none; }
+.plats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 12px; }
+.plat { min-height: 38px; padding: 0 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--sub); font-size: 0.78rem; font-weight: 800; cursor: pointer; }
+.plat[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 @media (max-width: 559px) {
 .games.cards, .games.featured { gap: 6px; }
 .game.card:not(.pinned), .games.featured .game.gp { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .game.card:not(.pinned) strong { padding: 0 3px; font-size: 0.72rem; line-height: 1.3; }
-.game.card:not(.pinned) .gp-desc { padding: 0 4px; font-size: 0.6rem; }
+.game.card:not(.pinned) .gp-desc, .games.featured .game.gp .gp-desc { display: none; }
 .game.card:not(.pinned)::after { top: 3px; right: 3px; padding: 1px 4px; font-size: 0.42rem; }
 .game.card:not(.pinned) .play-badge { max-width: calc(100% - 6px); white-space: normal; }
 .games.featured .game.gp { padding: 14px 4px 8px; }
 .games.featured .game.gp img { width: 58px; height: 58px; }
 .games.featured .game.gp strong { font-size: 0.74rem; }
-.games.featured .game.gp .gp-desc { font-size: 0.6rem; }
 }
 </style>
 </head>
@@ -1979,6 +1981,7 @@ tabsAria: "포트폴리오 메뉴",
 langAria: "언어",
 tabs: ["🎮 내 게임", "💼 의뢰 · 강의"],
 searchPh: "게임 이름이나 장르로 찾기",
+plats: ["전체", "스토어", "웹", "로블록스·MSW"],
 hintWorks: "게임을 누르면 바로 플레이하거나 스토어로 이동해요",
 hintServices: "카드를 눌러 가격과 상세 내용을 확인하세요",
 svcCats: ["전체", "강의·상담", "개발", "출시·QA", "홍보"],
@@ -2046,6 +2049,7 @@ tabsAria: "Portfolio menu",
 langAria: "Language",
 tabs: ["🎮 My Games", "💼 Hire me · Lessons"],
 searchPh: "Search games by name or genre",
+plats: ["All", "Store", "Web", "Roblox·MSW"],
 hintWorks: "Tap a game to play it or open its store page",
 hintServices: "Tap a card to see pricing and details",
 svcCats: ["All", "Lessons", "Development", "Release & QA", "Promotion"],
@@ -2821,6 +2825,7 @@ tabsAria: "ポートフォリオメニュー",
 langAria: "言語",
 tabs: ["🎮 ゲーム", "💼 依頼・レッスン"],
 searchPh: "ゲーム名・ジャンルで検索",
+plats: ["すべて", "ストア", "ウェブ", "Roblox·MSW"],
 hintWorks: "ゲームをタップすると、すぐ遊べる・またはストアへ移動します",
 hintServices: "カードをタップして料金と詳細を確認",
 svcCats: ["すべて", "講座・相談", "開発", "リリース・QA", "宣伝"],
@@ -3596,6 +3601,7 @@ tabsAria: "作品集菜单",
 langAria: "语言",
 tabs: ["🎮 我的游戏", "💼 委托 · 教学"],
 searchPh: "按名称或类型搜索游戏",
+plats: ["全部", "商店", "网页", "Roblox·MSW"],
 hintWorks: "点击游戏即可直接游玩或前往商店",
 hintServices: "点击卡片查看价格和详情",
 svcCats: ["全部", "教学·咨询", "开发", "上架·QA", "推广"],
@@ -4534,6 +4540,8 @@ if (playable) {
 hook.textContent = fmt(U.hookPlay, { n: playable });
 hook.appendChild(el("span", null, "▶"));
 hook.addEventListener("click", function () {
+const all = document.querySelector(".plat[data-plat=all]");
+if (all) all.click();
 const sec = document.getElementById("gpSection");
 if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
 else document.getElementById("tabs").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -4932,6 +4940,19 @@ search.type = "search";
 search.placeholder = "🔍 " + U.searchPh;
 search.setAttribute("aria-label", U.searchPh);
 wrap.appendChild(search);
+const PLATS = ["all", "store", "web", "etc"];
+const platRow = el("div", "plats");
+platRow.setAttribute("role", "group");
+const platBtns = [];
+for (let i = 0; i < PLATS.length; i++) {
+const t = el("button", "plat", U.plats[i]);
+t.type = "button";
+t.dataset.plat = PLATS[i];
+t.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+platBtns.push(t);
+platRow.appendChild(t);
+}
+wrap.appendChild(platRow);
 const utilSlot = el("div");
 const gpBox = el("div", "gp-sec");
 gpBox.id = "gpSection";
@@ -4985,14 +5006,26 @@ utilSlot.appendChild(utilGrid);
 }
 
 let curCat = CATS[0];
+let curPlat = PLATS[0];
+const kinds = BASE.works.map(function (w) {
+if (isGP(w) || !w.url) return "store";
+return /maplestoryworlds|roblox\.com/.test(w.url) ? "etc" : "web";
+});
 function applyWeb() {
+const webOn = curPlat === "all" || curPlat === "web";
 let total = 0;
 for (let i = 0; i < games.length; i++) {
-if (BASE.works[i].kind === "util" || isGP(BASE.works[i])) continue;
-const ok = workMatches(BASE.works[i], curCat) || /maplestoryworlds/.test(BASE.works[i].url || "");
+const o = BASE.works[i];
+let ok = curPlat === "all" || kinds[i] === curPlat;
+if (ok && webOn && o.kind !== "util" && !isGP(o)) ok = workMatches(o, curCat) || /maplestoryworlds/.test(o.url || "");
 if (ok) total++;
 games[i].hidden = !ok;
 }
+gpBox.hidden = curPlat === "web" || curPlat === "etc";
+webHead.hidden = !webOn;
+webHint.hidden = !webOn;
+chips.hidden = !webOn;
+utilSlot.hidden = !webOn;
 empty.hidden = total > 0;
 }
 const norm = function (t) { return (t || "").toLowerCase().replace(/\s+/g, ""); };
@@ -5004,16 +5037,14 @@ const webHint = webHead.nextSibling;
 function applySearch() {
 const q = norm(search.value);
 const on = q.length > 0;
-gpBox.hidden = on;
-chips.hidden = on;
-webHint.hidden = on;
+platRow.hidden = on;
 if (!on) {
-webHead.hidden = false;
-utilSlot.hidden = false;
-for (let i = 0; i < games.length; i++) games[i].hidden = false;
 applyWeb();
 return;
 }
+gpBox.hidden = true;
+chips.hidden = true;
+webHint.hidden = true;
 let web = 0, util = 0, total = 0;
 for (let i = 0; i < games.length; i++) {
 const ok = keys[i].indexOf(q) >= 0;
@@ -5037,6 +5068,13 @@ applyWeb();
 });
 applyWeb();
 
+platRow.addEventListener("click", function (e) {
+const t = e.target.closest("button.plat");
+if (!t) return;
+curPlat = t.dataset.plat;
+for (let i = 0; i < platBtns.length; i++) platBtns[i].setAttribute("aria-pressed", platBtns[i] === t ? "true" : "false");
+applyWeb();
+});
 
 wrap.addEventListener("click", function (e) {
 const b = e.target.closest("button.game");
