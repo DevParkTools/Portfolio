@@ -390,6 +390,25 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media (prefers-reduced-motion: reduce) {
 .btn, .item, .game, .toast { transition: none; }
 }
+.search { position: sticky; top: 0; z-index: 6; display: block; width: 100%; box-sizing: border-box; min-height: 46px; margin: 0 0 12px; padding: 0 16px; border: 2px solid var(--accent); border-radius: 999px; background: var(--card); color: inherit; font: inherit; font-size: 1rem; }
+.games.cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 560px) { .games.cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.game.card { padding: 0 0 10px; gap: 5px; justify-content: flex-start; }
+.game.card .shot { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 4 / 3; border-radius: 10px 10px 0 0; overflow: hidden; background: var(--chip); }
+.game.card .shot img { width: 100%; height: 100%; border-radius: 0; object-fit: cover; }
+.game.card .shot.noshot img { width: 64px; height: 64px; border-radius: 16px; }
+.game.card strong { min-height: 0; padding: 0 6px; font-size: 0.88rem; }
+.game.card .gp-desc { padding: 0 8px; font-size: 0.7rem; color: var(--sub); line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.8em; }
+.game.card::after { top: 6px; right: 6px; padding: 2px 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.92); -webkit-background-clip: border-box; background-clip: border-box; }
+.game.card.p-both::after { color: #15803d; }
+.game.card .tag { z-index: 1; }
+.game.card.pinned { grid-column: 1 / -1; display: grid; grid-template-columns: 76px minmax(0, 1fr); column-gap: 12px; row-gap: 4px; align-items: center; justify-items: start; padding: 16px 14px 12px; text-align: left; }
+.game.card.pinned[hidden] { display: none; }
+.game.card.pinned .shot { grid-column: 1; grid-row: 1 / span 4; width: 76px; aspect-ratio: 1; background: none; }
+.game.card.pinned strong, .game.card.pinned .gp-desc { padding: 0; min-height: 0; }
+.game.card.pinned .play-badge { margin-top: 0; }
+.panel [hidden] { display: none !important; }
+.game.card[hidden] { display: none; }
 </style>
 </head>
 <body>
@@ -1447,7 +1466,6 @@ works: [
 {
 name: "탕탕메이플",
 genre: "메이플 월드 · 서바이버",
-tag: "NEW",
 desc: "몰려오는 몬스터를 탕탕 쓸어버리는 메이플스토리 월드 서바이버 게임.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fdba74%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f97316%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2226%22%20r%3D%2212%22%20fill%3D%22%23fef3c7%22%2F%3E%3Cpath%20d%3D%22M0%20100Q40%2084%2070%2098T128%2092V128H0Z%22%20fill%3D%22%2365a30d%22%2F%3E%3Cpath%20d%3D%22M64%2018L74%2042L98%2036L86%2058L102%2074L74%2072V98H54V72L26%2074L42%2058L30%2036L54%2042Z%22%20fill%3D%22%23dc2626%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20stroke%3D%22%237c2d12%22%20stroke-width%3D%223%22%3E%3Cellipse%20cx%3D%2224%22%20cy%3D%22100%22%20rx%3D%2213%22%20ry%3D%2210%22%2F%3E%3Cellipse%20cx%3D%22104%22%20cy%3D%22104%22%20rx%3D%2213%22%20ry%3D%2210%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%237c2d12%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2298%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2298%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22102%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%22109%22%20cy%3D%22102%22%20r%3D%222%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M44%2052l-8-4M84%2050l8-6M64%2012v-6%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
 url: "https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/"
@@ -1511,7 +1529,6 @@ url: "https://devparktools.github.io/CrystalPinball/"
 {
 name: "우주 펫 키우기",
 genre: "Roblox · 방치형",
-tag: "NEW",
 desc: "알을 부화시켜 펫을 모으고 합성하며 달·화성을 탐험하는 로블록스 우주 펫 게임.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23312e81%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237c3aed%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2222%22%20r%3D%222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22108%22%20cy%3D%2218%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22112%22%20cy%3D%2260%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2270%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2234%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2230%22%20r%3D%2214%22%20fill%3D%22%23fbbf24%22%2F%3E%3Cellipse%20cx%3D%2292%22%20cy%3D%2230%22%20rx%3D%2224%22%20ry%3D%225%22%20fill%3D%22none%22%20stroke%3D%22%23fde68a%22%20stroke-width%3D%223%22%20transform%3D%22rotate%28-20%2092%2030%29%22%2F%3E%3Cpath%20d%3D%22M-10%20118Q64%2078%20138%20118V140H-10Z%22%20fill%3D%22%234c1d95%22%2F%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%22108%22%20r%3D%223%22%20fill%3D%22%236d28d9%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%224%22%20fill%3D%22%236d28d9%22%2F%3E%3Cpath%20d%3D%22M44%2066L40%2044L54%2056ZM84%2066L88%2044L74%2056Z%22%20fill%3D%22%23f9a8d4%22%2F%3E%3Cellipse%20cx%3D%2264%22%20cy%3D%2282%22%20rx%3D%2230%22%20ry%3D%2226%22%20fill%3D%22%23f9a8d4%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2282%22%20r%3D%2234%22%20fill%3D%22%23c7d2fe%22%20opacity%3D%22.22%22%20stroke%3D%22%23e0e7ff%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2253%22%20cy%3D%2280%22%20r%3D%225%22%20fill%3D%22%23312e81%22%2F%3E%3Ccircle%20cx%3D%2275%22%20cy%3D%2280%22%20r%3D%225%22%20fill%3D%22%23312e81%22%2F%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2277%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M58%2092Q64%2098%2070%2092%22%20fill%3D%22none%22%20stroke%3D%22%23312e81%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M64%2056V46%22%20stroke%3D%22%23fde68a%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2243%22%20r%3D%224%22%20fill%3D%22%23fde68a%22%2F%3E%3C%2Fsvg%3E",
 url: "https://www.roblox.com/ko/games/118325758250889/unnamed"
@@ -1543,7 +1560,6 @@ url: "https://devparktools.github.io/ThunderChain/"
 {
 name: "쫀득 쿠키 가게",
 genre: "웹 · 시뮬레이션",
-tag: "NEW",
 desc: "말랑한 반죽을 늘리고 빚어 쿠키를 굽는 3D 쿠키 가게. 나는 어떤 쿠키일까? 성향 테스트도 해보세요.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fbbf77%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c2410c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2266%22%20r%3D%2238%22%20fill%3D%22%23d6a15f%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2252%22%20r%3D%226%22%20fill%3D%22%235b3a1e%22%2F%3E%3Ccircle%20cx%3D%2276%22%20cy%3D%2258%22%20r%3D%226%22%20fill%3D%22%235b3a1e%22%2F%3E%3Ccircle%20cx%3D%2262%22%20cy%3D%2280%22%20r%3D%226%22%20fill%3D%22%235b3a1e%22%2F%3E%3Ccircle%20cx%3D%2284%22%20cy%3D%2280%22%20r%3D%224%22%20fill%3D%22%235b3a1e%22%2F%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2276%22%20r%3D%224%22%20fill%3D%22%235b3a1e%22%2F%3E%3Cpath%20d%3D%22M92%2028l4%208%208%204-8%204-4%208-4-8-8-4%208-4z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E",
 url: "https://devparktools.github.io/Chewy-Cookie-Shop/"
@@ -1551,7 +1567,6 @@ url: "https://devparktools.github.io/Chewy-Cookie-Shop/"
 {
 name: "동물 합창단 대소동",
 genre: "웹 · 리듬",
-tag: "NEW",
 desc: "박자에 맞춰 동물 합창단을 이끄는 3D 리듬 게임. 나의 박자감 유형을 진단해 보세요.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%236d28d9%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23db2777%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cellipse%20cx%3D%2264%22%20cy%3D%2272%22%20rx%3D%2234%22%20ry%3D%2230%22%20fill%3D%22%23fcd9b0%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M36%2054L32%2028l20%2014zM92%2054l4-26-20%2014z%22%20fill%3D%22%23fcd9b0%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2266%22%20r%3D%224%22%20fill%3D%22%233b0764%22%2F%3E%3Ccircle%20cx%3D%2276%22%20cy%3D%2266%22%20r%3D%224%22%20fill%3D%22%233b0764%22%2F%3E%3Cellipse%20cx%3D%2264%22%20cy%3D%2286%22%20rx%3D%229%22%20ry%3D%227%22%20fill%3D%22%237f1d1d%22%2F%3E%3Cpath%20d%3D%22M104%2026v22M104%2026l12%204%22%20stroke%3D%22%23fde047%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2250%22%20r%3D%226%22%20fill%3D%22%23fde047%22%2F%3E%3C%2Fsvg%3E",
 url: "https://devparktools.github.io/Mini_AnimalChoir/"
@@ -1559,7 +1574,6 @@ url: "https://devparktools.github.io/Mini_AnimalChoir/"
 {
 name: "꼬물이 정원",
 genre: "웹 · 시뮬레이션",
-tag: "NEW",
 desc: "귀여운 꼬물이를 모으고 키워 정원을 가꾸는 3D 육성 게임.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%234ade80%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23166534%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cpath%20d%3D%22M0%20108q32-14%2064%200t64%200v20H0z%22%20fill%3D%22%2314532d%22%2F%3E%3Cellipse%20cx%3D%2264%22%20cy%3D%2274%22%20rx%3D%2230%22%20ry%3D%2226%22%20fill%3D%22%23a3e635%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%2F%3E%3Ccircle%20cx%3D%2254%22%20cy%3D%2270%22%20r%3D%225%22%20fill%3D%22%2314532d%22%2F%3E%3Ccircle%20cx%3D%2274%22%20cy%3D%2270%22%20r%3D%225%22%20fill%3D%22%2314532d%22%2F%3E%3Cpath%20d%3D%22M56%2084q8%206%2016%200%22%20fill%3D%22none%22%20stroke%3D%22%2314532d%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M64%2048q-2-16%2014-22%204%2016-14%2022z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M96%2098q4-10%2010-6-2%208-10%206z%22%20fill%3D%22%23fde047%22%2F%3E%3C%2Fsvg%3E",
 url: "https://devparktools.github.io/Mini_KkomuriGarden/"
@@ -1567,7 +1581,6 @@ url: "https://devparktools.github.io/Mini_KkomuriGarden/"
 {
 name: "왁스볼 공장",
 genre: "웹 · 캐주얼",
-tag: "NEW",
 desc: "왁스볼을 여러 도구로 부수며 스트레스를 푸는 힐링 3D 게임.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fdba74%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%239a3412%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2268%22%20r%3D%2238%22%20fill%3D%22%23ef4444%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M40%2052q24-14%2048%200M32%2070q32%2012%2064%200%22%20fill%3D%22none%22%20stroke%3D%22%23fecaca%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M62%2032l6%2014-10%208%2012%2010-8%2012%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M96%2022l12%2012-26%2026-12-12z%22%20fill%3D%22%2394a3b8%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%2F%3E%3C%2Fsvg%3E",
 url: "https://devparktools.github.io/Mini_WaxFactory/"
@@ -1575,7 +1588,6 @@ url: "https://devparktools.github.io/Mini_WaxFactory/"
 {
 name: "나란히 달리기",
 genre: "웹 · 대전",
-tag: "NEW",
 desc: "화면을 반으로 나눠 둘이 동시에 달리는 3D 러닝 대결. AI 대전, 2인 대결, 보스 레이스까지.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232dd4bf%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231e3a8a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Cpath%20d%3D%22M64%2012v104%22%20stroke%3D%22%23fff%22%20stroke-width%3D%225%22%20stroke-dasharray%3D%228%208%22%2F%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2240%22%20r%3D%2211%22%20fill%3D%22%23fde047%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M38%2052v26l-14%2018M38%2062l-16%208M38%2062l14%2010M38%2078l14%2018%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2240%22%20r%3D%2211%22%20fill%3D%22%23fb7185%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M90%2052v26l-14%2018M90%2062l-16%208M90%2062l14%2010M90%2078l14%2018%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E",
 url: "https://devparktools.github.io/Mini_SideBySideRun/"
@@ -1811,7 +1823,6 @@ url: "https://devparktools.github.io/Mini_StarFleet/"
 {
 name: "던전 앞 잡화점",
 genre: "시뮬레이션",
-tag: "NEW",
 desc: "던전 앞 작은 노점을 전설의 상점으로! 출퇴근길 10분 도트 경영 시뮬레이션.",
 icon: "https://play-lh.googleusercontent.com/biYWXMQT_kJYZ20kilUtO23nGX7go9urw__uMpZ3TtW95Ii06Vfv4xP_tW3_djf_-eMpxJGcYEaVDq_figsqauM=s128",
 url: "https://dungeonfrontshop.web.app",
@@ -1820,7 +1831,6 @@ stores: [{ label: "구글 플레이", url: "https://play.google.com/store/apps/d
 {
 name: "룬 아센드",
 genre: "카드",
-tag: "NEW",
 desc: "원소 카드로 룬을 새기고 융합을 터뜨리는 덱빌딩 로그라이크. 여섯 직업으로 별의 탑에 오르세요.",
 icon: "https://play-lh.googleusercontent.com/6Z1_zUOqvAwImpTBC70a0QAimC-zdCGMLZwbMJuzskpVjw7QUWIB-5zDVH_rZSKAovQrocMRLq9xTJ3RUOQziw=s128",
 url: "https://runehand-93a17.web.app",
@@ -1829,7 +1839,6 @@ stores: [{ label: "구글 플레이", url: "https://play.google.com/store/apps/d
 {
 name: "왕국 디펜스 M",
 genre: "전략",
-tag: "NEW",
 desc: "타워를 세우고 영웅을 이끌어 몰려오는 적에게서 왕국을 지켜라!",
 icon: "https://play-lh.googleusercontent.com/tsXFBKZFBAXTtqxWGT2CRH0BB5IwMYIxX9hhfxlI6xrPGh28fMXV8tieC4z3A_wyiEhIq5HhV6lKkVktqRJ_ng=s128",
 url: "https://kingdom-defense-m.web.app",
@@ -1947,6 +1956,7 @@ avatarAlt: "프로필 사진",
 tabsAria: "포트폴리오 메뉴",
 langAria: "언어",
 tabs: ["🎮 내 게임", "💼 의뢰 · 강의"],
+searchPh: "게임 이름이나 장르로 찾기",
 hintWorks: "게임을 누르면 바로 플레이하거나 스토어로 이동해요",
 hintServices: "카드를 눌러 가격과 상세 내용을 확인하세요",
 svcCats: ["전체", "강의·상담", "개발", "출시·QA", "홍보"],
@@ -2009,6 +2019,7 @@ avatarAlt: "Profile photo",
 tabsAria: "Portfolio menu",
 langAria: "Language",
 tabs: ["🎮 My Games", "💼 Hire me · Lessons"],
+searchPh: "Search games by name or genre",
 hintWorks: "Tap a game to play it or open its store page",
 hintServices: "Tap a card to see pricing and details",
 svcCats: ["All", "Lessons", "Development", "Release & QA", "Promotion"],
@@ -2779,6 +2790,7 @@ avatarAlt: "プロフィール写真",
 tabsAria: "ポートフォリオメニュー",
 langAria: "言語",
 tabs: ["🎮 ゲーム", "💼 依頼・レッスン"],
+searchPh: "ゲーム名・ジャンルで検索",
 hintWorks: "ゲームをタップすると、すぐ遊べる・またはストアへ移動します",
 hintServices: "カードをタップして料金と詳細を確認",
 svcCats: ["すべて", "講座・相談", "開発", "リリース・QA", "宣伝"],
@@ -3549,6 +3561,7 @@ avatarAlt: "头像",
 tabsAria: "作品集菜单",
 langAria: "语言",
 tabs: ["🎮 我的游戏", "💼 委托 · 教学"],
+searchPh: "按名称或类型搜索游戏",
 hintWorks: "点击游戏即可直接游玩或前往商店",
 hintServices: "点击卡片查看价格和详情",
 svcCats: ["全部", "教学·咨询", "开发", "上架·QA", "推广"],
@@ -4344,7 +4357,7 @@ if (partial) return tr || [];
 return tr && tr.length === base.length ? tr : base;
 }
 
-const NAME_EN = {"오로라 스키점프":"Aurora Ski Jump","거울 레이저":"Mirror Beam","무지개 물감 폭탄":"Color Bomb","슬라임 군단":"Slime Army","용암 서핑":"Lava Surf","행성 충돌":"Planet Crash","드래곤 비행":"Dragon Flight","번개 연결":"Thunder Chain","쫀득 쿠키 가게":"Chewy Cookie Shop","동물 합창단 대소동":"Animal Choir Chaos","꼬물이 정원":"Kkomuri Garden","왁스볼 공장":"Wax Ball Factory","나란히 달리기":"Side by Side Run","힘내라 응원단":"Cheer Beat","갈림길 이야기":"Soul Tale","정상 도전기":"Peak Dash","물풍선 대작전":"Splash Arena","협곡 듀오전":"Duo Rift","모래시계 모험":"Hourglass Quest","던전 주먹왕":"Dungeon Brawler","등불 기사":"Lantern Knight","블록 쌓기 대결":"Block Rush","하늘의 에이스":"Sky Ace","달려라 총잡이":"Run & Gun","대포팔 사냥꾼":"Cannon Hunter","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","맞짱 격투":"Versus Fighter","영웅 전쟁":"Hero Siege RTS","초고속 질주":"Speed Rush","별바다 함대":"Star Fleet","통통 별 튀기기":"Bounce Hop","벽돌 와르르":"Brick Rush","괴물 수집 모험":"Monster Quest","월요일 파괴자":"Time Rift","열받는 미로":"Neon Maze","퇴근 전쟁":"Chicken Barrage","야근의 성":"Night Castle","퇴근길 대난투":"Commute Brawl","퇴근 던전":"Overtime Dungeon","눈물겨운 퇴근길":"Droplet Depths","퇴사광부":"Deep Delve","삽질 퀘스트":"Dig Quest"};
+const NAME_EN = {"크리스털 핀볼":"Crystal Pinball","유리성 파괴":"Glass Break","오로라 스키점프":"Aurora Ski Jump","거울 레이저":"Mirror Beam","무지개 물감 폭탄":"Color Bomb","슬라임 군단":"Slime Army","용암 서핑":"Lava Surf","행성 충돌":"Planet Crash","드래곤 비행":"Dragon Flight","번개 연결":"Thunder Chain","쫀득 쿠키 가게":"Chewy Cookie Shop","동물 합창단 대소동":"Animal Choir Chaos","꼬물이 정원":"Kkomuri Garden","왁스볼 공장":"Wax Ball Factory","나란히 달리기":"Side by Side Run","힘내라 응원단":"Cheer Beat","갈림길 이야기":"Soul Tale","정상 도전기":"Peak Dash","물풍선 대작전":"Splash Arena","협곡 듀오전":"Duo Rift","모래시계 모험":"Hourglass Quest","던전 주먹왕":"Dungeon Brawler","등불 기사":"Lantern Knight","블록 쌓기 대결":"Block Rush","하늘의 에이스":"Sky Ace","달려라 총잡이":"Run & Gun","대포팔 사냥꾼":"Cannon Hunter","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","맞짱 격투":"Versus Fighter","영웅 전쟁":"Hero Siege RTS","초고속 질주":"Speed Rush","별바다 함대":"Star Fleet","통통 별 튀기기":"Bounce Hop","벽돌 와르르":"Brick Rush","괴물 수집 모험":"Monster Quest","월요일 파괴자":"Time Rift","열받는 미로":"Neon Maze","퇴근 전쟁":"Chicken Barrage","야근의 성":"Night Castle","퇴근길 대난투":"Commute Brawl","퇴근 던전":"Overtime Dungeon","눈물겨운 퇴근길":"Droplet Depths","퇴사광부":"Deep Delve","삽질 퀘스트":"Dig Quest"};
 
 function localize(lang) {
 LANG = lang;
@@ -4801,6 +4814,8 @@ for (let i = 0; i < w.stores.length; i++) if (/play\.google\.com/.test(w.stores[
 return false;
 }
 
+const SHOTS = new Set(["AuroraJump","Chewy-Cookie-Shop","ColorBomb","CrystalPinball","DragonRide","GlassBreak","LavaSurf","Mini_AnimalChoir","Mini_ArmCannon","Mini_BeltFighter","Mini_BlockDrop","Mini_BounceBall","Mini_BrickBreaker","Mini_CheerRhythm","Mini_ClimbDash","Mini_CommuteBrawl","Mini_CommuteWar","Mini_DatingApp","Mini_DeepDelve","Mini_DigQuest","Mini_DropletDepths","Mini_HeroRTS","Mini_KkomuriGarden","Mini_LanternKnight","Mini_MondayBreaker","Mini_MonsterQuest","Mini_NightShiftCastle","Mini_OvertimeDungeon","Mini_RageMaze","Mini_RunGun","Mini_SideBySideRun","Mini_SkyAce","Mini_SoulStory","Mini_SpeedRunner","Mini_StarFleet","Mini_StudyTimer","Mini_SwordAdventure","Mini_VersusFighter","Mini_Voca","Mini_WaterBalloon","Mini_WaxFactory","MirrorBeam","MoonDate","PlanetMerge","SlimeArmy","ThunderChain"]);
+
 function buildGame(i) {
 const w = D.works[i];
 const direct = w.url && !w.stores;
@@ -4810,8 +4825,21 @@ b.type = "button";
 b.dataset.index = i;
 b.setAttribute("aria-label", direct ? fmt(U.playAria, { n: w.name }) : fmt(U.detail, { n: w.name }));
 const gp = isGP(w);
-b.appendChild(img(w.icon, null, w.name, gp ? 76 : 52, gp ? 76 : 52, BOX_FALLBACK));
+const repo = !gp && w.url ? (w.url.match(/devparktools\.github\.io\/([^/]+)\//) || [])[1] : null;
+if (gp) {
+b.appendChild(img(w.icon, null, w.name, 76, 76, BOX_FALLBACK));
+} else {
+b.classList.add("card");
+if (plat === "maple") b.classList.add("pinned");
+const hasShot = SHOTS.has(repo);
+const box = el("span", hasShot ? "shot" : "shot noshot");
+const pic = img(hasShot ? "assets/shots/" + repo + ".jpg" : w.icon, null, w.name, hasShot ? 400 : 64, hasShot ? 300 : 64, BOX_FALLBACK);
+pic.loading = "lazy";
+box.appendChild(pic);
+b.appendChild(box);
+}
 b.appendChild(el("strong", null, w.name));
+if (!gp) b.appendChild(el("span", "gp-desc", w.desc));
 b.appendChild(el("span", "pill", w.genre));
 if (gp) {
 b.classList.add("gp");
@@ -4829,6 +4857,11 @@ return b;
 
 function buildWorks() {
 const wrap = el("div");
+const search = el("input", "search");
+search.type = "search";
+search.placeholder = "🔍 " + U.searchPh;
+search.setAttribute("aria-label", U.searchPh);
+wrap.appendChild(search);
 const utilSlot = el("div");
 const gpBox = el("div", "gp-sec");
 gpBox.id = "gpSection";
@@ -4855,8 +4888,8 @@ chips.appendChild(c);
 }
 wrap.appendChild(chips);
 
-const grid = el("div", "games");
-const utilGrid = el("div", "games");
+const grid = el("div", "games cards");
+const utilGrid = el("div", "games cards");
 const games = [];
 let utilCount = 0;
 for (let i = 0; i < D.works.length; i++) {
@@ -4887,11 +4920,12 @@ utilSlot.appendChild(utilGrid);
 
 let curCat = CATS[0];
 let webOpen = false;
+let gpOpen = false;
 function applyWeb() {
 let total = 0;
 for (let i = 0; i < games.length; i++) {
 if (BASE.works[i].kind === "util" || isGP(BASE.works[i])) continue;
-const ok = workMatches(BASE.works[i], curCat);
+const ok = workMatches(BASE.works[i], curCat) || /maplestoryworlds/.test(BASE.works[i].url || "");
 if (ok) total++;
 games[i].hidden = !ok || (!webOpen && total > WEB_LIMIT);
 }
@@ -4903,6 +4937,45 @@ webMore.textContent = webOpen ? U.less : U.more + " (+" + (total - WEB_LIMIT) + 
 webMore.hidden = true;
 }
 }
+const norm = function (t) { return (t || "").toLowerCase().replace(/\s+/g, ""); };
+const keys = D.works.map(function (w, i) {
+const o = BASE.works[i];
+return norm([w.name, o.name, w.genre, o.genre, w.desc, o.desc].join("|"));
+});
+const webHint = webHead.nextSibling;
+function applySearch() {
+const q = norm(search.value);
+const on = q.length > 0;
+gpBox.hidden = on;
+chips.hidden = on;
+webHint.hidden = on;
+const gpBtn = wrap.querySelector(".gp-more");
+if (gpBtn) gpBtn.hidden = on;
+if (!on) {
+webHead.hidden = false;
+utilSlot.hidden = false;
+for (let i = 0; i < games.length; i++) games[i].hidden = false;
+if (gpBtn) gpBtn.textContent = U.more + " (+" + (gpGrid.children.length - GP_LIMIT) + ")";
+for (let i = GP_LIMIT; i < gpGrid.children.length; i++) gpGrid.children[i].hidden = true;
+gpOpen = false;
+applyWeb();
+return;
+}
+let web = 0, util = 0, total = 0;
+for (let i = 0; i < games.length; i++) {
+const ok = keys[i].indexOf(q) >= 0;
+games[i].hidden = !ok;
+if (!ok) continue;
+total++;
+if (BASE.works[i].kind === "util") util++;
+else if (!isGP(BASE.works[i])) web++;
+}
+webHead.hidden = web === 0;
+utilSlot.hidden = util === 0;
+webMore.hidden = true;
+empty.hidden = total > 0;
+}
+search.addEventListener("input", applySearch);
 chips.addEventListener("click", function (e) {
 const c = e.target.closest("button.chip");
 if (!c) return;
@@ -4922,7 +4995,6 @@ const gpTotal = gpItems.length;
 for (let i = GP_LIMIT; i < gpTotal; i++) gpItems[i].hidden = true;
 const gpMore = el("button", "more-btn gp-more", U.more + " (+" + (gpTotal - GP_LIMIT) + ")");
 gpMore.type = "button";
-let gpOpen = false;
 gpMore.addEventListener("click", function () {
 gpOpen = !gpOpen;
 for (let i = GP_LIMIT; i < gpTotal; i++) gpItems[i].hidden = !gpOpen;
