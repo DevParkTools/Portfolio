@@ -1453,6 +1453,14 @@ icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F200
 url: "https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/"
 },
 {
+name: "행성 충돌",
+genre: "웹 · 퍼즐",
+tag: "NEW",
+desc: "같은 행성을 합쳐 태양까지 키우는 3D 퍼즐. 100개 스테이지와 10종의 보스를 즐겨 보세요.",
+icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20128%20128%27%3E%3Crect%20width%3D%27128%27%20height%3D%27128%27%20rx%3D%2728%27%20fill%3D%27%23150a33%27/%3E%3Ccircle%20cx%3D%2762%27%20cy%3D%2766%27%20r%3D%2734%27%20fill%3D%27%23ffc53d%27/%3E%3Ccircle%20cx%3D%2750%27%20cy%3D%2760%27%20r%3D%275%27%20fill%3D%27%232a1600%27/%3E%3Ccircle%20cx%3D%2774%27%20cy%3D%2760%27%20r%3D%275%27%20fill%3D%27%232a1600%27/%3E%3Cpath%20d%3D%27M52%2077q10%208%2020%200%27%20stroke%3D%27%232a1600%27%20stroke-width%3D%274%27%20fill%3D%27none%27%20stroke-linecap%3D%27round%27/%3E%3Ccircle%20cx%3D%27102%27%20cy%3D%2730%27%20r%3D%2713%27%20fill%3D%27%2338bdf8%27/%3E%3Ccircle%20cx%3D%2725%27%20cy%3D%27102%27%20r%3D%2710%27%20fill%3D%27%23c084fc%27/%3E%3C/svg%3E",
+url: "https://devparktools.github.io/PlanetMerge/"
+},
+{
 name: "크리스털 핀볼",
 genre: "웹 · 아케이드",
 tag: "NEW",
@@ -2013,8 +2021,11 @@ about: [
 ],
 descs: [
 "A MapleStory Worlds survivor game where you mow down waves of monsters.",
+"A 3D puzzle where you merge matching planets until you grow a Sun. 100 stages and 10 bosses.",
+"A 3D pinball game where up to 30 crystal balls pour out, with 60 stages and 6 bosses.",
 "A Roblox space-pet game: hatch eggs, collect and merge pets, and explore the Moon and Mars.",
 "A 3D flight game: ride a dragon over a sea of clouds, smash crystals and defeat bosses.",
+"A 3D destruction game: pull and launch an iron ball to bring down glass castles. 100 stages and 7 kinds of balls.",
 "A 3D chain-lightning action game: tap to strike and shock enemies one after another across 10 regions with bosses.",
 "Stretch and shape soft dough, then bake it in a 3D cookie shop. Which cookie are you? Try the personality test too.",
 "A 3D rhythm game where you lead an animal choir on the beat. Find out what kind of rhythm sense you have.",
@@ -2775,8 +2786,11 @@ about: [
 ],
 descs: [
 "押し寄せるモンスターを一掃する、メイプルストーリーワールドのサバイバーゲーム。",
+"同じ惑星を合体させて太陽まで育てる3Dパズル。100ステージと10体のボスを楽しめます。",
+"水晶玉が最大30個まであふれ出す3Dピンボール。60ステージと6体のボスが登場します。",
 "卵を孵化させてペットを集め・合成し、月や火星を探索するRobloxの宇宙ペットゲーム。",
 "ドラゴンに乗って雲海を飛び、クリスタルを壊してボスを倒す3Dフライトゲーム。",
+"鉄球を引いて放ち、ガラスの城を崩す3D破壊ゲーム。100ステージと7種のボールを楽しめます。",
 "タップした場所に雷を落とし、敵を次々と感電させる3D連鎖アクション。10の地域とボスに挑戦しよう。",
 "やわらかい生地を伸ばして形を作り、クッキーを焼く3Dクッキーショップ。あなたはどんなクッキー？性格テストもどうぞ。",
 "拍に合わせて動物合唱団を率いる3Dリズムゲーム。あなたのリズム感タイプを診断しましょう。",
@@ -3537,8 +3551,11 @@ about: [
 ],
 descs: [
 "横扫蜂拥而来的怪物,新枫之谷世界的生存游戏。",
+"合并相同的行星，一路培育出太阳的3D益智游戏。含100个关卡和10个首领。",
+"水晶球最多30个倾泻而出的3D弹珠台。含60个关卡和6个首领。",
 "孵化蛋、收集并合成宠物、探索月球与火星的Roblox太空宠物游戏。",
 "骑龙飞越云海,击碎水晶、打倒首领的3D飞行游戏。",
+"拉动并发射铁球、摧毁玻璃城堡的3D破坏游戏。含100个关卡和7种球。",
 "点击落下闪电，让敌人接连触电的3D连锁动作游戏。挑战10个地区和首领吧。",
 "拉伸捏塑软糯的面团并烘焙成饼干的3D饼干店。你是哪种饼干？还可以做性格测试。",
 "跟着节拍带领动物合唱团的3D节奏游戏。测测你是哪种节奏感类型。",
@@ -4272,7 +4289,7 @@ if (partial) return tr || [];
 return tr && tr.length === base.length ? tr : base;
 }
 
-const NAME_EN = {"드래곤 비행":"Dragon Flight","번개 연결":"Thunder Chain","쫀득 쿠키 가게":"Chewy Cookie Shop","동물 합창단 대소동":"Animal Choir Chaos","꼬물이 정원":"Kkomuri Garden","왁스볼 공장":"Wax Ball Factory","나란히 달리기":"Side by Side Run","힘내라 응원단":"Cheer Beat","갈림길 이야기":"Soul Tale","정상 도전기":"Peak Dash","물풍선 대작전":"Splash Arena","협곡 듀오전":"Duo Rift","모래시계 모험":"Hourglass Quest","던전 주먹왕":"Dungeon Brawler","등불 기사":"Lantern Knight","블록 쌓기 대결":"Block Rush","하늘의 에이스":"Sky Ace","달려라 총잡이":"Run & Gun","대포팔 사냥꾼":"Cannon Hunter","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","맞짱 격투":"Versus Fighter","영웅 전쟁":"Hero Siege RTS","초고속 질주":"Speed Rush","별바다 함대":"Star Fleet","통통 별 튀기기":"Bounce Hop","벽돌 와르르":"Brick Rush","괴물 수집 모험":"Monster Quest","월요일 파괴자":"Time Rift","열받는 미로":"Neon Maze","퇴근 전쟁":"Chicken Barrage","야근의 성":"Night Castle","퇴근길 대난투":"Commute Brawl","퇴근 던전":"Overtime Dungeon","눈물겨운 퇴근길":"Droplet Depths","퇴사광부":"Deep Delve","삽질 퀘스트":"Dig Quest"};
+const NAME_EN = {"행성 충돌":"Planet Merge","드래곤 비행":"Dragon Flight","번개 연결":"Thunder Chain","쫀득 쿠키 가게":"Chewy Cookie Shop","동물 합창단 대소동":"Animal Choir Chaos","꼬물이 정원":"Kkomuri Garden","왁스볼 공장":"Wax Ball Factory","나란히 달리기":"Side by Side Run","힘내라 응원단":"Cheer Beat","갈림길 이야기":"Soul Tale","정상 도전기":"Peak Dash","물풍선 대작전":"Splash Arena","협곡 듀오전":"Duo Rift","모래시계 모험":"Hourglass Quest","던전 주먹왕":"Dungeon Brawler","등불 기사":"Lantern Knight","블록 쌓기 대결":"Block Rush","하늘의 에이스":"Sky Ace","달려라 총잡이":"Run & Gun","대포팔 사냥꾼":"Cannon Hunter","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","맞짱 격투":"Versus Fighter","영웅 전쟁":"Hero Siege RTS","초고속 질주":"Speed Rush","별바다 함대":"Star Fleet","통통 별 튀기기":"Bounce Hop","벽돌 와르르":"Brick Rush","괴물 수집 모험":"Monster Quest","월요일 파괴자":"Time Rift","열받는 미로":"Neon Maze","퇴근 전쟁":"Chicken Barrage","야근의 성":"Night Castle","퇴근길 대난투":"Commute Brawl","퇴근 던전":"Overtime Dungeon","눈물겨운 퇴근길":"Droplet Depths","퇴사광부":"Deep Delve","삽질 퀘스트":"Dig Quest"};
 
 function localize(lang) {
 LANG = lang;
