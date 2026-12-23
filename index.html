@@ -236,6 +236,21 @@ background: var(--card); color: var(--text); text-align: left; overflow: hidden;
 .check li::before { content: "✓"; position: absolute; left: 0; color: #0f9d58; font-weight: 800; }
 .dot li::before { content: "•"; position: absolute; left: 6px; color: var(--sub); }
 .pkgs { display: grid; gap: 8px; }
+.lec { margin: 10px 0 14px; border: 2px solid var(--accent); border-radius: 18px; overflow: hidden; background: var(--card); }
+.lec[hidden] { display: none; }
+.lec .lec-img { display: block; width: 100%; aspect-ratio: 652 / 488; max-height: 260px; object-fit: cover; }
+.lec-body { display: grid; gap: 10px; padding: 14px; }
+.lec h3 { margin: 0; font-size: 1.15rem; font-weight: 800; line-height: 1.35; }
+.lec p { margin: 0; color: var(--sub); font-size: 0.84rem; line-height: 1.5; }
+.lec-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.lec-tags .pill { font-size: 0.74rem; padding: 3px 10px; }
+.lec-steps { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.lec-steps li { padding: 9px 12px; border-radius: 12px; background: var(--chip); font-size: 0.82rem; line-height: 1.45; }
+.lec-exp { display: grid; gap: 4px; font-size: 0.8rem; font-weight: 700; line-height: 1.45; }
+.lec .pkg:nth-child(2) { border: 2px solid var(--accent); background: var(--accent-soft); }
+.lec-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.lec-actions .btn:first-child { grid-column: 1 / -1; }
+.lec-actions button.btn { border: 0; cursor: pointer; font: inherit; font-weight: 700; }
 .pkg { padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
 .pkg-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
 .pkg-top strong { font-size: 0.86rem; }
@@ -1962,6 +1977,10 @@ hook: "설치 없이 바로 플레이 가능한 게임 {n}개",
 more: "더보기",
 less: "접기",
 kakao: "카카오톡 문의",
+lecApply: "크몽에서 강의 신청",
+lecDetail: "상세 보기",
+lecSteps: "이렇게 배워요",
+lecPrice: "수강료",
 kmongProfile: "크몽 프로필",
 kmongApply: "크몽에서 신청",
 reviewsTitle: "수강 후기",
@@ -2025,6 +2044,10 @@ hook: "{n} games you can play instantly, no install",
 more: "Show more",
 less: "Show less",
 kakao: "Contact on KakaoTalk",
+lecApply: "Book on Kmong",
+lecDetail: "Details",
+lecSteps: "What you learn",
+lecPrice: "Pricing",
 kmongProfile: "Kmong profile",
 kmongApply: "Order on Kmong",
 reviewsTitle: "Student reviews (original Korean)",
@@ -2796,6 +2819,10 @@ hook: "インストール不要ですぐ遊べるゲーム{n}本",
 more: "もっと見る",
 less: "閉じる",
 kakao: "カカオトークで問い合わせ",
+lecApply: "Kmongで申し込む",
+lecDetail: "詳しく見る",
+lecSteps: "学ぶ内容",
+lecPrice: "受講料",
 kmongProfile: "Kmongプロフィール",
 kmongApply: "Kmongで依頼する",
 reviewsTitle: "受講レビュー(韓国語原文)",
@@ -3567,6 +3594,10 @@ hook: "无需安装即可畅玩的游戏 {n} 款",
 more: "展开更多",
 less: "收起",
 kakao: "通过KakaoTalk咨询",
+lecApply: "在Kmong报名",
+lecDetail: "查看详情",
+lecSteps: "学习内容",
+lecPrice: "课程价格",
 kmongProfile: "Kmong主页",
 kmongApply: "在Kmong下单",
 reviewsTitle: "学员评价(韩文原文)",
@@ -4538,9 +4569,55 @@ document.getElementById("footer").textContent = "© " + new Date().getFullYear()
 
 const SVC_CAT = [1, 3, 2, 2, 3, 2, 2, 1, 3, 4, 4];
 
+const LEC_URL = "https://kmong.com/gig/578652";
+
 function ratingKey(s) {
 const m = /([\d.]+)\s*\((\d+)\)/.exec(s.rating || "");
 return m ? [parseFloat(m[1]), parseInt(m[2], 10)] : [0, 0];
+}
+
+function buildLecture(s) {
+const box = el("article", "lec");
+box.appendChild(img(s.image, "lec-img", s.title, 652, 488, BOX_FALLBACK));
+const body = el("div", "lec-body");
+const tags = el("div", "lec-tags");
+if (s.badge) tags.appendChild(el("span", "pill", s.badge));
+if (s.rating) tags.appendChild(el("span", "pill", s.rating));
+if (s.sales) tags.appendChild(el("span", "pill", s.sales));
+body.appendChild(tags);
+body.appendChild(el("h3", null, s.title));
+body.appendChild(el("p", null, s.tagline));
+const exp = el("div", "lec-exp");
+for (const a of D.about.slice(-2)) exp.appendChild(el("span", null, "🎓 " + a.text));
+body.appendChild(exp);
+body.appendChild(el("h3", "sec-head", U.lecSteps));
+const steps = el("ul", "lec-steps");
+for (const t of s.process.slice(2, 5)) steps.appendChild(el("li", null, t));
+body.appendChild(steps);
+body.appendChild(el("h3", "sec-head", U.lecPrice));
+const pkgs = el("div", "pkgs");
+for (const k of s.packages) {
+const pk = el("div", "pkg");
+const top = el("div", "pkg-top");
+top.appendChild(el("strong", null, k.name));
+top.appendChild(el("b", null, k.price));
+pk.appendChild(top);
+pk.appendChild(el("p", null, k.desc));
+pkgs.appendChild(pk);
+}
+body.appendChild(pkgs);
+const actions = el("div", "lec-actions");
+actions.appendChild(link(s.url, "btn kmong", U.lecApply));
+actions.appendChild(iconLink(P.kakao, "btn kakao", ICONS.kakao, U.kakao));
+const more = el("button", "btn ghost", U.lecDetail);
+more.type = "button";
+more.addEventListener("click", function () {
+openService(s);
+});
+actions.appendChild(more);
+body.appendChild(actions);
+box.appendChild(body);
+return box;
 }
 
 function buildServices() {
@@ -4557,6 +4634,9 @@ chips.appendChild(b);
 chipBtns.push(b);
 }
 outer.appendChild(chips);
+const lecIndex = BASE.services.findIndex(function (x) { return x.url === LEC_URL; });
+const lec = lecIndex >= 0 ? buildLecture(D.services[lecIndex]) : null;
+if (lec) outer.appendChild(lec);
 const root = el("div", "list");
 outer.appendChild(root);
 const order = [];
@@ -4568,6 +4648,7 @@ return ry[0] - rx[0] || ry[1] - rx[1] || x - y;
 });
 for (let k = 0; k < order.length; k++) {
 const i = order[k];
+if (i === lecIndex) continue;
 const s = D.services[i];
 const a = el("a", "item");
 a.href = "#";
@@ -4600,6 +4681,7 @@ const b = e.target.closest("button.chip");
 if (!b) return;
 const sel = b.dataset.sc;
 for (let c = 0; c < chipBtns.length; c++) chipBtns[c].setAttribute("aria-pressed", chipBtns[c] === b ? "true" : "false");
+if (lec) lec.hidden = sel !== "0" && sel !== String(SVC_CAT[lecIndex]);
 const items = root.children;
 for (let k = 0; k < items.length; k++) items[k].hidden = sel !== "0" && items[k].dataset.sc !== sel;
 });
