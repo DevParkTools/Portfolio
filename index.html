@@ -70,7 +70,7 @@ padding: calc(14px + env(safe-area-inset-top)) 14px calc(96px + env(safe-area-in
 }
 .card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); }
 .top { position: relative; overflow: hidden; }
-.banner { height: 68px; background: linear-gradient(120deg, var(--accent), var(--accent-2)); }
+.banner { height: 104px; background: url("assets/3d/banner.jpg") center / cover no-repeat, linear-gradient(120deg, var(--accent), var(--accent-2)); }
 .theme-btn {
 position: absolute; top: 12px; right: 56px;
 width: 36px; height: 36px; display: grid; place-items: center;
@@ -162,6 +162,9 @@ font-size: 0.92rem; font-weight: 800; white-space: nowrap; cursor: pointer;
 }
 .tab[aria-selected="true"] { background: var(--accent); color: #fff; }
 .tab:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--accent); }
+.tab { display: flex; align-items: center; justify-content: center; gap: 6px; }
+.tab .ico3d { width: 34px; height: 34px; }
+.tab .ico3d, .plat .ico3d { pointer-events: none; }
 .panel { padding: 10px; }
 .panel[hidden] { display: none; }
 .list { display: grid; gap: 8px; }
@@ -353,7 +356,7 @@ opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s 
 }
 @media (min-width: 720px) {
 .app { padding-top: 32px; }
-.banner { height: 84px; }
+.banner { height: 124px; }
 .top-body { padding: 0 24px 24px; }
 .avatar { width: 88px; height: 88px; }
 .who { margin-top: -40px; }
@@ -371,7 +374,7 @@ opacity: 0; pointer-events: none; transition: opacity 0.2s ease, transform 0.2s 
 .top { grid-row: 1 / span 2; }
 .content { grid-column: 2; grid-row: 2; }
 .app { max-width: 1120px; display: grid; grid-template-columns: 360px minmax(0, 1fr); gap: 24px; align-items: start; padding: 40px 28px 48px; }
-.banner { height: 96px; }
+.banner { height: 112px; }
 .top-body { padding: 0 24px 24px; }
 .avatar { width: 104px; height: 104px; }
 .who { flex-direction: column; gap: 10px; margin-top: -52px; }
@@ -432,6 +435,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .plats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 12px; }
 .plat { min-height: 38px; padding: 0 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); color: var(--sub); font-size: 0.78rem; font-weight: 800; cursor: pointer; }
 .plat[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.plat { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding-top: 5px; padding-bottom: 5px; }
+.plat .ico3d { width: 30px; height: 30px; }
+.gp-sec { position: relative; padding-right: 76px; }
+.gp-sec::after { content: ""; position: absolute; right: 8px; top: 50%; width: 64px; height: 64px; transform: translateY(-50%); background: url("assets/3d/trophy.png") center / contain no-repeat; }
 @media (max-width: 400px) { .plat { padding: 0 1px; font-size: 0.7rem; letter-spacing: -0.04em; white-space: nowrap; } }
 @media (max-width: 559px) {
 .games.cards, .games.featured { gap: 6px; }
@@ -4968,11 +4975,17 @@ search.placeholder = "🔍 " + U.searchPh;
 search.setAttribute("aria-label", U.searchPh);
 wrap.appendChild(search);
 const PLATS = ["all", "store", "web", "etc"];
+const PLAT_ICONS = ["grid", "bag", "globe", "cube"];
 const platRow = el("div", "plats");
 platRow.setAttribute("role", "group");
 const platBtns = [];
 for (let i = 0; i < PLATS.length; i++) {
-const t = el("button", "plat", U.plats[i]);
+const t = el("button", "plat");
+const pi = el("img", "ico3d");
+pi.src = "assets/3d/" + PLAT_ICONS[i] + ".png";
+pi.alt = "";
+t.appendChild(pi);
+t.appendChild(el("span", null, U.plats[i]));
 t.type = "button";
 t.dataset.plat = PLATS[i];
 t.setAttribute("aria-pressed", i === 0 ? "true" : "false");
@@ -5136,7 +5149,12 @@ const panels = new Array(TAB_IDS.length);
 const tf = document.createDocumentFragment();
 const pf = document.createDocumentFragment();
 for (let i = 0; i < TAB_IDS.length; i++) {
-const t = el("button", "tab", U.tabs[i]);
+const t = el("button", "tab");
+const ti = el("img", "ico3d");
+ti.src = "assets/3d/" + (i === 0 ? "pad" : "case") + ".png";
+ti.alt = "";
+t.appendChild(ti);
+t.appendChild(el("span", null, U.tabs[i].replace(/^\S+\s/, "")));
 t.type = "button";
 t.id = "tab-" + TAB_IDS[i];
 t.setAttribute("role", "tab");
