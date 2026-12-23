@@ -4866,7 +4866,7 @@ dlg.appendChild(stores);
 dlg.showModal();
 }
 
-const CATS = ["전체", "바로 플레이", "액션", "RPG·전략", "퍼즐·캐주얼"];
+const CATS = ["전체", "액션", "RPG·전략", "퍼즐·캐주얼"];
 const GENRE_RULES = [
 ["액션", /액션|AOS|서바이버|아케이드|플랫포머|대전|슈팅/],
 ["RPG·전략", /RPG|전략|모험|시뮬레이션|방치형|카드|보드게임/],
@@ -4949,13 +4949,13 @@ b.appendChild(box);
 }
 b.appendChild(el("strong", null, w.name));
 b.appendChild(el("span", "gp-desc", w.desc));
-b.appendChild(el("span", "pill", w.genre));
+if (plat !== "web") b.appendChild(el("span", "pill", w.genre));
 if (gp) {
 b.classList.add("gp");
 b.appendChild(el("span", "play-badge", "▶ " + U.plats[1]));
 } else if (w.url) {
 b.classList.add("playable");
-b.appendChild(el("span", "play-badge", U.playBadge));
+if (plat !== "web") b.appendChild(el("span", "play-badge", U.playBadge));
 }
 if (w.tag) {
 const k = w.tag.toLowerCase();
