@@ -202,16 +202,7 @@ display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overf
 .gp-sec { margin: 4px 0 12px; padding: 14px 14px 12px; border-radius: 16px; background: linear-gradient(120deg, #0f9d58, #22c55e); color: #fff; }
 .gp-sec h3 { margin: 0 0 4px; font-size: 1.05rem; font-weight: 800; color: #fff; }
 .gp-sec p { margin: 0; font-size: 0.78rem; opacity: 0.92; line-height: 1.45; }
-.games.featured { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
-.game.gp { padding: 18px 10px 12px; gap: 8px; border: 2px solid #16a34a; background: var(--card); }
-.game.gp img { width: 76px; height: 76px; border-radius: 18px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18); }
-.game.gp strong { font-size: 0.88rem; min-height: 2.6em; }
-.game.gp .gp-desc { font-size: 0.68rem; color: var(--sub); line-height: 1.4; min-height: 4.2em; }
-.game.gp .play-badge.gp-badge { background: linear-gradient(120deg, #0f9d58, #22c55e); padding: 5px 12px; font-size: 0.72rem; }
-.games.featured .game.gp::after { content: none; color: #0f9d58; background: none; -webkit-text-fill-color: #0f9d58; }
-.games.featured .game.gp, .games.featured .game.gp:hover { border: 2px solid #16a34a; background: var(--card); }
-.games.featured .game.gp.new, .games.featured .game.gp.hot { box-shadow: 0 0 0 1px #16a34a; }
-@media (min-width: 900px) { .games.featured { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.games.featured { margin-bottom: 18px; }
 .sec-web { margin-top: 6px; }
 .more-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .more { display: block; padding: 11px 6px; border-radius: 12px; background: var(--chip); text-align: center; font-size: 0.82rem; font-weight: 700; }
@@ -431,15 +422,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .channels a > :first-child { box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.35), 0 4px 0 rgba(0, 0, 0, 0.2); }
 .btn:active, .play-hook:active, .tab:active, .plat:active, .chip:active, .more:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2); }
 .chips { padding-bottom: 5px; }
+.game.card.p-web, .game.card.p-store, .game.card.p-both, .game.card.p-web:hover, .game.card.p-store:hover, .game.card.p-both:hover { border: 2px solid var(--accent); background: var(--card); }
+.game.card.p-web.new, .game.card.p-store.new, .game.card.p-both.new, .game.card.p-web.hot, .game.card.p-store.hot, .game.card.p-both.hot { box-shadow: 0 0 0 1px var(--accent); }
+.game.card.gp .shot { background: #0f172a; }
+.game.card.gp .shot img { object-fit: contain; }
+.game.card .play-badge { margin-top: auto; }
 .sheet-cta .btn { padding: 0 4px; white-space: nowrap; font-size: 0.82rem; }
 .sheet-cta .btn .ico3d { width: 24px; height: 24px; margin-right: 4px; }
 .top-games { margin-bottom: 12px; }
-.games.featured .game.gp { padding: 0 0 10px; justify-content: flex-start; }
-.games.featured .game.gp .shot { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; border-radius: 10px 10px 0 0; overflow: hidden; background: #0f172a; }
-.games.featured .game.gp .shot img { width: 100%; height: 100%; border-radius: 0; box-shadow: none; object-fit: contain; }
-.games.featured .game.gp .shot.noshot img { width: 76px; height: 76px; border-radius: 18px; }
-.games.featured .game.gp strong { padding: 0 4px; }
-.games.featured .game.gp .gp-desc { padding: 0 6px; }
 .dlg-shots { display: flex; gap: 8px; margin: 0 0 12px; overflow-x: auto; scroll-snap-type: x mandatory; }
 .dlg-shots img { flex: 0 0 auto; width: auto; height: 220px; max-width: 100%; border-radius: 10px; object-fit: contain; scroll-snap-align: start; }
 .plats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 12px; }
@@ -451,16 +441,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .gp-sec::after { content: ""; position: absolute; right: 8px; top: 50%; width: 64px; height: 64px; transform: translateY(-50%); background: url("assets/3d/trophy.png") center / contain no-repeat; }
 @media (max-width: 400px) { .plat { padding: 0 1px; font-size: 0.7rem; letter-spacing: -0.04em; white-space: nowrap; } }
 @media (max-width: 559px) {
-.games.cards, .games.featured { gap: 6px; }
-.game.card:not(.pinned), .games.featured .game.gp { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+.games.cards { gap: 6px; }
+.game.card:not(.pinned) { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
 .game.card:not(.pinned) strong { padding: 0 3px; font-size: 0.72rem; line-height: 1.3; }
-.game.card:not(.pinned) .gp-desc { display: none; }
-.games.featured .game.gp .gp-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 0; padding: 0 2px; font-size: 0.6rem; }
+.game.card:not(.pinned) .gp-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 4.2em; padding: 0 5px; font-size: 0.6rem; }
 .game.card:not(.pinned)::after { top: 3px; right: 3px; padding: 1px 4px; font-size: 0.42rem; }
 .game.card:not(.pinned) .play-badge { max-width: calc(100% - 6px); white-space: normal; }
-.games.featured .game.gp { padding: 14px 4px 8px; }
-.games.featured .game.gp img { width: 58px; height: 58px; }
-.games.featured .game.gp strong { font-size: 0.74rem; }
 }
 </style>
 </head>
@@ -4944,6 +4930,7 @@ b.setAttribute("aria-label", direct ? fmt(U.playAria, { n: w.name }) : fmt(U.det
 const gp = isGP(w);
 const repo = !gp && w.url ? (w.url.match(/devparktools\.github\.io\/([^/]+)\//) || [])[1] : null;
 if (gp) {
+b.classList.add("card");
 const shot = gpShots(w)[0];
 const box = el("span", shot ? "shot" : "shot noshot");
 const pic = img(shot || w.icon, null, w.name, shot ? 300 : 76, shot ? 300 : 76, BOX_FALLBACK);
@@ -4965,6 +4952,7 @@ b.appendChild(el("span", "gp-desc", w.desc));
 b.appendChild(el("span", "pill", w.genre));
 if (gp) {
 b.classList.add("gp");
+b.appendChild(el("span", "play-badge", "▶ " + U.plats[1]));
 } else if (w.url) {
 b.classList.add("playable");
 b.appendChild(el("span", "play-badge", U.playBadge));
@@ -5011,7 +4999,7 @@ gpBox.id = "gpSection";
 gpBox.appendChild(el("h3", null, U.secPlay));
 gpBox.appendChild(el("p", null, U.hintPlay));
 wrap.appendChild(gpBox);
-const gpGrid = el("div", "games featured");
+const gpGrid = el("div", "games cards featured");
 wrap.appendChild(gpGrid);
 const webHead = el("h3", "sec-head sec-web", U.secWeb);
 wrap.appendChild(webHead);
