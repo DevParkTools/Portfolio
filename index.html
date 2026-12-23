@@ -4957,7 +4957,7 @@ b.appendChild(box);
 }
 b.appendChild(el("strong", null, w.name));
 b.appendChild(el("span", "gp-desc", w.desc));
-if (plat !== "web") b.appendChild(el("span", "pill", w.genre));
+b.appendChild(el("span", "pill", w.genre));
 if (gp) {
 b.classList.add("gp");
 b.appendChild(el("span", "play-badge", "▶ " + U.plats[1]));
