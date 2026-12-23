@@ -423,6 +423,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .game.card.pinned .play-badge { margin-top: 0; }
 .panel [hidden] { display: none !important; }
 .game.card[hidden] { display: none; }
+.btn .ico3d { flex: 0 0 auto; width: 30px; height: 30px; margin-right: 6px; }
+.btn, .play-hook, .tab, .plat, .chip, .more { border-radius: 14px; box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 4px 0 rgba(0, 0, 0, 0.2); }
+.btn, .tab[aria-selected="true"], .plat[aria-pressed="true"], .chip[aria-pressed="true"] { background-image: linear-gradient(rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0)); }
+.tab { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 4px 0 var(--accent); }
+.plat, .chip, .more, .btn.ghost { border: 1px solid var(--line); box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.35), 0 4px 0 var(--line); }
+.channels a > :first-child { box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.35), 0 4px 0 rgba(0, 0, 0, 0.2); }
+.btn:active, .play-hook:active, .tab:active, .plat:active, .chip:active, .more:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.2); }
+.chips { padding-bottom: 5px; }
+.sheet-cta .btn { padding: 0 4px; white-space: nowrap; font-size: 0.82rem; }
+.sheet-cta .btn .ico3d { width: 24px; height: 24px; margin-right: 4px; }
 .top-games { margin-bottom: 12px; }
 .games.featured .game.gp { padding: 0 0 10px; justify-content: flex-start; }
 .games.featured .game.gp .shot { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 1; border-radius: 10px 10px 0 0; overflow: hidden; background: #0f172a; }
@@ -4378,8 +4388,8 @@ tiktok: { bg: "#111111", svg: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff
 x: { bg: "#111111", svg: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 4.5l14 15M19 4.5l-14 15"/></svg>' }
 };
 const ICONS = {
-kakao: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.84 1.87 5.33 4.69 6.74l-.9 3.3a.4.4 0 0 0 .6.44L10.4 19c.53.07 1.07.1 1.6.1 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>',
-kmong: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>'
+kakao: '<img class="ico3d" src="assets/3d/chat.png" alt="">',
+kmong: '<img class="ico3d" src="assets/3d/shop.png" alt="">'
 };
 const dlg = document.getElementById("dlg");
 const sheet = document.getElementById("sheet");
