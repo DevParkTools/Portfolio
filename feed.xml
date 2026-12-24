@@ -1,0 +1,11 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>DevPark 개발 블로그</title>
+<link>https://devparktools.github.io/Portfolio/blog/</link>
+<description>DevPark가 만든 게임을 소개하는 개발 블로그입니다.</description>
+{% for post in site.posts limit: 61 %}<item><title>{{ post.title | xml_escape }}</title><link>https://devparktools.github.io{{ post.url | relative_url }}</link><guid>https://devparktools.github.io{{ post.url | relative_url }}</guid><pubDate>{{ post.date | date_to_rfc822 }}</pubDate><description>{{ post.description | xml_escape }}</description></item>
+{% endfor %}</channel>
+</rss>

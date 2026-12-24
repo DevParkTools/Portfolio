@@ -14,6 +14,7 @@
 {% if page.image %}{% if page.image contains '://' %}{% assign og = page.image %}{% else %}{% assign og = page.image | relative_url | prepend: 'https://devparktools.github.io' %}{% endif %}<meta property="og:image" content="{{ og }}">
 <meta name="twitter:card" content="summary_large_image">{% endif %}
 {% if page.game %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"inLanguage":["ko","en"],"author":{"@type":"Person","name":"DevPark"},"mainEntityOfPage":"https://devparktools.github.io{{ page.url | relative_url }}","about":{"@type":"VideoGame","name":{{ page.game | jsonify }},"url":{{ page.game_url | jsonify }},"gamePlatform":{{ page.platform | jsonify }}}}</script>{% endif %}
+<link rel="alternate" type="application/rss+xml" title="DevPark 개발 블로그" href="{{ '/feed.xml' | relative_url }}">
 <style>
 :root { --bg: #eef0f5; --card: #ffffff; --text: #12151b; --sub: #5b6472; --line: #e3e6ed; --accent: #3b5bfd; --chip: #eceef4; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111318; --card: #1b1e25; --text: #f2f4f8; --sub: #9ba3b0; --line: #2a2e38; --accent: #7b93ff; --chip: #262a33; } }
@@ -28,6 +29,10 @@ article, .item { background: var(--card); border: 1px solid var(--line); border-
 time, .empty { color: var(--sub); font-size: 13px; }
 h1 { font-size: 24px; line-height: 1.35; margin: 0 0 8px; }
 img { max-width: 100%; height: auto; }
+.item.row { display: flex; gap: 14px; align-items: center; }
+.item.row img { flex: 0 0 72px; width: 72px; height: 72px; border-radius: 12px; object-fit: cover; }
+input[type="search"] { width: 100%; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; }
+.pager { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
 pre { background: var(--chip); padding: 14px; border-radius: 12px; overflow-x: auto; overflow-wrap: normal; }
 </style>
 <script>try { const t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
@@ -37,6 +42,7 @@ pre { background: var(--chip); padding: 14px; border-radius: 12px; overflow-x: a
 <nav><a href="{{ '/' | relative_url }}">← 포트폴리오</a><a href="{{ '/blog/' | relative_url }}">블로그</a></nav>
 {% if page.collection == "posts" %}
 <article><h1>{{ page.heading | escape }}</h1><time>{{ page.date | date: "%Y.%m.%d" }}</time>{{ content }}</article>
+<p class="pager"><span>{% if page.previous %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.heading | escape }}</a>{% endif %}</span><span>{% if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.heading | escape }} →</a>{% endif %}</span></p>
 {% else %}
 {{ content }}
 {% endif %}

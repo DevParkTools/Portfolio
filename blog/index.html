@@ -2,6 +2,7 @@
 layout: blog
 ---
 <h1>개발 블로그</h1>
+<p><input type="search" id="q" placeholder="게임 이름 검색" aria-label="게임 이름 검색"></p>
 {% assign groups = site.posts | group_by: "genre" | sort: "name" %}
 <p>{% for g in groups %}<a href="#{{ g.name | replace: '·', '-' }}">{{ g.name }} {{ g.size }}</a> {% endfor %}</p>
 <p><button type="button" data-p="">전체</button> <button type="button" data-p="Android">안드로이드</button> <button type="button" data-p="Web">웹</button> <button type="button" data-p="Roblox">로블록스</button> <button type="button" data-p="MapleStory">메이플</button></p>
@@ -9,24 +10,34 @@ layout: blog
 <section>
 <h2 id="{{ g.name | replace: '·', '-' }}">{{ g.name }}</h2>
 {% for post in g.items %}
-<a class="item" data-platform="{{ post.platform }}" href="{{ post.url | relative_url }}"><strong>{{ post.heading | escape }}</strong><br><time>{{ post.platform }}</time></a>
+<a class="item row" data-platform="{{ post.platform }}" href="{{ post.url | relative_url }}">{% if post.image %}{% if post.image contains '://' %}<img src="{{ post.image }}" alt="" loading="lazy" width="72" height="72">{% else %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy" width="72" height="72">{% endif %}{% endif %}<span><strong>{{ post.heading | escape }}</strong><br><time>{{ post.platform }}</time></span></a>
 {% endfor %}
 </section>
 {% else %}
 <p class="empty">아직 작성한 글이 없습니다.</p>
 {% endfor %}
 <script>
-document.querySelectorAll("button[data-p]").forEach(function (b) {
-b.addEventListener("click", function () {
-document.querySelectorAll("section").forEach(function (s) {
+const q = document.getElementById("q");
+const buttons = document.querySelectorAll("button[data-p]");
+const sections = document.querySelectorAll("section");
+let platform = "";
+function apply() {
+const word = q.value.trim().toLowerCase();
+sections.forEach(function (s) {
 let n = 0;
 s.querySelectorAll(".item").forEach(function (a) {
-const ok = a.dataset.platform.indexOf(b.dataset.p) >= 0;
+const ok = a.dataset.platform.indexOf(platform) >= 0 && a.textContent.toLowerCase().indexOf(word) >= 0;
 a.style.display = ok ? "" : "none";
 if (ok) n++;
 });
 s.hidden = n === 0;
 });
+}
+q.addEventListener("input", apply);
+buttons.forEach(function (b) {
+b.addEventListener("click", function () {
+platform = b.dataset.p;
+apply();
 });
 });
 </script>
