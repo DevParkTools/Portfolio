@@ -25,6 +25,14 @@ image: "https://play-lh.googleusercontent.com/pcsb/AEecphZOwLoyLAYidYPjrDx4eSZHV
 
 [윈드체스 바로 가기](https://play.google.com/store/apps/details?id=com.bluebook.windchess)
 
+## 윈드체스 조작법과 공략 팁
+
+픽셀아트 캐릭터 블록을 배치해 상대와 겨루는 전략 보드게임입니다.
+
+- 블록의 조합과 타이밍에 따라 빌드가 달라집니다
+- 모험 모드에서 별 3개를 모으며 규칙을 익히면 좋습니다
+- 익숙해지면 PVP에 도전해 봅니다
+
 ## 함께 보면 좋은 게임
 
 - [푸드 어드벤처]({{ '/blog/2026/12/24/food-adventure/' | relative_url }})

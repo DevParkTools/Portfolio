@@ -24,6 +24,14 @@ image: "/blog/img/Mini_BeltFighter.jpg"
 
 [던전 주먹왕 바로 가기](https://devparktools.github.io/Mini_BeltFighter/)
 
+## 던전 주먹왕 조작법과 공략 팁
+
+마을에서 촌장에게 퀘스트를 받고 던전의 몬스터를 물리치는 벨트 액션입니다. 머리 위에 느낌표가 있는 인물에게 대화 버튼(PC는 Space)으로 말을 겁니다.
+
+- 처음에는 허수아비로 조작을 연습할 수 있습니다
+- 강화는 실패하면 골드를 잃으니 여유 있을 때 시도합니다
+- 던전은 이전 단계를 클리어해야 열립니다
+
 ## 함께 보면 좋은 게임
 
 - [드래곤 비행]({{ '/blog/2026/12/24/dragonride/' | relative_url }})

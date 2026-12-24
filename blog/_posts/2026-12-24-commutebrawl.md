@@ -24,6 +24,14 @@ image: "/blog/img/Mini_CommuteBrawl.jpg"
 
 [퇴근길 대난투 바로 가기](https://devparktools.github.io/Mini_CommuteBrawl/)
 
+## 퇴근길 대난투 조작법과 공략 팁
+
+퇴근길에 몰려오는 상대를 물리치는 액션 게임입니다. 이동은 WASD이고, 점프와 공격을 조합할 수 있습니다.
+
+- 점프한 뒤 공격하면 점프킥이 나갑니다
+- 아래 방향과 점프로 구르면 공격을 피할 수 있습니다
+- 키보드로 2인 협동이 가능합니다
+
 ## 함께 보면 좋은 게임
 
 - [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})

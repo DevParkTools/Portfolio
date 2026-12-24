@@ -25,6 +25,14 @@ image: "https://play-lh.googleusercontent.com/L10dPTmCigNyZlWkoXllUBI8BGZwYUiiFr
 
 [벽돌깨기: 볼 브레이커 바로 가기](https://play.google.com/store/apps/details?id=com.spnk.brickbreaker)
 
+## 벽돌깨기: 볼 브레이커 조작법과 공략 팁
+
+각도를 정해 공을 쏘고, 벽돌이 가진 내구도를 깎아 없애 가는 방식입니다. 쉬움부터 크레이지까지 난이도가 나뉘어 있고 AI 대결 모드도 있습니다.
+
+- 보스 모드에서는 10턴마다 거대 보스가 나오니 미리 윗줄을 정리해 두는 편이 좋습니다
+- 처음에는 쉬움이나 클래식으로 각도 감각을 익히는 것을 추천합니다
+- 모드마다 순위가 따로 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [우주 펫 키우기]({{ '/blog/2026/12/24/space-pet/' | relative_url }})

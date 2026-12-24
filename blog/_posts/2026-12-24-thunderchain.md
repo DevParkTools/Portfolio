@@ -24,6 +24,14 @@ image: "/blog/img/ThunderChain.jpg"
 
 [번개 연결 바로 가기](https://devparktools.github.io/ThunderChain/)
 
+## 번개 연결 조작법과 공략 팁
+
+적을 탭해 번개를 떨어뜨리고 연쇄로 여러 적을 쓸어버립니다.
+
+- 8웨이브를 버티면 보스가 나옵니다
+- 웨이브 사이의 강화는 탭 범위와 연쇄를 우선하면 편합니다
+- 일부 강화는 체력이나 점수를 깎는 대신 위력을 올립니다
+
 ## 함께 보면 좋은 게임
 
 - [벽돌 와르르]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})

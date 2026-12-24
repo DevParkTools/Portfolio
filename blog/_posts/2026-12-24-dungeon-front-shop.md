@@ -27,6 +27,14 @@ image: "https://play-lh.googleusercontent.com/iVEMTrp0mzIN_u4LSr8r9RThXoDG2BlPxx
 
 [구글 플레이에서 받기](https://play.google.com/store/apps/details?id=com.spnk.dungeonfrontshop)
 
+## 던전 앞 잡화점 조작법과 공략 팁
+
+던전 앞 노점에서 재료를 모아 장비를 만들고, 모험가에게 팔아 가게를 키웁니다.
+
+- 재료와 속성의 궁합을 맞춰 제작하는 것이 중요합니다
+- 단골 모험가를 던전에 보내면 귀한 재료를 얻습니다
+- 직원을 고용해 손이 가는 일을 줄여 갑니다
+
 ## 함께 보면 좋은 게임
 
 - [푸드 어드벤처]({{ '/blog/2026/12/24/food-adventure/' | relative_url }})

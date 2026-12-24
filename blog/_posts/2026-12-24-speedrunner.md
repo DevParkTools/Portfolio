@@ -23,6 +23,14 @@ image: "/blog/img/Mini_SpeedRunner.jpg"
 
 [초고속 질주 바로 가기](https://devparktools.github.io/Mini_SpeedRunner/)
 
+## 초고속 질주 조작법과 공략 팁
+
+빠르게 달리며 점프로 장애물을 넘는 게임입니다. 점프 키나 터치로 조작합니다.
+
+- 공중에서 한 번 더 점프할 수 있습니다
+- 코인 50개를 모으면 강화 상태가 됩니다
+- 빨간 구슬은 피해야 합니다
+
 ## 함께 보면 좋은 게임
 
 - [퇴근 던전]({{ '/blog/2026/12/24/overtimedungeon/' | relative_url }})

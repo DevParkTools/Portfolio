@@ -24,6 +24,14 @@ image: "/blog/img/Mini_VersusFighter.jpg"
 
 [맞짱 격투 바로 가기](https://devparktools.github.io/Mini_VersusFighter/)
 
+## 맞짱 격투 조작법과 공략 팁
+
+펀치, 킥, 기술로 상대를 쓰러뜨리는 격투 게임입니다. 뒤 방향을 누르면 막습니다.
+
+- 하단 공격은 앉아서 뒤로 막습니다
+- 약공격이 맞으면 강공격이나 기술로 이어 갑니다
+- 연습 모드에서 콤보와 판정을 확인할 수 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [물풍선 대작전]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})

@@ -24,6 +24,14 @@ image: "/blog/img/Mini_NightShiftCastle.jpg"
 
 [야근의 성 바로 가기](https://devparktools.github.io/Mini_NightShiftCastle/)
 
+## 야근의 성 조작법과 공략 팁
+
+성을 탐험하며 보스를 쓰러뜨리고 새 능력을 얻어 다음 구역을 여는 액션 게임입니다. 점프는 X, 공격은 Z입니다.
+
+- 대시, 이단 점프, 벽 타기를 얻으면 갈 수 없던 곳이 열립니다
+- 대시로 공격을 스치면 슬로모션과 함께 MP가 회복됩니다
+- 같은 적을 여러 번 처치하면 공격력이 오릅니다
+
 ## 함께 보면 좋은 게임
 
 - [열받는 미로]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})

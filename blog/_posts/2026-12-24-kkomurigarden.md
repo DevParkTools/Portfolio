@@ -24,6 +24,14 @@ image: "/blog/img/Mini_KkomuriGarden.jpg"
 
 [꼬물이 정원 바로 가기](https://devparktools.github.io/Mini_KkomuriGarden/)
 
+## 꼬물이 정원 조작법과 공략 팁
+
+알을 부화시키고 먹이를 주어 꼬물이를 진화시키는 3D 정원 게임입니다. 알은 쓰다듬듯 탭하면 빨리 부화합니다.
+
+- 머리 위의 동전을 탭해 수확합니다
+- 아이템을 고르고 땅을 탭하면 배치됩니다
+- 강화로 부화 시간을 줄이고 방치 수익 보관 시간을 늘릴 수 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [오로라 스키점프]({{ '/blog/2026/12/24/aurorajump/' | relative_url }})

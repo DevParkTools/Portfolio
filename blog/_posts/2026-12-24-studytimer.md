@@ -24,6 +24,14 @@ image: "/blog/img/Mini_StudyTimer.jpg"
 
 [열공 타이머 바로 가기](https://devparktools.github.io/Mini_StudyTimer/)
 
+## 열공 타이머 조작법과 공략 팁
+
+과목 카드를 누르면 공부 시간이 흐르고 다시 누르면 멈춥니다. 하루의 기준은 오전 5시입니다.
+
+- 잊고 잰 시간은 빠른 기록으로 채웁니다
+- 통계는 일, 주, 월 단위로 볼 수 있습니다
+- 홈 화면에 추가하면 앱처럼 열 수 있습니다
+
 ## 함께 보면 좋은 앱
 
 - [데이트 코스 룰렛]({{ '/blog/2026/12/24/moondate/' | relative_url }})

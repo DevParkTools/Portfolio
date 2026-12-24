@@ -25,6 +25,14 @@ image: "https://play-lh.googleusercontent.com/zG1d1A8CDoddxX9KH05DHiWlicV1hzUVch
 
 [깨면 레전드 바로 가기](https://play.google.com/store/apps/details?id=com.chaosstudio.superhardgame)
 
+## 깨면 레전드 조작법과 공략 팁
+
+적의 공격을 피해 지구까지 탈출하는 것이 목표인 탑뷰 아케이드입니다. 한 번 맞으면 처음부터 다시 시작합니다.
+
+- 패턴 레이저는 위치를 외워 두면 훨씬 수월합니다
+- 급하게 움직이기보다 작게 움직이는 편이 안전합니다
+- 8개 스테이지를 차례로 통과합니다
+
 ## 함께 보면 좋은 게임
 
 - [협곡 듀오전]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})

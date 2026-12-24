@@ -24,6 +24,14 @@ image: "/blog/img/Mini_ClimbDash.jpg"
 
 [정상 도전기 바로 가기](https://devparktools.github.io/Mini_ClimbDash/)
 
+## 정상 도전기 조작법과 공략 팁
+
+방향키로 이동하고 Z로 점프, X로 대시합니다. 대시는 8방향이며 공중에서 한 번만 쓸 수 있습니다.
+
+- Z를 길게 누르면 높이, 일찍 놓으면 낮게 뜁니다
+- 벽에서는 위 방향키로 오르고 Z로 벽 점프를 합니다
+- 가시 천장 아래에서는 점프를 짧게 끊거나 대시로 지나갑니다
+
 ## 함께 보면 좋은 게임
 
 - [룬 아센드]({{ '/blog/2026/12/24/rune-ascend/' | relative_url }})

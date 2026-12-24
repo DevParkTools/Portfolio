@@ -25,6 +25,14 @@ image: "https://play-lh.googleusercontent.com/suQ7DG8rDIu-tIgpyW0hieDHReGevTPTyv
 
 [푸드 어드벤처 바로 가기](https://play.google.com/store/apps/details?id=com.whilili.foodtruck)
 
+## 푸드 어드벤처 조작법과 공략 팁
+
+음식을 클릭해 강화하고 점점 크게 키우는 방치형 게임입니다.
+
+- 클릭을 채우면 야미타임이 발동합니다
+- 캐릭터, 트럭, 펫을 모으며 성장합니다
+- 햄버거, 피자, 초밥 섬을 차례로 둘러볼 수 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [협곡 듀오전]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})

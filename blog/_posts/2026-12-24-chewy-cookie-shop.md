@@ -23,6 +23,14 @@ image: "/blog/img/Chewy-Cookie-Shop.jpg"
 
 [쫀득 쿠키 가게 바로 가기](https://devparktools.github.io/Chewy-Cookie-Shop/)
 
+## 쫀득 쿠키 가게 조작법과 공략 팁
+
+반죽을 당기고 틀의 위치를 잡아 쿠키를 만들어 손님에게 내는 3D 가게 게임입니다. 모바일은 두 손가락으로 동시에 당길 수 있습니다.
+
+- 숫자 키 1~0으로 틀을 고릅니다
+- 손님은 오래 기다리면 지치므로 순서를 빠르게 처리합니다
+- 60초 챌린지 모드가 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [꼬물이 정원]({{ '/blog/2026/12/24/kkomurigarden/' | relative_url }})

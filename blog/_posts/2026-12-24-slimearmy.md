@@ -24,6 +24,14 @@ image: "/blog/img/SlimeArmy.jpg"
 
 [슬라임 군단 바로 가기](https://devparktools.github.io/SlimeArmy/)
 
+## 슬라임 군단 조작법과 공략 팁
+
+슬라임 군단의 수를 불려 성을 공격하는 게임입니다.
+
+- 장애물은 피하고 군단이 늘어나는 쪽을 고릅니다
+- 31스테이지부터 환생해 영구 보너스를 얻을 수 있습니다
+- 환생하면 진행이 처음으로 돌아가니 시점을 잘 정합니다
+
 ## 함께 보면 좋은 게임
 
 - [야근의 성]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})

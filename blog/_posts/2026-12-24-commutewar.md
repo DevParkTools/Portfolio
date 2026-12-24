@@ -24,6 +24,14 @@ image: "/blog/img/Mini_CommuteWar.jpg"
 
 [퇴근 전쟁 바로 가기](https://devparktools.github.io/Mini_CommuteWar/)
 
+## 퇴근 전쟁 조작법과 공략 팁
+
+WASD로 이동하고 마우스로 조준해 쏘는 슈팅 게임입니다. 터치 기기에서는 자동 사격을 지원합니다.
+
+- Space나 우클릭으로 구르면 그동안 무적입니다
+- 웨이브 사이에 고르는 강화로 화력과 장전 속도를 올립니다
+- 연속 처치로 콤보를 이어 갑니다
+
 ## 함께 보면 좋은 게임
 
 - [하늘의 에이스]({{ '/blog/2026/12/24/skyace/' | relative_url }})

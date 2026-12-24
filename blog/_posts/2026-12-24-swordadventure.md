@@ -24,6 +24,14 @@ image: "/blog/img/Mini_SwordAdventure.jpg"
 
 [모래시계 모험 바로 가기](https://devparktools.github.io/Mini_SwordAdventure/)
 
+## 모래시계 모험 조작법과 공략 팁
+
+방향키로 이동하며 Z 공격, X 조사, C 폭탄, B 활을 사용하는 모험 게임입니다.
+
+- 풀숲을 베고 항아리를 깨면 보상이 나옵니다
+- 블록은 방향키를 길게 눌러 밀며, 막히면 방을 나갔다 들어옵니다
+- 기사는 팔을 뒤로 뺄 때 거리를 벌립니다
+
 ## 함께 보면 좋은 게임
 
 - [퇴근 전쟁]({{ '/blog/2026/12/24/commutewar/' | relative_url }})

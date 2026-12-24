@@ -25,6 +25,14 @@ image: "/blog/img/Mini_DeepDelve.jpg"
 
 [퇴사광부 바로 가기](https://devparktools.github.io/Mini_DeepDelve/)
 
+## 퇴사광부 조작법과 공략 팁
+
+블록을 캐며 땅속 깊이 내려가는 모험 게임입니다. PC는 WASD 이동, Space 점프, 클릭 캐기, F 공격이고 모바일은 스틱과 버튼을 씁니다.
+
+- 비콘을 설치해 두면 눌러서 그 위치로 이동할 수 있습니다
+- 갈고리를 쓰면 벽에 매달릴 수 있습니다
+- 보스에 도전하기 전에 체력을 늘려 둡니다
+
 ## 함께 보면 좋은 게임
 
 - [눈물겨운 퇴근길]({{ '/blog/2026/12/24/dropletdepths/' | relative_url }})

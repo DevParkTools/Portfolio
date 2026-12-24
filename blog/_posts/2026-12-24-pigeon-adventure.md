@@ -25,6 +25,14 @@ image: "https://play-lh.googleusercontent.com/bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC39
 
 [비둘기의 모험 바로 가기](https://play.google.com/store/apps/details?id=com.unity3d.doveincity)
 
+## 비둘기의 모험 조작법과 공략 팁
+
+한 손 터치로 비둘기를 조종해 도시를 최대한 멀리 날아갑니다.
+
+- 성장 카드는 현재 비둘기의 능력에 맞춰 고릅니다
+- 비나 눈이 올 때는 시야와 장애물에 더 주의합니다
+- 여러 비둘기를 모아 성격을 비교해 봅니다
+
 ## 함께 보면 좋은 게임
 
 - [지뢰찾기 라이트]({{ '/blog/2026/12/24/minesweeper-lite/' | relative_url }})

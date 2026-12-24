@@ -24,6 +24,14 @@ image: "/blog/img/Mini_SideBySideRun.jpg"
 
 [나란히 달리기 바로 가기](https://devparktools.github.io/Mini_SideBySideRun/)
 
+## 나란히 달리기 조작법과 공략 팁
+
+두 명이 나란히 달리며 겨루는 경주 게임입니다. 1P는 A·D와 W, 2P는 방향키를 씁니다.
+
+- 터치 화면에서는 좌우를 탭해 이동하고 가운데를 탭해 점프합니다
+- R로 되감을 수 있습니다
+- 보스 코스에서 승리하는 목표가 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [동물 합창단 대소동]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})

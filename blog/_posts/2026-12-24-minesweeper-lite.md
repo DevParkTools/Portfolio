@@ -25,6 +25,14 @@ image: "https://play-lh.googleusercontent.com/qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R
 
 [지뢰찾기 라이트 바로 가기](https://play.google.com/store/apps/details?id=com.spnk.minesweeper)
 
+## 지뢰찾기 라이트 조작법과 공략 팁
+
+숫자는 주변 칸에 있는 지뢰의 수를 뜻합니다. 지뢰가 없는 칸을 모두 열면 성공입니다.
+
+- 숫자 1 주변에 안 연 칸이 하나뿐이면 그 칸이 지뢰입니다
+- 확실한 지뢰는 표시해 두고 다음 칸을 추리합니다
+- 낮은 난이도에서 패턴을 익힌 뒤 올립니다
+
 ## 함께 보면 좋은 게임
 
 - [OX 퀴즈]({{ '/blog/2026/12/24/ox-quiz/' | relative_url }})

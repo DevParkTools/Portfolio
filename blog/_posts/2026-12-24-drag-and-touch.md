@@ -25,6 +25,14 @@ image: "https://play-lh.googleusercontent.com/nRd-5sCBjVhzsHcDf9ecIPNI5a_VK9RRz1
 
 [드래그 앤 터치 바로 가기](https://play.google.com/store/apps/details?id=com.unity3d.toucharcade)
 
+## 드래그 앤 터치 조작법과 공략 팁
+
+터치와 드래그만으로 즐기는 짧은 두뇌 게임 모음입니다. 원하는 미니게임을 골라 바로 시작합니다.
+
+- 순서대로 터치는 다음 숫자를 미리 찾아 두면 빠릅니다
+- 카드 뒤집기는 처음 본 위치를 기억하는 것이 핵심입니다
+- 한 판이 짧아 틈날 때 하기 좋습니다
+
 ## 함께 보면 좋은 게임
 
 - [벽돌깨기: 볼 브레이커]({{ '/blog/2026/12/24/ball-breaker/' | relative_url }})

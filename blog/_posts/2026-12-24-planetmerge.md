@@ -24,6 +24,14 @@ image: "/blog/img/PlanetMerge.jpg"
 
 [행성 충돌 바로 가기](https://devparktools.github.io/PlanetMerge/)
 
+## 행성 충돌 조작법과 공략 팁
+
+같은 행성끼리 합쳐 더 큰 행성을 만들고, 태양까지 키우는 3D 퍼즐입니다.
+
+- 큰 행성은 한쪽에 모아 두면 공간 관리가 쉽습니다
+- 연쇄로 합치면 점수가 더 오릅니다
+- 폭탄 같은 아이템을 위기 때 씁니다
+
 ## 함께 보면 좋은 게임
 
 - [거울 레이저]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})

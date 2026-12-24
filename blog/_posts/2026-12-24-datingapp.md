@@ -23,6 +23,14 @@ image: "/blog/img/Mini_DatingApp.jpg"
 
 [밀어서 짝 찾기 바로 가기](https://devparktools.github.io/Mini_DatingApp/)
 
+## 밀어서 짝 찾기 조작법과 공략 팁
+
+프로필 카드를 좌우로 밀어 마음에 드는 상대를 고르고, 짝이 되면 대화를 나누는 웹 앱입니다.
+
+- 프로필의 취미와 말투를 읽고 대화를 시작하면 좋습니다
+- 답장이 오기까지 시간이 걸리기도 합니다
+- 별도 설치 없이 브라우저에서 동작합니다
+
 ## 함께 보면 좋은 앱
 
 - [별바다 함대]({{ '/blog/2026/12/24/starfleet/' | relative_url }})

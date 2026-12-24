@@ -24,6 +24,14 @@ image: "/blog/img/Mini_MondayBreaker.jpg"
 
 [월요일 파괴자 바로 가기](https://devparktools.github.io/Mini_MondayBreaker/)
 
+## 월요일 파괴자 조작법과 공략 팁
+
+영원한 월요일을 만든 상대에게 맞서는 이야기의 RPG입니다. 마을을 돌며 동료와 대화하고 턴마다 공격과 기술을 골라 싸웁니다.
+
+- 영구 능력치를 올리는 아이템은 메뉴에서 사용합니다
+- 적 전체를 공격하는 기술은 여럿이 나올 때 유용합니다
+- 마을 곳곳에 미니게임과 이벤트가 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [갈림길 이야기]({{ '/blog/2026/12/24/soulstory/' | relative_url }})

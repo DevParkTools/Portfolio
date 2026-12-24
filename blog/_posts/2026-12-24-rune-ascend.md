@@ -27,6 +27,14 @@ image: "https://play-lh.googleusercontent.com/exspj5sf31i1APLcLnJN0cc44JiF_rMwRF
 
 [구글 플레이에서 받기](https://play.google.com/store/apps/details?id=com.spnk.runehand)
 
+## 룬 아센드 조작법과 공략 팁
+
+불, 물, 바람, 땅 카드를 내어 룬을 새기고 탑을 오르는 덱빌딩 게임입니다.
+
+- 몬스터의 다음 행동을 보고 방어와 공격을 정합니다
+- 카드를 내는 순서에 따라 융합이 달라집니다
+- 직업마다 덱 방향을 다르게 잡아 봅니다
+
 ## 함께 보면 좋은 게임
 
 - [비둘기의 모험]({{ '/blog/2026/12/24/pigeon-adventure/' | relative_url }})

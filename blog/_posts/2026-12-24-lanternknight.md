@@ -24,6 +24,14 @@ image: "/blog/img/Mini_LanternKnight.jpg"
 
 [등불 기사 바로 가기](https://devparktools.github.io/Mini_LanternKnight/)
 
+## 등불 기사 조작법과 공략 팁
+
+등불을 켜며 탐험하는 액션 게임입니다. 이동은 방향키, 점프 Z, 공격 X, 대시 C, 점등 A입니다.
+
+- 공중에서 Z를 한 번 더 누르면 2단 점프, 벽에 붙은 채 누르면 벽 점프입니다
+- A를 길게 누르면 치유, 짧게 누르면 불꽃탄입니다
+- Tab으로 지도를 열고 등불대에서 문장을 착용합니다
+
 ## 함께 보면 좋은 게임
 
 - [무지개 물감 폭탄]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})

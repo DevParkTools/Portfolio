@@ -23,6 +23,14 @@ image: "/blog/img/Mini_BrickBreaker.jpg"
 
 [벽돌 와르르 바로 가기](https://devparktools.github.io/Mini_BrickBreaker/)
 
+## 벽돌 와르르 조작법과 공략 팁
+
+패들로 공을 받아 벽돌을 깨는 게임입니다. PC는 방향키로 이동하고 Space로 발사하며, 모바일은 화면을 터치해 패들을 옮깁니다.
+
+- Q는 레이저, M은 자석, P는 일시정지입니다
+- 웨이브가 지나면 벽이 내려오고 벽돌이 공격합니다
+- 피버 타임에는 점수가 두 배입니다
+
 ## 함께 보면 좋은 게임
 
 - [삽질 퀘스트]({{ '/blog/2026/12/24/digquest/' | relative_url }})

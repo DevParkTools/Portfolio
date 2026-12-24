@@ -24,6 +24,14 @@ image: "/blog/img/Mini_SoulStory.jpg"
 
 [갈림길 이야기 바로 가기](https://devparktools.github.io/Mini_SoulStory/)
 
+## 갈림길 이야기 조작법과 공략 팁
+
+방향키로 마을을 걸으며 조사하고 이야기를 따라가는 RPG입니다. Z나 Enter로 확인합니다.
+
+- Shift를 누르면 천천히 걷습니다
+- 영혼이 파랗게 물드는 전투 구간에서는 위 방향으로 점프합니다
+- 주변을 꼼꼼히 조사하면 이야기를 더 알 수 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [괴물 수집 모험]({{ '/blog/2026/12/24/monsterquest/' | relative_url }})

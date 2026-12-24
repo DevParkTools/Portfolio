@@ -23,6 +23,14 @@ image: "/blog/img/Mini_MonsterQuest.jpg"
 
 [괴물 수집 모험 바로 가기](https://devparktools.github.io/Mini_MonsterQuest/)
 
+## 괴물 수집 모험 조작법과 공략 팁
+
+크리처를 잡아 키우며 각 도시의 도장을 공략하는 RPG입니다. 대상 앞에서 A버튼으로 말을 걸거나 도구를 사용합니다.
+
+- 야생 크리처는 체력을 줄인 뒤 결속옥을 던지면 잘 잡힙니다
+- 도장을 클리어해야 다음 길이 열립니다
+- 낚싯대를 받으면 물가에서도 크리처를 만날 수 있습니다
+
 ## 함께 보면 좋은 게임
 
 - [나란히 달리기]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})

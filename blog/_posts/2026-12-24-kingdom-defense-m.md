@@ -27,6 +27,14 @@ image: "https://play-lh.googleusercontent.com/c5HLH3RC8U1unBhDaeoCyLUDZGsJkCwxa3
 
 [구글 플레이에서 받기](https://play.google.com/store/apps/details?id=com.spnk.kingdomdefensem)
 
+## 왕국 디펜스 M 조작법과 공략 팁
+
+길목에 타워를 세우고 영웅을 움직여 적의 침입을 막습니다.
+
+- 타워를 최고 단계까지 키우면 두 가지 특화 중 하나를 고릅니다
+- 영웅은 최대 두 명까지 데려갈 수 있습니다
+- 지역마다 보스가 다르니 배치를 바꿔 봅니다
+
 ## 함께 보면 좋은 게임
 
 - [지뢰찾기 라이트]({{ '/blog/2026/12/24/minesweeper-lite/' | relative_url }})

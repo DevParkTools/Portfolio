@@ -23,6 +23,14 @@ image: "/blog/img/Mini_BlockDrop.jpg"
 
 [블록 쌓기 대결 바로 가기](https://devparktools.github.io/Mini_BlockDrop/)
 
+## 블록 쌓기 대결 조작법과 공략 팁
+
+블록을 옮기고 돌려 가로줄을 채워 없앱니다. 모바일은 좌우 드래그로 이동하고, 탭으로 회전합니다.
+
+- PC는 Space로 바로 떨어뜨리고 C나 Shift로 블록을 보관합니다
+- 스탠더드 모드는 10줄마다 레벨이 오릅니다
+- 미션 모드는 제한 시간을 넘기면 방해 줄이 올라옵니다
+
 ## 함께 보면 좋은 게임
 
 - [정상 도전기]({{ '/blog/2026/12/24/climbdash/' | relative_url }})

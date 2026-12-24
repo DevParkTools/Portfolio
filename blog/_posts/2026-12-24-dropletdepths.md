@@ -24,6 +24,14 @@ image: "/blog/img/Mini_DropletDepths.jpg"
 
 [눈물겨운 퇴근길 바로 가기](https://devparktools.github.io/Mini_DropletDepths/)
 
+## 눈물겨운 퇴근길 조작법과 공략 팁
+
+방마다 적을 모두 처치하고 보스를 쓰러뜨려 4층까지 내려가는 로그라이크 슈팅입니다. WASD로 이동하고 방향키나 마우스로 발사합니다.
+
+- 지도에서 금색은 아이템, 초록은 상점, 빨강은 보스, 분홍은 도전 방입니다
+- 2층부터 아이템 방은 열쇠가 필요합니다
+- E는 폭탄, Space는 액티브 아이템입니다
+
 ## 함께 보면 좋은 게임
 
 - [퇴근 전쟁]({{ '/blog/2026/12/24/commutewar/' | relative_url }})

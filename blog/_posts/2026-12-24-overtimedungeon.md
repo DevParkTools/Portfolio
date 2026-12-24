@@ -24,6 +24,14 @@ image: "/blog/img/Mini_OvertimeDungeon.jpg"
 
 [퇴근 던전 바로 가기](https://devparktools.github.io/Mini_OvertimeDungeon/)
 
+## 퇴근 던전 조작법과 공략 팁
+
+야근 던전을 돌파하는 액션 게임입니다. A·D로 이동하고 Space 점프, J 공격, L 회피, H 커피 회복입니다.
+
+- 모바일은 공격 버튼을 누르고 있으면 연속 공격합니다
+- 폭발 통은 공격해서 터뜨릴 수 있습니다
+- 체력이 낮으면 커피 버튼으로 회복합니다
+
 ## 함께 보면 좋은 게임
 
 - [퇴근길 대난투]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
