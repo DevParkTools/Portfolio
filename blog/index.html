@@ -1,0 +1,9 @@
+---
+layout: blog
+---
+<h1>개발 블로그</h1>
+{% for post in site.posts %}
+<a class="item" href="{{ post.url | relative_url }}"><strong>{{ post.title | escape }}</strong><br><time>{{ post.date | date: "%Y.%m.%d" }}</time></a>
+{% else %}
+<p class="empty">아직 작성한 글이 없습니다.</p>
+{% endfor %}

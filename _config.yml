@@ -1,0 +1,7 @@
+timezone: Asia/Seoul
+defaults:
+  - scope:
+      path: "blog/_posts"
+    values:
+      layout: blog
+      permalink: /blog/:year/:month/:day/:title/

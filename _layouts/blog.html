@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% if page.title %}{{ page.title | escape }} | {% endif %}DevPark 개발 블로그</title>
+<style>
+:root { --bg: #eef0f5; --card: #ffffff; --text: #12151b; --sub: #5b6472; --line: #e3e6ed; --accent: #3b5bfd; --chip: #eceef4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111318; --card: #1b1e25; --text: #f2f4f8; --sub: #9ba3b0; --line: #2a2e38; --accent: #7b93ff; --chip: #262a33; } }
+:root[data-theme="dark"] { --bg: #111318; --card: #1b1e25; --text: #f2f4f8; --sub: #9ba3b0; --line: #2a2e38; --accent: #7b93ff; --chip: #262a33; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif; line-height: 1.7; overflow-wrap: anywhere; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+nav { display: flex; gap: 16px; margin-bottom: 20px; font-size: 14px; }
+a { color: var(--accent); text-decoration: none; }
+article, .item { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; margin-bottom: 12px; }
+.item { display: block; color: var(--text); }
+time, .empty { color: var(--sub); font-size: 13px; }
+h1 { font-size: 24px; line-height: 1.35; margin: 0 0 8px; }
+img { max-width: 100%; height: auto; }
+pre { background: var(--chip); padding: 14px; border-radius: 12px; overflow-x: auto; overflow-wrap: normal; }
+</style>
+<script>try { const t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
+</head>
+<body>
+<main>
+<nav><a href="{{ '/' | relative_url }}">← 포트폴리오</a><a href="{{ '/blog/' | relative_url }}">블로그</a></nav>
+{% if page.collection == "posts" %}
+<article><h1>{{ page.title | escape }}</h1><time>{{ page.date | date: "%Y.%m.%d" }}</time>{{ content }}</article>
+{% else %}
+{{ content }}
+{% endif %}
+</main>
+</body>
+</html>
