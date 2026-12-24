@@ -52,4 +52,12 @@ A strategy board game played with cute pixel art character blocks.
 - Face other players in PVP
 - Adventure mode has three-star goals and a story
 
+#### Controls and tips
+
+A strategy board game where you place pixel art character blocks against an opponent.
+
+- Block combinations and timing shape your build
+- Learn the rules through the three-star adventure
+- Then try PVP
+
 [Play Wind Chess](https://play.google.com/store/apps/details?id=com.bluebook.windchess)

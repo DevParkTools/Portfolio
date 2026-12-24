@@ -50,4 +50,12 @@ A turn-based RPG where a party of three fights across the present and the past.
 - Includes a clock hand mini game
 - Auto battle is supported
 
+#### Controls and tips
+
+A story RPG against whoever trapped everyone in an endless Monday, with turn-based battles.
+
+- Use permanent stat items from the menu
+- Area attacks help against groups
+- Villages hide mini games and events
+
 [Play Time Rift](https://devparktools.github.io/Mini_MondayBreaker/)

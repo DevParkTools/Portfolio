@@ -52,4 +52,12 @@ A set of 8 brain mini games played with only touch and drag.
 - Left or Right and Coin Rush
 - Start right away with no instructions
 
+#### Controls and tips
+
+A set of short brain games played with touch and drag only.
+
+- In the order game, spot the next number early
+- Card flip is all about remembering positions
+- Rounds are short enough for spare moments
+
 [Play Drag and Touch](https://play.google.com/store/apps/details?id=com.unity3d.toucharcade)

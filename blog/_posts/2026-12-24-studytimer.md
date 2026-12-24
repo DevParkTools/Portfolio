@@ -50,4 +50,12 @@ A timer app that measures and records study time.
 - A plant grows as you study
 - Make a proof card
 
+#### Controls and tips
+
+Tap a subject card to start timing and tap again to stop. The day resets at 5 a.m.
+
+- Add forgotten time with quick record
+- View statistics by day, week and month
+- Add it to your home screen to open it like an app
+
 [Play Study Timer](https://devparktools.github.io/Mini_StudyTimer/)

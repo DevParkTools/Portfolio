@@ -52,4 +52,12 @@ A 2D pixel sandbox where you mine, craft and challenge bosses.
 - Duel the bosses
 - Keyboard and touch are supported
 
+#### Controls and tips
+
+Dig deeper underground. PC uses WASD, Space, click to mine and F to attack; mobile uses a stick and buttons.
+
+- Place beacons and tap them to travel
+- The grappling hook lets you hang on walls
+- Raise your health before facing a boss
+
 [Play Deep Delve](https://devparktools.github.io/Mini_DeepDelve/)

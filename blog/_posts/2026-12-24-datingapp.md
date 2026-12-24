@@ -48,4 +48,12 @@ A web app for trying out a swipe-style dating app.
 - Swipe cards to show interest
 - Say hello to a new match
 
+#### Controls and tips
+
+A web app where you swipe profile cards and chat after matching.
+
+- Read hobbies and tone before you start chatting
+- Replies can take a while
+- It runs in the browser without installation
+
 [Play Swipe Match](https://devparktools.github.io/Mini_DatingApp/)

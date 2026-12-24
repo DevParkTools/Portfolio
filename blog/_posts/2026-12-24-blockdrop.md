@@ -48,4 +48,12 @@ A puzzle game where you stack blocks and clear lines.
 - Standard, AI Battle, Mission and Classic modes
 - Drag to move and tap to rotate
 
+#### Controls and tips
+
+Move and rotate blocks to fill and clear lines. On mobile, drag sideways to move and tap to rotate.
+
+- On PC, Space drops and C or Shift holds a block
+- Standard mode levels up every 10 lines
+- Mission mode adds garbage lines if time runs out
+
 [Play Block Rush](https://devparktools.github.io/Mini_BlockDrop/)

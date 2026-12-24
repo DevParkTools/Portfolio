@@ -50,4 +50,12 @@ A 3D flight game where you commute to work on a dragon above a sea of clouds.
 - Fly through sunset clouds, a cherry blossom sky garden and a blue aurora
 - Auto flight is supported
 
+#### Controls and tips
+
+Fly a dragon, strike targets and pick upgrades as you advance.
+
+- Think twice about options that lower your health
+- Some effects grant a shield at intervals
+- Some content unlocks after stage 3
+
 [Play Dragon Flight](https://devparktools.github.io/DragonRide/)

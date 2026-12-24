@@ -50,4 +50,12 @@ An action game where you light lanterns and explore a dark world.
 - Plunge attack from the air
 - Restart from a lantern post
 
+#### Controls and tips
+
+Explore and light lanterns. Arrows move, Z jumps, X attacks, C dashes and A lights.
+
+- Press Z again in mid-air to double jump, or on a wall to wall-jump
+- Hold A to heal and tap it for a fire shot
+- Tab opens the map
+
 [Play Lantern Knight](https://devparktools.github.io/Mini_LanternKnight/)

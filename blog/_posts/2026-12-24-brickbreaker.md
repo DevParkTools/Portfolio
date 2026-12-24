@@ -48,4 +48,12 @@ A game where you bounce a ball with a paddle to break rainbow bricks.
 - Touch to move the paddle and launch
 - A challenge with back-to-back bosses
 
+#### Controls and tips
+
+Keep the ball up with your paddle and break bricks. Use arrows and Space on PC, or touch on mobile.
+
+- Q fires the laser, M is the magnet, P pauses
+- Walls descend and bricks attack in later waves
+- Fever time doubles your score
+
 [Play Brick Rush](https://devparktools.github.io/Mini_BrickBreaker/)

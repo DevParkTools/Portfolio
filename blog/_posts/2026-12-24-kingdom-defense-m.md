@@ -54,4 +54,12 @@ A defense game where you build towers and lead heroes to protect the kingdom.
 - Bosses wait in meadows, swamps, snowfields and volcanoes
 - Daily challenges are included, and it works offline
 
+#### Controls and tips
+
+Place towers along the path and move heroes to stop invaders.
+
+- A fully upgraded tower takes one of two specializations
+- You can bring up to two heroes
+- Each region has its own boss, so adjust your setup
+
 [Play Kingdom Defense M](https://kingdom-defense-m.web.app)

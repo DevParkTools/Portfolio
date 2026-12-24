@@ -50,4 +50,12 @@ A 2.5D fighting game you can play right in the browser.
 - Two players on one screen
 - Practice mode shows hitboxes
 
+#### Controls and tips
+
+A fighting game with punches, kicks and special moves. Hold back to block.
+
+- Crouch and hold back against low attacks
+- Cancel a landed light attack into a heavy or special
+- Use practice mode to check combos and hitboxes
+
 [Play Versus Fighter](https://devparktools.github.io/Mini_VersusFighter/)

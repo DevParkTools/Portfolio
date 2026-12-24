@@ -50,4 +50,12 @@ A side-scrolling action game where you take quests in town and punch through dun
 - A boss waits in every dungeon
 - Difficulties unlock in order
 
+#### Controls and tips
+
+A belt-scroll action game where you take quests from the village chief and clear dungeons. Talk with the dialog button or Space.
+
+- Practice controls on the scarecrow first
+- A failed upgrade costs gold
+- Dungeons unlock in order
+
 [Play Dungeon Brawler](https://devparktools.github.io/Mini_BeltFighter/)

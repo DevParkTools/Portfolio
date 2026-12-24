@@ -50,4 +50,12 @@ A 3D running duel on a split screen. The goal is to leave work before your team 
 - Two players share one screen
 - Includes a boss race
 
+#### Controls and tips
+
+A two-runner race. Player 1 uses A, D and W; player 2 uses the arrows.
+
+- On touch, tap the sides to move and the middle to jump
+- Press R to rewind
+- Win the boss course
+
 [Play Side by Side Run](https://devparktools.github.io/Mini_SideBySideRun/)

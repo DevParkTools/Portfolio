@@ -54,4 +54,12 @@ A pixel art management sim where a small stall in front of a dungeon grows into 
 - Send regular customers into the dungeon for rare materials
 - Hire staff, add facilities and open branches
 
+#### Controls and tips
+
+Gather materials, craft gear and sell it to adventurers from a stall outside a dungeon.
+
+- Match materials and elements when crafting
+- Send regulars into the dungeon for rare materials
+- Hire staff to reduce busywork
+
 [Play Dungeon Front Shop](https://dungeonfrontshop.web.app)

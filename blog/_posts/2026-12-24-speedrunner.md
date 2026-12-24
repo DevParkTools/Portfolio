@@ -48,4 +48,12 @@ A fast side-scrolling action game.
 - Switch direction left and right
 - Avoid the red orbs
 
+#### Controls and tips
+
+Run fast and jump over obstacles with a key or touch.
+
+- You can jump again in mid-air
+- Collecting 50 coins powers you up
+- Avoid the red orbs
+
 [Play Speed Rush](https://devparktools.github.io/Mini_SpeedRunner/)

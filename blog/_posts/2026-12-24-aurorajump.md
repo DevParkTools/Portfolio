@@ -50,4 +50,12 @@ A 3D ski jump where you take off on time and adjust your tilt to land.
 - Perform 6 tricks in the air
 - 12 courses
 
+#### Controls and tips
+
+Press Space or click to start, then press again at the end of the ramp to jump. Press in mid-air for a trick.
+
+- Align your skis with the green line using up, down or the mouse
+- Consecutive landings earn more gems
+- Finish all daily missions for a bonus box
+
 [Play Aurora Ski Jump](https://devparktools.github.io/AuroraJump/)

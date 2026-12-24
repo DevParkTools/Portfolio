@@ -48,4 +48,12 @@ A survivor game made on MapleStory Worlds, where you hold out by sweeping away m
 - The core fun is clearing crowds of monsters at once
 - Play it directly on MapleStory Worlds
 
+#### Controls and tips
+
+Survive as long as you can against monsters coming from every side.
+
+- Keep moving so you are not boxed in
+- Group monsters before clearing them
+- Play it directly in MapleStory Worlds
+
 [Play TangTang Maple](https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/)

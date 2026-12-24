@@ -50,4 +50,12 @@ A 3D pinball game with up to 30 crystal balls pouring out.
 - 60 stages and 6 bosses
 - Clear stages to discover crystals
 
+#### Controls and tips
+
+Press the left or right side to flip. PC players can use A and D or the arrow keys.
+
+- Adventure has 6 worlds, 60 stages and 6 bosses
+- Try endless, time attack, boss rush and the daily challenge
+- There are 10 special balls and 10 items
+
 [Play Crystal Pinball](https://devparktools.github.io/CrystalPinball/)

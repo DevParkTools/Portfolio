@@ -48,4 +48,12 @@ A relaxing 3D game where you relieve stress by breaking wax balls with various t
 - Switch tools as you break them
 - Short fortune messages come out from inside
 
+#### Controls and tips
+
+Smash hard wax balls and collect what is inside.
+
+- Keys 1 to 6 pick tools and dragging rotates the ball
+- Hold to strike continuously
+- In the 60-second mode, the more you extract the higher the score
+
 [Play Wax Ball Factory](https://devparktools.github.io/Mini_WaxFactory/)

@@ -50,4 +50,12 @@ A 3D game where you throw paint bombs to color a gray city like a rainbow.
 - 100 stages across 10 worlds on a map
 - Compete with friends for records
 
+#### Controls and tips
+
+Throw paint bombs to color a gray 3D city. The goal is to paint 100% of it.
+
+- Longer chains from one bomb help most
+- The adventure map has 10 worlds and 100 stages
+- A daily city is also available
+
 [Play Color Bomb](https://devparktools.github.io/ColorBomb/)

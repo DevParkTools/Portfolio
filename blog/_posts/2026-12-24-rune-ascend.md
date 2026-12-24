@@ -54,4 +54,12 @@ A deckbuilding roguelike where you carve runes with elemental cards, trigger fus
 - Six classes have their own cards and hero abilities
 - Monster actions are shown in advance so you can respond
 
+#### Controls and tips
+
+A deckbuilder where you play fire, water, wind and earth cards to carve runes and climb a tower.
+
+- Read the monster's next action before choosing
+- Card order changes the fusion
+- Try a different deck direction for each class
+
 [Play Rune Ascend](https://runehand-93a17.web.app)

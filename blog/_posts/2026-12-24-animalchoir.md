@@ -50,4 +50,12 @@ A 3D rhythm game where you lead an animal choir to the beat.
 - Patterns get longer each round
 - The result shows one of 8 rhythm types
 
+#### Controls and tips
+
+A rhythm game where you hit a pad as each note reaches the line. Use D, F, J or the arrow keys, or tap the three pads on mobile.
+
+- Clearing songs unlocks new choir members
+- You can move the touch pads higher
+- Press ESC to pause
+
 [Play Animal Choir Chaos](https://devparktools.github.io/Mini_AnimalChoir/)

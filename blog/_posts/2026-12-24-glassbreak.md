@@ -52,4 +52,12 @@ A 3D destruction game where you pull and launch an iron ball to smash glass cast
 - 7 kinds of balls
 - Catch and collect bosses for a coin bonus
 
+#### Controls and tips
+
+Smash glass and keep chains going. Tap to start right away.
+
+- Aim for the 40-chain goal
+- There are tasks such as triggering 20 explosions
+- Bosses take several hits and drop collectibles
+
 [Play Glass Break](https://devparktools.github.io/GlassBreak/)

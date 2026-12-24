@@ -50,4 +50,12 @@ An exploration action game where you explore a connected castle and gain abiliti
 - Cling to and climb walls to find the way
 - Face stronger enemies again after clearing
 
+#### Controls and tips
+
+Explore a castle, defeat bosses and gain abilities that open new areas. X jumps and Z attacks.
+
+- Dash, double jump and wall climb open new paths
+- Grazing an attack with a dash slows time and restores MP
+- Repeat kills of one enemy raise attack
+
 [Play Night Castle](https://devparktools.github.io/Mini_NightShiftCastle/)

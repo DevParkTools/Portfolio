@@ -52,4 +52,12 @@ A classic puzzle where you find hidden mines using number clues.
 - Playable offline
 - Compare records on the world ranking
 
+#### Controls and tips
+
+Each number shows how many mines touch that cell. Open every safe cell to win.
+
+- If a 1 has only one unopened neighbor, it is a mine
+- Flag certain mines before guessing further
+- Learn patterns on easy first
+
 [Play Minesweeper Lite](https://play.google.com/store/apps/details?id=com.spnk.minesweeper)

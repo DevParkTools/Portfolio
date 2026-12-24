@@ -52,4 +52,12 @@ A brick breaking puzzle where you shoot balls to smash bricks.
 - 60 ball skins with various special effects
 - World rankings for each mode
 
+#### Controls and tips
+
+Aim, shoot balls and wear down bricks until they break. There are several difficulties plus an AI versus mode.
+
+- In boss mode a giant boss appears every 10 turns, so clear the upper rows early
+- Start with easy or classic to learn the angles
+- Each mode has its own ranking
+
 [Play Brick Breaker: Ball Breaker](https://play.google.com/store/apps/details?id=com.spnk.brickbreaker)

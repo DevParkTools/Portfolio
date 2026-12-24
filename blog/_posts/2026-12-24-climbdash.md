@@ -50,4 +50,12 @@ A pixel platformer where you climb to the summit with dashes and wall jumps.
 - Get past springs and spikes
 - Fullscreen is supported
 
+#### Controls and tips
+
+Move with arrows, jump with Z and dash with X. The dash goes in 8 directions, once per jump.
+
+- Hold Z to jump higher
+- Press up to climb walls and Z to wall-jump
+- Under spike ceilings, hop short or dash
+
 [Play Peak Dash](https://devparktools.github.io/Mini_ClimbDash/)

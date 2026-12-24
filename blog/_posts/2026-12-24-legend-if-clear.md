@@ -52,4 +52,12 @@ A hardcore top-down arcade game about Dalto escaping the squirrel gang to reach 
 - Dodge missiles, patterned lasers and giant spaceships
 - There are 8 stages
 
+#### Controls and tips
+
+A top-down arcade escape to Earth. One hit sends you back to the start.
+
+- Memorize the laser patterns
+- Small movements are safer than rushing
+- Clear all 8 stages in order
+
 [Play Super Hard Game](https://play.google.com/store/apps/details?id=com.chaosstudio.superhardgame)

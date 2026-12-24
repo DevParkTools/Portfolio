@@ -52,4 +52,12 @@ Fly as a pigeon through a mysterious city and go as far as you can.
 - Collect pigeons with different abilities and personalities
 - Weather changes with day, night, rain and snow
 
+#### Controls and tips
+
+Steer a pigeon with one-hand touch and fly as far as you can.
+
+- Choose growth cards that suit your pigeon
+- Watch obstacles closely in rain and snow
+- Collect pigeons and compare their personalities
+
 [Play Pigeon Adventure](https://play.google.com/store/apps/details?id=com.unity3d.doveincity)

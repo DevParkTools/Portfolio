@@ -50,4 +50,12 @@ A top-down bullet hell shooter where you clear rooms and collect guns.
 - Roll to dodge bullets
 - Get new weapons from chests
 
+#### Controls and tips
+
+A shooter where you move with WASD and aim with the mouse. Touch devices fire automatically.
+
+- Roll with Space or right-click to become invincible
+- Pick upgrades between waves
+- Chain kills to keep your combo
+
 [Play Chicken Barrage](https://devparktools.github.io/Mini_CommuteWar/)

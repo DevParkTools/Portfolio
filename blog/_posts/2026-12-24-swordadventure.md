@@ -50,4 +50,12 @@ A top-down adventure where you roam villages and castles with a sword.
 - Push blocks to open paths
 - Defeat every enemy in a room to open the bars
 
+#### Controls and tips
+
+An adventure where you move with arrows, attack with Z, inspect with X, bomb with C and shoot with B.
+
+- Cut grass and break pots for rewards
+- Hold an arrow to push blocks, and re-enter the room to reset
+- Back off when a knight draws his arm back
+
 [Play Hourglass Quest](https://devparktools.github.io/Mini_SwordAdventure/)

@@ -50,4 +50,12 @@ A 3D puzzle where you rotate mirrors to guide light to the target.
 - Time attack and a daily puzzle
 - A capture mode that changes the screen ratio
 
+#### Controls and tips
+
+Tap mirrors to turn them and guide light to the gem.
+
+- Trace the path backward from the gem
+- Some goals reward clearing without hints
+- An endless mode is included
+
 [Play Mirror Beam](https://devparktools.github.io/MirrorBeam/)

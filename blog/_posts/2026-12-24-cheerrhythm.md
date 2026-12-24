@@ -48,4 +48,12 @@ A rhythm game where you cheer by tapping to the beat.
 - Tap the circles on the beat
 - Tapping as the outer ring overlaps gives the top score
 
+#### Controls and tips
+
+Tap when the outer ring meets the circle to cheer. A perfect tap scores 300 points.
+
+- Keep the cheer gauge from emptying
+- Clear all 5 songs to unlock the next difficulty
+- Watch the speed of the shrinking ring
+
 [Play Cheer Beat](https://devparktools.github.io/Mini_CheerRhythm/)

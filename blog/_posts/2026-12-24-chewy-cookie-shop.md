@@ -48,4 +48,12 @@ A 3D cookie shop where you stretch and shape soft dough and bake cookies.
 - Pull and shape the dough yourself
 - A personality test tells you which cookie you are
 
+#### Controls and tips
+
+Stretch the dough, place the mold and serve cookies in a 3D shop. Two-finger pulling works on mobile.
+
+- Number keys 1 to 0 select molds
+- Serve quickly because customers get tired of waiting
+- There is a 60-second challenge
+
 [Play Chewy Cookie Shop](https://devparktools.github.io/Chewy-Cookie-Shop/)

@@ -50,4 +50,12 @@ A 2D pixel battle game fought with water balloons.
 - AI, team and boss battles
 - 8 maps and 8 characters
 
+#### Controls and tips
+
+A 2D pixel battle where you trap rivals with water balloons. Move with arrows or a joystick and place with Space or a button.
+
+- Balloons burst in a cross shape shortly after
+- There are 8 maps and 8 characters
+- Boss gold buys cosmetics
+
 [Play Splash Arena](https://devparktools.github.io/Mini_WaterBalloon/)

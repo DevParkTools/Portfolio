@@ -50,4 +50,12 @@ A side-scrolling beat 'em up where you knock down those blocking your way home.
 - Stages include a street, a warehouse and the headquarters rooftop
 - Two-player co-op is supported
 
+#### Controls and tips
+
+Fight off opponents on the way home. Move with WASD and mix jumps with attacks.
+
+- Attack after jumping for a jump kick
+- Press down and jump to roll away
+- Two players can co-op on one keyboard
+
 [Play Commute Brawl](https://devparktools.github.io/Mini_CommuteBrawl/)

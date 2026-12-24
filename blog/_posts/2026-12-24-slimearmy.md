@@ -50,4 +50,12 @@ A 3D game where you pick gates to multiply slimes and bring down castles.
 - Get past bosses and obstacles
 - From stage 31 you can rebirth for permanent bonuses
 
+#### Controls and tips
+
+Grow a slime army and storm the castle.
+
+- Avoid obstacles and pick paths that add slimes
+- From stage 31 you can rebirth for permanent bonuses
+- Rebirth resets progress, so time it well
+
 [Play Slime Army](https://devparktools.github.io/SlimeArmy/)

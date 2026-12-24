@@ -50,4 +50,12 @@ A 3D puzzle where you merge identical planets until you reach the Sun.
 - 100 stages
 - 10 bosses
 
+#### Controls and tips
+
+Merge matching planets into bigger ones until you reach the Sun.
+
+- Keep large planets on one side to save space
+- Chain merges score more
+- Save items such as bombs for emergencies
+
 [Play Planet Crash](https://devparktools.github.io/PlanetMerge/)

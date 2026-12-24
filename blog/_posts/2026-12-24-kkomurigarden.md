@@ -50,4 +50,12 @@ A 3D garden game where you collect and raise small, curious creatures.
 - Feed them and harvest coins
 - Decorate the garden with items
 
+#### Controls and tips
+
+Hatch, feed and evolve little creatures in a 3D garden. Tapping an egg helps it hatch faster.
+
+- Tap coins above their heads to collect
+- Pick an item and tap the ground to place it
+- Upgrades shorten hatching and extend idle income storage
+
 [Play Kkomuri Garden](https://devparktools.github.io/Mini_KkomuriGarden/)

@@ -50,4 +50,12 @@ A game where you bounce a ball across platforms and collect stars.
 - Field, lake, lily pad and desert stages
 - Progress saves automatically on each clear
 
+#### Controls and tips
+
+Press the left or right side of the screen to steer a bouncing ball through each stage.
+
+- Wind zones push the ball in the arrow direction
+- Progress saves in the browser after each clear
+- Tap briefly in time with the bounce for finer control
+
 [Play Bounce Hop](https://devparktools.github.io/Mini_BounceBall/)

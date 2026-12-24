@@ -52,4 +52,12 @@ An idle game where you click to upgrade 3D food and make it bigger.
 - Collect characters, trucks and pets
 - Visit food islands such as burger, pizza and sushi
 
+#### Controls and tips
+
+An idle game where you tap to upgrade food and make it bigger.
+
+- Filling the click gauge starts Yummy Time
+- Collect characters, trucks and pets
+- Visit burger, pizza and sushi islands
+
 [Play Food Adventure](https://play.google.com/store/apps/details?id=com.whilili.foodtruck)

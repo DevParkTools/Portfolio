@@ -50,4 +50,12 @@ A top-down roguelike shooter where you fight with teardrop bullets in random dun
 - Shop, challenge and boss rooms
 - Descend to the 4th floor
 
+#### Controls and tips
+
+A roguelike shooter: clear rooms and bosses down to floor 4. Move with WASD and shoot with arrows or the mouse.
+
+- Gold marks items, green shops, red bosses and pink challenges
+- Item rooms need a key from floor 2
+- E drops a bomb and Space uses the active item
+
 [Play Droplet Depths](https://devparktools.github.io/Mini_DropletDepths/)

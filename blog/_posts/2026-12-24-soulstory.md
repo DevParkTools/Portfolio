@@ -50,4 +50,12 @@ A story RPG where the tale branches with your choices.
 - Name your own character
 - Three save slots
 
+#### Controls and tips
+
+An RPG where you walk the village, investigate and follow the story. Confirm with Z or Enter.
+
+- Hold Shift to walk slowly
+- When your soul turns blue in battle, press up to jump
+- Investigate carefully to learn more
+
 [Play Soul Tale](https://devparktools.github.io/Mini_SoulStory/)

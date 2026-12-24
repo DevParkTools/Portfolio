@@ -48,4 +48,12 @@ A small monster RPG where you collect creatures and challenge the dojo.
 - Beat the students and reach the master
 - Stand against a suspicious group
 
+#### Controls and tips
+
+Catch and raise creatures and beat each city's gym. Press A facing a person or object to interact.
+
+- Weaken a wild creature before throwing a bond orb
+- Gyms open the next route
+- A fishing rod lets you find creatures in water
+
 [Play Monster Quest](https://devparktools.github.io/Mini_MonsterQuest/)

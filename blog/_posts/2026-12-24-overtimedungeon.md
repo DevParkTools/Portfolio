@@ -50,4 +50,12 @@ A 2D pixel roguelike platformer where you clear random stages and stack permanen
 - Upgrades remain after you fall
 - Keyboard and touch are supported
 
+#### Controls and tips
+
+Fight through an overtime dungeon. A and D move, Space jumps, J attacks, L dodges and H drinks coffee.
+
+- On mobile, hold attack for continuous hits
+- Attack explosive barrels to blow them up
+- Heal with coffee when low
+
 [Play Overtime Dungeon](https://devparktools.github.io/Mini_OvertimeDungeon/)

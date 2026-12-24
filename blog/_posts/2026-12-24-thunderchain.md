@@ -50,4 +50,12 @@ A 3D chain action game where lightning strikes where you tap and shocks enemies 
 - Fight waves and bosses in 10 regions
 - 50 enemy types and 60 relics
 
+#### Controls and tips
+
+Tap enemies to call lightning and chain it across the crowd.
+
+- A boss appears after 8 waves
+- Tap range and chain upgrades make things easier
+- Some upgrades trade health or score for power
+
 [Play Thunder Chain](https://devparktools.github.io/ThunderChain/)

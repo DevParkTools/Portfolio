@@ -50,4 +50,12 @@ A small real-time strategy game set in space.
 - Hold bunkers and advance with tanks
 - Mouse, keyboard and touch are supported
 
+#### Controls and tips
+
+A strategy game of mining, building and commanding fleets. Left-click selects and right-click orders.
+
+- A is attack-move and H holds position
+- Drag to select several units
+- Use the minimap to move the view or give orders
+
 [Play Star Fleet](https://devparktools.github.io/Mini_StarFleet/)

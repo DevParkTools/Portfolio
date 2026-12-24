@@ -50,4 +50,12 @@ A side-scrolling action game where you fight with a cannon on your arm.
 - Switch weapons as you fight
 - Choose your armor
 
+#### Controls and tips
+
+Combine dash, jump, attack, special weapons and weapon switching. Jump off walls to wall-kick, and hold jump in mid-air to hover.
+
+- Attack after a double jump for a crescent slash
+- Your attacks can cancel enemy bullets
+- Dodge when the yellow lightning warning flashes
+
 [Play Cannon Hunter](https://devparktools.github.io/Mini_ArmCannon/)
