@@ -4353,6 +4353,147 @@ notes: [
 
 (function () {
 const BASE = PORTFOLIO;
+BASE.services.push(...[
+{
+"title": "설치 없이 바로 하는 이벤트 홍보 웹 게임 제작",
+"tag": "NEW",
+"tagline": "링크 하나로 PC·모바일에서 바로 실행되는 웹 게임을 만들어 드립니다",
+"price": "30,000원~",
+"image": "https://static.cdn.kmong.com/gigs/Uj7mo1793438433.jpg",
+"url": "https://kmong.com/gig/851832",
+"partial": true,
+"faq": [],
+"outcomes": [
+"링크·QR로 공유하는 웹 게임",
+"랭킹·응모·쿠폰 같은 이벤트 기능 (패키지·옵션에 따라)",
+"완성 파일과 소스코드 납품"
+],
+"forWhom": [
+"이벤트·프로모션에 참여형 게임이 필요한 기업·소상공인",
+"홈페이지에 미니게임을 넣고 싶은 분"
+],
+"notFor": [],
+"process": [],
+"packages": [],
+"options": [],
+"inquiry": [],
+"prep": [],
+"notes": []
+},
+{
+"title": "게임 타격감 살리는 유니티 URP 이펙트 제작",
+"tag": "NEW",
+"tagline": "게임의 타격감과 분위기를 완성하는 Unity URP 파티클 이펙트를 제작합니다",
+"price": "10,000원~",
+"image": "https://static.cdn.kmong.com/gigs/vUaes1797846920.jpg",
+"url": "https://kmong.com/gig/964525",
+"partial": true,
+"faq": [],
+"outcomes": [
+"전투·스킬·원소·UI 이펙트 제작",
+"이펙트마다 개별 프리팹과 데모 씬 제공",
+"Unity 2022.3 LTS·URP 전용"
+],
+"forWhom": [
+"연출이 밋밋한 인디 개발자·팀",
+"전담 VFX 인력 없이 게임을 만드는 분"
+],
+"notFor": [],
+"process": [],
+"packages": [],
+"options": [],
+"inquiry": [],
+"prep": [],
+"notes": []
+}
+]);
+const EXTRA_SVC = {
+"en": [
+{
+"title": "Event & promo web games, no install needed",
+"tagline": "A web game that opens from one link on PC and mobile",
+"outcomes": [
+"A web game you can share by link or QR code",
+"Event features such as ranking, entries or coupons (by package and option)",
+"Finished files and source code"
+],
+"forWhom": [
+"Businesses that need an interactive game for an event or promotion",
+"Anyone adding a mini game to a website"
+]
+},
+{
+"title": "Unity URP effects for better game feel",
+"tagline": "Unity URP particle effects that add impact and atmosphere to your game",
+"outcomes": [
+"Combat, skill, element and UI effects",
+"A separate prefab for each effect and a demo scene",
+"Unity 2022.3 LTS, URP only"
+],
+"forWhom": [
+"Indie developers and teams whose effects feel flat",
+"Anyone making a game without a VFX artist"
+]
+}
+],
+"ja": [
+{
+"title": "インストール不要のイベント・宣伝用Webゲーム制作",
+"tagline": "リンクひとつでPC・モバイルですぐ遊べるWebゲームを制作します",
+"outcomes": [
+"リンクやQRで共有できるWebゲーム",
+"ランキング・応募・クーポンなどのイベント機能(パッケージ・オプションによる)",
+"完成ファイルとソースコードの納品"
+],
+"forWhom": [
+"イベントや宣伝に参加型ゲームが必要な企業・個人事業主",
+"ホームページにミニゲームを載せたい方"
+]
+},
+{
+"title": "打撃感を高めるUnity URPエフェクト制作",
+"tagline": "打撃感と雰囲気を仕上げるUnity URPパーティクルエフェクトを制作します",
+"outcomes": [
+"戦闘・スキル・属性・UIエフェクト",
+"エフェクトごとのプレハブとデモシーン",
+"Unity 2022.3 LTS・URP専用"
+],
+"forWhom": [
+"演出が物足りないインディー開発者・チーム",
+"専任のVFX担当なしでゲームを作る方"
+]
+}
+],
+"zh": [
+{
+"title": "免安装的活动宣传网页游戏制作",
+"tagline": "一个链接即可在电脑和手机上直接运行的网页游戏",
+"outcomes": [
+"可通过链接或二维码分享的网页游戏",
+"排行、抽奖报名、优惠券等活动功能(视套餐和选项而定)",
+"交付成品文件和源代码"
+],
+"forWhom": [
+"活动或促销需要互动游戏的企业和个体商户",
+"想在网站上放小游戏的人"
+]
+},
+{
+"title": "提升打击感的Unity URP特效制作",
+"tagline": "制作增强打击感和氛围的Unity URP粒子特效",
+"outcomes": [
+"战斗、技能、元素和UI特效",
+"每个特效单独的预制体和演示场景",
+"Unity 2022.3 LTS，仅支持URP"
+],
+"forWhom": [
+"觉得演出平淡的独立开发者和团队",
+"没有专职特效师的游戏制作者"
+]
+}
+]
+};
+for (const l in EXTRA_SVC) { const list = I18N[l].services; EXTRA_SVC[l].forEach(function (t, k) { list[BASE.services.length - EXTRA_SVC[l].length + k] = t; }); }
 const LANGS = ["ko", "en", "ja", "zh"];
 let LANG = "ko";
 let U = I18N.ko.ui;
@@ -4581,7 +4722,7 @@ chRoot.appendChild(a);
 document.getElementById("footer").textContent = "© " + new Date().getFullYear() + " " + P.name;
 }
 
-const SVC_CAT = [1, 3, 2, 2, 3, 2, 2, 1, 3, 4, 4];
+const SVC_CAT = [1, 3, 2, 2, 3, 2, 2, 1, 3, 4, 4, 2, 2];
 
 const LEC_URL = "https://kmong.com/gig/578652";
 
@@ -5204,7 +5345,7 @@ if (focus) tabs[i].focus();
 }
 
 tabRoot.addEventListener("click", function (e) {
-const i = tabs.indexOf(e.target);
+const i = tabs.indexOf(e.target.closest(".tab"));
 if (i >= 0) select(i, false);
 });
 tabRoot.addEventListener("keydown", function (e) {
