@@ -1,19 +1,33 @@
 ---
-title: "밀어서 짝 찾기 (Swipe Match)"
+title: "밀어서 짝 찾기 - 웹 앱 (Swipe Match)"
+heading: "밀어서 짝 찾기 (Swipe Match)"
+description: "스와이프 방식의 데이팅 앱을 체험해 보는 웹앱입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "밀어서 짝 찾기"
+game_url: "https://devparktools.github.io/Mini_DatingApp/"
+platform: "Web"
+image: "/blog/img/Mini_DatingApp.jpg"
 ---
 
-스와이프 방식의 데이팅 앱을 체험해 보는 웹앱입니다.
+밀어서 짝 찾기는 스와이프 방식의 데이팅 앱을 체험해 보는 웹앱입니다.
 
-![밀어서 짝 찾기]({{ '/blog/img/Mini_DatingApp.jpg' | relative_url }})
+![밀어서 짝 찾기 앱 화면]({{ '/blog/img/Mini_DatingApp.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 밀어서 짝 찾기 주요 특징
 
 - 카드를 밀어 마음을 표시합니다
 - 새 매치에게 말을 걸어 봅니다
 
-## 플레이하기
+## 밀어서 짝 찾기 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 앱입니다.
 
 [밀어서 짝 찾기 바로 가기](https://devparktools.github.io/Mini_DatingApp/)
+
+## 함께 보면 좋은 앱
+
+- [별바다 함대]({{ '/blog/2026/12/24/starfleet/' | relative_url }})
+- [열공 타이머]({{ '/blog/2026/12/24/studytimer/' | relative_url }})
+- [데이트 코스 룰렛]({{ '/blog/2026/12/24/moondate/' | relative_url }})
 
 ---
 

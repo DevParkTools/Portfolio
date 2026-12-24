@@ -1,20 +1,34 @@
 ---
-title: "슬라임 군단 (Slime Army)"
+title: "슬라임 군단 - 웹 액션 게임 (Slime Army)"
+heading: "슬라임 군단 (Slime Army)"
+description: "문을 골라 슬라임을 불리고 성을 무너뜨리는 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "슬라임 군단"
+game_url: "https://devparktools.github.io/SlimeArmy/"
+platform: "Web"
+image: "/blog/img/SlimeArmy.jpg"
 ---
 
-문을 골라 슬라임을 불리고 성을 무너뜨리는 3D 게임입니다.
+슬라임 군단은 문을 골라 슬라임을 불리고 성을 무너뜨리는 3D 게임입니다.
 
-![슬라임 군단]({{ '/blog/img/SlimeArmy.jpg' | relative_url }})
+![슬라임 군단 액션 게임 화면]({{ '/blog/img/SlimeArmy.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 슬라임 군단 주요 특징
 
 - 어떤 문을 지나는지가 승부를 가릅니다
 - 보스와 장애물을 넘습니다
 - 31스테이지부터 환생해 영구 보너스를 쌓습니다
 
-## 플레이하기
+## 슬라임 군단 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [슬라임 군단 바로 가기](https://devparktools.github.io/SlimeArmy/)
+
+## 함께 보면 좋은 게임
+
+- [야근의 성]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})
+- [열받는 미로]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})
+- [유리성 파괴]({{ '/blog/2026/12/24/glassbreak/' | relative_url }})
 
 ---
 

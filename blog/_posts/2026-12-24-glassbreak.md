@@ -1,21 +1,35 @@
 ---
-title: "유리성 파괴 (Glass Break)"
+title: "유리성 파괴 - 웹 액션 게임 (Glass Break)"
+heading: "유리성 파괴 (Glass Break)"
+description: "쇠공을 당겨 던져 유리성을 와장창 무너뜨리는 3D 파괴 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "유리성 파괴"
+game_url: "https://devparktools.github.io/GlassBreak/"
+platform: "Web"
+image: "/blog/img/GlassBreak.jpg"
 ---
 
-쇠공을 당겨 던져 유리성을 와장창 무너뜨리는 3D 파괴 게임입니다.
+유리성 파괴는 쇠공을 당겨 던져 유리성을 와장창 무너뜨리는 3D 파괴 게임입니다.
 
-![유리성 파괴]({{ '/blog/img/GlassBreak.jpg' | relative_url }})
+![유리성 파괴 액션 게임 화면]({{ '/blog/img/GlassBreak.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 유리성 파괴 주요 특징
 
 - 당기고 놓는 조작 하나로 즐깁니다
 - 100개의 유리성이 있습니다
 - 7종의 공을 골라 씁니다
 - 보스를 잡아 모으면 코인 보너스가 붙습니다
 
-## 플레이하기
+## 유리성 파괴 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [유리성 파괴 바로 가기](https://devparktools.github.io/GlassBreak/)
+
+## 함께 보면 좋은 게임
+
+- [초고속 질주]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
+- [퇴근 던전]({{ '/blog/2026/12/24/overtimedungeon/' | relative_url }})
+- [퇴근길 대난투]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
 
 ---
 

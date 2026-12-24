@@ -4,8 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% if page.title %}{{ page.title | escape }} | {% endif %}DevPark 개발 블로그</title>
-<meta name="description" content="{% if page.collection == 'posts' %}{{ page.excerpt | strip_html | strip_newlines | strip | truncate: 150 | escape }}{% else %}DevPark가 만든 게임을 소개하는 개발 블로그입니다.{% endif %}">
+<meta name="description" content="{{ page.description | default: 'DevPark가 만든 게임을 소개하는 개발 블로그입니다.' | escape }}">
 <link rel="canonical" href="https://devparktools.github.io{{ page.url | relative_url }}">
+<meta property="og:site_name" content="DevPark 개발 블로그">
+<meta property="og:type" content="{% if page.game %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ page.title | default: 'DevPark 개발 블로그' | escape }}">
+<meta property="og:description" content="{{ page.description | default: 'DevPark가 만든 게임을 소개하는 개발 블로그입니다.' | escape }}">
+<meta property="og:url" content="https://devparktools.github.io{{ page.url | relative_url }}">
+{% if page.image %}{% if page.image contains '://' %}{% assign og = page.image %}{% else %}{% assign og = page.image | relative_url | prepend: 'https://devparktools.github.io' %}{% endif %}<meta property="og:image" content="{{ og }}">
+<meta name="twitter:card" content="summary_large_image">{% endif %}
+{% if page.game %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"inLanguage":["ko","en"],"author":{"@type":"Person","name":"DevPark"},"mainEntityOfPage":"https://devparktools.github.io{{ page.url | relative_url }}","about":{"@type":"VideoGame","name":{{ page.game | jsonify }},"url":{{ page.game_url | jsonify }},"gamePlatform":{{ page.platform | jsonify }}}}</script>{% endif %}
 <style>
 :root { --bg: #eef0f5; --card: #ffffff; --text: #12151b; --sub: #5b6472; --line: #e3e6ed; --accent: #3b5bfd; --chip: #eceef4; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111318; --card: #1b1e25; --text: #f2f4f8; --sub: #9ba3b0; --line: #2a2e38; --accent: #7b93ff; --chip: #262a33; } }
@@ -28,7 +36,7 @@ pre { background: var(--chip); padding: 14px; border-radius: 12px; overflow-x: a
 <main>
 <nav><a href="{{ '/' | relative_url }}">← 포트폴리오</a><a href="{{ '/blog/' | relative_url }}">블로그</a></nav>
 {% if page.collection == "posts" %}
-<article><h1>{{ page.title | escape }}</h1><time>{{ page.date | date: "%Y.%m.%d" }}</time>{{ content }}</article>
+<article><h1>{{ page.heading | escape }}</h1><time>{{ page.date | date: "%Y.%m.%d" }}</time>{{ content }}</article>
 {% else %}
 {{ content }}
 {% endif %}

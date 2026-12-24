@@ -1,21 +1,35 @@
 ---
-title: "비둘기의 모험 (Pigeon Adventure)"
+title: "비둘기의 모험 - 안드로이드 캐주얼 게임 (Pigeon Adventure)"
+heading: "비둘기의 모험 (Pigeon Adventure)"
+description: "비둘기가 되어 신비한 도시를 최대한 멀리 날아가는 게임입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
+game: "비둘기의 모험"
+game_url: "https://play.google.com/store/apps/details?id=com.unity3d.doveincity"
+platform: "Android"
+image: "https://play-lh.googleusercontent.com/bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC395CQ6TxvfJqR4UioNKPoIUGvRXg5OYXeFujkxQ0SZG3Hzbchkds=w526"
 ---
 
-비둘기가 되어 신비한 도시를 최대한 멀리 날아가는 게임입니다.
+비둘기의 모험은 비둘기가 되어 신비한 도시를 최대한 멀리 날아가는 게임입니다.
 
-![비둘기의 모험](https://play-lh.googleusercontent.com/bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC395CQ6TxvfJqR4UioNKPoIUGvRXg5OYXeFujkxQ0SZG3Hzbchkds=w526)
+![비둘기의 모험 캐주얼 게임 화면](https://play-lh.googleusercontent.com/bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC395CQ6TxvfJqR4UioNKPoIUGvRXg5OYXeFujkxQ0SZG3Hzbchkds=w526)
 
-## 어떤 게임인가요
+## 비둘기의 모험 주요 특징
 
 - 한 손 터치로 조작합니다
 - 일정 거리마다 성장 카드를 고릅니다
 - 능력과 성격이 다른 비둘기를 모읍니다
 - 낮과 밤, 비와 눈 같은 날씨가 바뀝니다
 
-## 플레이하기
+## 비둘기의 모험 플레이 방법
+
+구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다. 장르는 캐주얼입니다.
 
 [비둘기의 모험 바로 가기](https://play.google.com/store/apps/details?id=com.unity3d.doveincity)
+
+## 함께 보면 좋은 게임
+
+- [지뢰찾기 라이트]({{ '/blog/2026/12/24/minesweeper-lite/' | relative_url }})
+- [OX 퀴즈]({{ '/blog/2026/12/24/ox-quiz/' | relative_url }})
+- [드래그 앤 터치]({{ '/blog/2026/12/24/drag-and-touch/' | relative_url }})
 
 ---
 

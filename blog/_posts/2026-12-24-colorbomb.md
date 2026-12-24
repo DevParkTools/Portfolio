@@ -1,20 +1,34 @@
 ---
-title: "무지개 물감 폭탄 (Color Bomb)"
+title: "무지개 물감 폭탄 - 웹 액션 게임 (Color Bomb)"
+heading: "무지개 물감 폭탄 (Color Bomb)"
+description: "물감 폭탄을 던져 회색 도시를 무지개로 칠하는 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "무지개 물감 폭탄"
+game_url: "https://devparktools.github.io/ColorBomb/"
+platform: "Web"
+image: "/blog/img/ColorBomb.jpg"
 ---
 
-물감 폭탄을 던져 회색 도시를 무지개로 칠하는 3D 게임입니다.
+무지개 물감 폭탄은 물감 폭탄을 던져 회색 도시를 무지개로 칠하는 3D 게임입니다.
 
-![무지개 물감 폭탄]({{ '/blog/img/ColorBomb.jpg' | relative_url }})
+![무지개 물감 폭탄 액션 게임 화면]({{ '/blog/img/ColorBomb.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 무지개 물감 폭탄 주요 특징
 
 - 도시를 100% 칠하는 것이 목표입니다
 - 10개 월드 100스테이지를 지도를 따라 진행합니다
 - 친구와 기록을 겨룰 수 있습니다
 
-## 플레이하기
+## 무지개 물감 폭탄 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [무지개 물감 폭탄 바로 가기](https://devparktools.github.io/ColorBomb/)
+
+## 함께 보면 좋은 게임
+
+- [번개 연결]({{ '/blog/2026/12/24/thunderchain/' | relative_url }})
+- [벽돌 와르르]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
+- [삽질 퀘스트]({{ '/blog/2026/12/24/digquest/' | relative_url }})
 
 ---
 

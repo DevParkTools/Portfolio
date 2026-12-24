@@ -1,20 +1,34 @@
 ---
-title: "퇴근길 대난투 (Commute Brawl)"
+title: "퇴근길 대난투 - 웹 액션 게임 (Commute Brawl)"
+heading: "퇴근길 대난투 (Commute Brawl)"
+description: "퇴근길을 막는 상대를 때려눕히는 벨트스크롤 격투 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "퇴근길 대난투"
+game_url: "https://devparktools.github.io/Mini_CommuteBrawl/"
+platform: "Web"
+image: "/blog/img/Mini_CommuteBrawl.jpg"
 ---
 
-퇴근길을 막는 상대를 때려눕히는 벨트스크롤 격투 액션입니다.
+퇴근길 대난투는 퇴근길을 막는 상대를 때려눕히는 벨트스크롤 격투 액션입니다.
 
-![퇴근길 대난투]({{ '/blog/img/Mini_CommuteBrawl.jpg' | relative_url }})
+![퇴근길 대난투 액션 게임 화면]({{ '/blog/img/Mini_CommuteBrawl.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 퇴근길 대난투 주요 특징
 
 - 균형형, 스피드형, 파워형 캐릭터 3명이 있습니다
 - 거리, 물류센터, 본사 옥상 스테이지를 지납니다
 - 2인 협동을 지원합니다
 
-## 플레이하기
+## 퇴근길 대난투 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [퇴근길 대난투 바로 가기](https://devparktools.github.io/Mini_CommuteBrawl/)
+
+## 함께 보면 좋은 게임
+
+- [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})
+- [대포팔 사냥꾼]({{ '/blog/2026/12/24/armcannon/' | relative_url }})
+- [던전 주먹왕]({{ '/blog/2026/12/24/beltfighter/' | relative_url }})
 
 ---
 

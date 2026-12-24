@@ -1,19 +1,33 @@
 ---
-title: "왁스볼 공장 (Wax Ball Factory)"
+title: "왁스볼 공장 - 웹 캐주얼 게임 (Wax Ball Factory)"
+heading: "왁스볼 공장 (Wax Ball Factory)"
+description: "왁스볼을 여러 도구로 부수며 스트레스를 푸는 힐링 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "왁스볼 공장"
+game_url: "https://devparktools.github.io/Mini_WaxFactory/"
+platform: "Web"
+image: "/blog/img/Mini_WaxFactory.jpg"
 ---
 
-왁스볼을 여러 도구로 부수며 스트레스를 푸는 힐링 3D 게임입니다.
+왁스볼 공장은 왁스볼을 여러 도구로 부수며 스트레스를 푸는 힐링 3D 게임입니다.
 
-![왁스볼 공장]({{ '/blog/img/Mini_WaxFactory.jpg' | relative_url }})
+![왁스볼 공장 캐주얼 게임 화면]({{ '/blog/img/Mini_WaxFactory.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 왁스볼 공장 주요 특징
 
 - 도구를 바꿔 가며 부숩니다
 - 안에서 짧은 운세 문구가 나옵니다
 
-## 플레이하기
+## 왁스볼 공장 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 캐주얼입니다.
 
 [왁스볼 공장 바로 가기](https://devparktools.github.io/Mini_WaxFactory/)
+
+## 함께 보면 좋은 게임
+
+- [통통 별 튀기기]({{ '/blog/2026/12/24/bounceball/' | relative_url }})
+- [거울 레이저]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
+- [블록 쌓기 대결]({{ '/blog/2026/12/24/blockdrop/' | relative_url }})
 
 ---
 

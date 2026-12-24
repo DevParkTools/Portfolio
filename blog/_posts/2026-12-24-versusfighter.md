@@ -1,20 +1,34 @@
 ---
-title: "맞짱 격투 (Versus Fighter)"
+title: "맞짱 격투 - 웹 대전 게임 (Versus Fighter)"
+heading: "맞짱 격투 (Versus Fighter)"
+description: "브라우저에서 바로 즐기는 2.5D 대전 격투 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "맞짱 격투"
+game_url: "https://devparktools.github.io/Mini_VersusFighter/"
+platform: "Web"
+image: "/blog/img/Mini_VersusFighter.jpg"
 ---
 
-브라우저에서 바로 즐기는 2.5D 대전 격투 게임입니다.
+맞짱 격투는 브라우저에서 바로 즐기는 2.5D 대전 격투 게임입니다.
 
-![맞짱 격투]({{ '/blog/img/Mini_VersusFighter.jpg' | relative_url }})
+![맞짱 격투 대전 게임 화면]({{ '/blog/img/Mini_VersusFighter.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 맞짱 격투 주요 특징
 
 - 스토리와 캐릭터별 아케이드가 있습니다
 - 같은 화면에서 2인 대전을 합니다
 - 연습 모드에서 히트박스를 볼 수 있습니다
 
-## 플레이하기
+## 맞짱 격투 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 대전입니다.
 
 [맞짱 격투 바로 가기](https://devparktools.github.io/Mini_VersusFighter/)
+
+## 함께 보면 좋은 게임
+
+- [물풍선 대작전]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
+- [나란히 달리기]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
+- [동물 합창단 대소동]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
 
 ---
 

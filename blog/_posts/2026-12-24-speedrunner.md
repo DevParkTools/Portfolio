@@ -1,19 +1,33 @@
 ---
-title: "초고속 질주 (Speed Rush)"
+title: "초고속 질주 - 웹 액션 게임 (Speed Rush)"
+heading: "초고속 질주 (Speed Rush)"
+description: "빠르게 달리는 횡스크롤 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "초고속 질주"
+game_url: "https://devparktools.github.io/Mini_SpeedRunner/"
+platform: "Web"
+image: "/blog/img/Mini_SpeedRunner.jpg"
 ---
 
-빠르게 달리는 횡스크롤 액션입니다.
+초고속 질주는 빠르게 달리는 횡스크롤 액션입니다.
 
-![초고속 질주]({{ '/blog/img/Mini_SpeedRunner.jpg' | relative_url }})
+![초고속 질주 액션 게임 화면]({{ '/blog/img/Mini_SpeedRunner.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 초고속 질주 주요 특징
 
 - 좌우로 방향을 바꿉니다
 - 빨간 구슬을 피합니다
 
-## 플레이하기
+## 초고속 질주 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [초고속 질주 바로 가기](https://devparktools.github.io/Mini_SpeedRunner/)
+
+## 함께 보면 좋은 게임
+
+- [퇴근 던전]({{ '/blog/2026/12/24/overtimedungeon/' | relative_url }})
+- [퇴근길 대난투]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
+- [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})
 
 ---
 

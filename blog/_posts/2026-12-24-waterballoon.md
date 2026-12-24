@@ -1,20 +1,34 @@
 ---
-title: "물풍선 대작전 (Splash Arena)"
+title: "물풍선 대작전 - 웹 대전 게임 (Splash Arena)"
+heading: "물풍선 대작전 (Splash Arena)"
+description: "물풍선으로 겨루는 2D 픽셀 대전 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "물풍선 대작전"
+game_url: "https://devparktools.github.io/Mini_WaterBalloon/"
+platform: "Web"
+image: "/blog/img/Mini_WaterBalloon.jpg"
 ---
 
-물풍선으로 겨루는 2D 픽셀 대전 게임입니다.
+물풍선 대작전은 물풍선으로 겨루는 2D 픽셀 대전 게임입니다.
 
-![물풍선 대작전]({{ '/blog/img/Mini_WaterBalloon.jpg' | relative_url }})
+![물풍선 대작전 대전 게임 화면]({{ '/blog/img/Mini_WaterBalloon.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 물풍선 대작전 주요 특징
 
 - 물풍선은 잠시 뒤 십자 모양으로 터집니다
 - AI 대전, 팀전, 보스전이 있습니다
 - 8개 맵과 8명의 캐릭터가 있습니다
 
-## 플레이하기
+## 물풍선 대작전 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 대전입니다.
 
 [물풍선 대작전 바로 가기](https://devparktools.github.io/Mini_WaterBalloon/)
+
+## 함께 보면 좋은 게임
+
+- [나란히 달리기]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
+- [동물 합창단 대소동]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
+- [맞짱 격투]({{ '/blog/2026/12/24/versusfighter/' | relative_url }})
 
 ---
 

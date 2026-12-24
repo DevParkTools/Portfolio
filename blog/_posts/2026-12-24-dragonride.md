@@ -1,20 +1,34 @@
 ---
-title: "드래곤 비행 (Dragon Flight)"
+title: "드래곤 비행 - 웹 액션 게임 (Dragon Flight)"
+heading: "드래곤 비행 (Dragon Flight)"
+description: "용을 타고 구름바다를 날아 출근하는 3D 비행 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "드래곤 비행"
+game_url: "https://devparktools.github.io/DragonRide/"
+platform: "Web"
+image: "/blog/img/DragonRide.jpg"
 ---
 
-용을 타고 구름바다를 날아 출근하는 3D 비행 게임입니다.
+드래곤 비행은 용을 타고 구름바다를 날아 출근하는 3D 비행 게임입니다.
 
-![드래곤 비행]({{ '/blog/img/DragonRide.jpg' | relative_url }})
+![드래곤 비행 액션 게임 화면]({{ '/blog/img/DragonRide.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 드래곤 비행 주요 특징
 
 - 수정을 부수고 보스를 쓰러뜨립니다
 - 노을 구름길, 벚꽃 하늘정원, 푸른 오로라를 지납니다
 - 자동 비행도 지원합니다
 
-## 플레이하기
+## 드래곤 비행 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [드래곤 비행 바로 가기](https://devparktools.github.io/DragonRide/)
+
+## 함께 보면 좋은 게임
+
+- [등불 기사]({{ '/blog/2026/12/24/lanternknight/' | relative_url }})
+- [무지개 물감 폭탄]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
+- [번개 연결]({{ '/blog/2026/12/24/thunderchain/' | relative_url }})
 
 ---
 

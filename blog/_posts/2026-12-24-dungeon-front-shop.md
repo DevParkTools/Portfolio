@@ -1,21 +1,37 @@
 ---
-title: "던전 앞 잡화점 (Dungeon Front Shop)"
+title: "던전 앞 잡화점 - 안드로이드 시뮬레이션 게임 (Dungeon Front Shop)"
+heading: "던전 앞 잡화점 (Dungeon Front Shop)"
+description: "던전 앞의 작은 노점을 전설의 상점으로 키우는 도트 경영 시뮬레이션입니다. 구글 플레이에서 설치하거나 웹 브라우저에서 실행할 수 있습니다."
+game: "던전 앞 잡화점"
+game_url: "https://dungeonfrontshop.web.app"
+platform: "Android, Web"
+image: "https://play-lh.googleusercontent.com/iVEMTrp0mzIN_u4LSr8r9RThXoDG2BlPxx2g-5BR94GpFyZ2nmlcDE8D1OtX9bB3umFxelT1Gr_sISOqixwrcsc=w526"
 ---
 
-던전 앞의 작은 노점을 전설의 상점으로 키우는 도트 경영 시뮬레이션입니다. 출퇴근길에 10분씩 나눠 하기 좋게 만들었습니다.
+던전 앞 잡화점은 던전 앞의 작은 노점을 전설의 상점으로 키우는 도트 경영 시뮬레이션입니다. 출퇴근길에 10분씩 나눠 하기 좋게 만들었습니다.
 
-![던전 앞 잡화점](https://play-lh.googleusercontent.com/iVEMTrp0mzIN_u4LSr8r9RThXoDG2BlPxx2g-5BR94GpFyZ2nmlcDE8D1OtX9bB3umFxelT1Gr_sISOqixwrcsc=w526)
+![던전 앞 잡화점 시뮬레이션 게임 화면](https://play-lh.googleusercontent.com/iVEMTrp0mzIN_u4LSr8r9RThXoDG2BlPxx2g-5BR94GpFyZ2nmlcDE8D1OtX9bB3umFxelT1Gr_sISOqixwrcsc=w526)
 
-## 어떤 게임인가요
+## 던전 앞 잡화점 주요 특징
 
 - 재료를 채집해 장비를 만들고 모험가에게 팝니다
 - 재료와 속성의 궁합을 따져 제작합니다
 - 단골 모험가를 던전에 보내 귀한 재료를 얻습니다
 - 직원을 고용하고 시설을 늘려 지점까지 냅니다
 
-## 플레이하기
+## 던전 앞 잡화점 플레이 방법
+
+구글 플레이에서 설치하거나 웹 브라우저에서 실행할 수 있습니다. 장르는 시뮬레이션입니다.
 
 [던전 앞 잡화점 바로 가기](https://dungeonfrontshop.web.app)
+
+[구글 플레이에서 받기](https://play.google.com/store/apps/details?id=com.spnk.dungeonfrontshop)
+
+## 함께 보면 좋은 게임
+
+- [푸드 어드벤처]({{ '/blog/2026/12/24/food-adventure/' | relative_url }})
+- [협곡 듀오전]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})
+- [깨면 레전드]({{ '/blog/2026/12/24/legend-if-clear/' | relative_url }})
 
 ---
 

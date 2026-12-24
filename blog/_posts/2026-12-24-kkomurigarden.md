@@ -1,20 +1,34 @@
 ---
-title: "꼬물이 정원 (Kkomuri Garden)"
+title: "꼬물이 정원 - 웹 시뮬레이션 게임 (Kkomuri Garden)"
+heading: "꼬물이 정원 (Kkomuri Garden)"
+description: "작고 수상한 생명체를 모으고 키우는 3D 정원 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "꼬물이 정원"
+game_url: "https://devparktools.github.io/Mini_KkomuriGarden/"
+platform: "Web"
+image: "/blog/img/Mini_KkomuriGarden.jpg"
 ---
 
-작고 수상한 생명체를 모으고 키우는 3D 정원 게임입니다.
+꼬물이 정원은 작고 수상한 생명체를 모으고 키우는 3D 정원 게임입니다.
 
-![꼬물이 정원]({{ '/blog/img/Mini_KkomuriGarden.jpg' | relative_url }})
+![꼬물이 정원 시뮬레이션 게임 화면]({{ '/blog/img/Mini_KkomuriGarden.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 꼬물이 정원 주요 특징
 
 - 알에서 새 꼬물이를 만납니다
 - 먹이를 주고 동전을 수확합니다
 - 아이템을 골라 정원을 꾸밉니다
 
-## 플레이하기
+## 꼬물이 정원 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 시뮬레이션입니다.
 
 [꼬물이 정원 바로 가기](https://devparktools.github.io/Mini_KkomuriGarden/)
+
+## 함께 보면 좋은 게임
+
+- [오로라 스키점프]({{ '/blog/2026/12/24/aurorajump/' | relative_url }})
+- [용암 서핑]({{ '/blog/2026/12/24/lavasurf/' | relative_url }})
+- [쫀득 쿠키 가게]({{ '/blog/2026/12/24/chewy-cookie-shop/' | relative_url }})
 
 ---
 

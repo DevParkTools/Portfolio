@@ -1,20 +1,34 @@
 ---
-title: "야근의 성 (Night Castle)"
+title: "야근의 성 - 웹 액션 게임 (Night Castle)"
+heading: "야근의 성 (Night Castle)"
+description: "연결된 성을 탐험하며 능력을 하나씩 얻는 탐험형 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "야근의 성"
+game_url: "https://devparktools.github.io/Mini_NightShiftCastle/"
+platform: "Web"
+image: "/blog/img/Mini_NightShiftCastle.jpg"
 ---
 
-연결된 성을 탐험하며 능력을 하나씩 얻는 탐험형 액션입니다.
+야근의 성은 연결된 성을 탐험하며 능력을 하나씩 얻는 탐험형 액션입니다.
 
-![야근의 성]({{ '/blog/img/Mini_NightShiftCastle.jpg' | relative_url }})
+![야근의 성 액션 게임 화면]({{ '/blog/img/Mini_NightShiftCastle.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 야근의 성 주요 특징
 
 - 상사를 쓰러뜨리면 새 능력이 열립니다
 - 벽을 타고 차오르며 길을 찾습니다
 - 클리어 후 더 강한 적에게 다시 도전합니다
 
-## 플레이하기
+## 야근의 성 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [야근의 성 바로 가기](https://devparktools.github.io/Mini_NightShiftCastle/)
+
+## 함께 보면 좋은 게임
+
+- [열받는 미로]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})
+- [유리성 파괴]({{ '/blog/2026/12/24/glassbreak/' | relative_url }})
+- [초고속 질주]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
 
 ---
 

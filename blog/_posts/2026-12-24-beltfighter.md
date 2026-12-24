@@ -1,20 +1,34 @@
 ---
-title: "던전 주먹왕 (Dungeon Brawler)"
+title: "던전 주먹왕 - 웹 액션 게임 (Dungeon Brawler)"
+heading: "던전 주먹왕 (Dungeon Brawler)"
+description: "마을에서 퀘스트를 받아 던전을 주먹으로 뚫는 벨트스크롤 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "던전 주먹왕"
+game_url: "https://devparktools.github.io/Mini_BeltFighter/"
+platform: "Web"
+image: "/blog/img/Mini_BeltFighter.jpg"
 ---
 
-마을에서 퀘스트를 받아 던전을 주먹으로 뚫는 벨트스크롤 액션입니다.
+던전 주먹왕은 마을에서 퀘스트를 받아 던전을 주먹으로 뚫는 벨트스크롤 액션입니다.
 
-![던전 주먹왕]({{ '/blog/img/Mini_BeltFighter.jpg' | relative_url }})
+![던전 주먹왕 액션 게임 화면]({{ '/blog/img/Mini_BeltFighter.jpg' | relative_url }})
 
-## 어떤 게임인가요
+## 던전 주먹왕 주요 특징
 
 - 마을 사람에게 말을 걸어 퀘스트를 받습니다
 - 던전마다 우두머리가 기다립니다
 - 난이도를 차례로 엽니다
 
-## 플레이하기
+## 던전 주먹왕 플레이 방법
+
+별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
 
 [던전 주먹왕 바로 가기](https://devparktools.github.io/Mini_BeltFighter/)
+
+## 함께 보면 좋은 게임
+
+- [드래곤 비행]({{ '/blog/2026/12/24/dragonride/' | relative_url }})
+- [등불 기사]({{ '/blog/2026/12/24/lanternknight/' | relative_url }})
+- [무지개 물감 폭탄]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
 
 ---
 

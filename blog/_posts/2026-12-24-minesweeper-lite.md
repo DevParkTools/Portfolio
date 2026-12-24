@@ -1,21 +1,35 @@
 ---
-title: "지뢰찾기 라이트 (Minesweeper Lite)"
+title: "지뢰찾기 라이트 - 안드로이드 캐주얼 게임 (Minesweeper Lite)"
+heading: "지뢰찾기 라이트 (Minesweeper Lite)"
+description: "숫자 단서로 숨은 지뢰를 찾아내는 고전 퍼즐입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
+game: "지뢰찾기 라이트"
+game_url: "https://play.google.com/store/apps/details?id=com.spnk.minesweeper"
+platform: "Android"
+image: "https://play-lh.googleusercontent.com/qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R_ujj1M7UXavNbwdzWV5I8pdccOiqfzbFxhcnkEsOj8ZRpkHHurJw=w526"
 ---
 
-숫자 단서로 숨은 지뢰를 찾아내는 고전 퍼즐입니다.
+지뢰찾기 라이트는 숫자 단서로 숨은 지뢰를 찾아내는 고전 퍼즐입니다.
 
-![지뢰찾기 라이트](https://play-lh.googleusercontent.com/qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R_ujj1M7UXavNbwdzWV5I8pdccOiqfzbFxhcnkEsOj8ZRpkHHurJw=w526)
+![지뢰찾기 라이트 캐주얼 게임 화면](https://play-lh.googleusercontent.com/qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R_ujj1M7UXavNbwdzWV5I8pdccOiqfzbFxhcnkEsOj8ZRpkHHurJw=w526)
 
-## 어떤 게임인가요
+## 지뢰찾기 라이트 주요 특징
 
 - 규칙과 조작이 단순합니다
 - 난이도를 골라 할 수 있습니다
 - 인터넷 없이도 즐길 수 있습니다
 - 세계 순위에서 기록을 비교합니다
 
-## 플레이하기
+## 지뢰찾기 라이트 플레이 방법
+
+구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다. 장르는 캐주얼입니다.
 
 [지뢰찾기 라이트 바로 가기](https://play.google.com/store/apps/details?id=com.spnk.minesweeper)
+
+## 함께 보면 좋은 게임
+
+- [OX 퀴즈]({{ '/blog/2026/12/24/ox-quiz/' | relative_url }})
+- [드래그 앤 터치]({{ '/blog/2026/12/24/drag-and-touch/' | relative_url }})
+- [비둘기의 모험]({{ '/blog/2026/12/24/pigeon-adventure/' | relative_url }})
 
 ---
 
