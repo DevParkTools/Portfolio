@@ -143,6 +143,7 @@ background: var(--chip); border: 4px solid var(--card);
 .bio li.gap { margin-top: 8px; }
 .bio li > span:first-child { flex: 0 0 auto; width: 20px; text-align: center; }
 .actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+.actions .btn:first-child { grid-column: 1 / -1; }
 .btn {
 display: flex; align-items: center; justify-content: center;
 min-height: 46px; padding: 0 12px; border: 0; border-radius: 12px;
@@ -154,6 +155,7 @@ transition: transform 0.15s ease, opacity 0.15s ease;
 .btn:active { transform: scale(0.97); }
 .btn.kakao { background: #fee500; color: #191919; }
 .btn.kmong { background: #3b5bfd; }
+.btn.fiverr { background: #108a50; color: #fff; }
 .btn.ghost { background: var(--chip); color: var(--text); }
 .tabs { display: flex; gap: 8px; margin: 14px 0 10px; }
 .tab {
@@ -509,6 +511,7 @@ intro: "유니티 게임 개발 · 출시 · 최적화 전문",
 photo: "assets/profile",
 kakao: "https://open.kakao.com/o/sXegYMDi",
 kmong: "https://kmong.com/@DevPark",
+fiverr: "https://www.fiverr.com/spnkgames",
 kmongPortfolios: "https://kmong.com/@DevPark/portfolios",
 playDeveloper: "https://play.google.com/store/apps/dev?id=8493220400768769623",
 channels: [
@@ -2003,6 +2006,7 @@ lecDetail: "상세 보기",
 lecSteps: "이렇게 배워요",
 lecPrice: "수강료",
 kmongProfile: "크몽 프로필",
+fiverrProfile: "Fiverr 프로필",
 kmongApply: "크몽에서 신청",
 reviewsTitle: "수강 후기",
 reviewsAria: "수강 후기",
@@ -2071,6 +2075,7 @@ lecDetail: "Details",
 lecSteps: "What you learn",
 lecPrice: "Pricing",
 kmongProfile: "Kmong profile",
+fiverrProfile: "Fiverr profile",
 kmongApply: "Order on Kmong",
 reviewsTitle: "Student reviews (original Korean)",
 reviewsAria: "Student reviews",
@@ -2840,6 +2845,7 @@ lecDetail: "詳しく見る",
 lecSteps: "学ぶ内容",
 lecPrice: "受講料",
 kmongProfile: "Kmongプロフィール",
+fiverrProfile: "Fiverrプロフィール",
 kmongApply: "Kmongで依頼する",
 reviewsTitle: "受講レビュー(韓国語原文)",
 reviewsAria: "受講レビュー",
@@ -3609,6 +3615,7 @@ lecDetail: "查看详情",
 lecSteps: "学习内容",
 lecPrice: "课程价格",
 kmongProfile: "Kmong主页",
+fiverrProfile: "Fiverr主页",
 kmongApply: "在Kmong下单",
 reviewsTitle: "学员评价(韩文原文)",
 reviewsAria: "学员评价",
@@ -4402,7 +4409,7 @@ return;
 }
 const profile = Object.assign({}, BASE.profile, { name: U.name, intro: U.intro });
 const about = BASE.about.map(function (a, i) {
-return Object.assign({}, a, { text: pack.about && pack.about[i] ? pack.about[i] : a.text });
+return Object.assign({}, a, { text: pack.about && pack.about[i] ? pack.about[i].text : a.text });
 });
 const works = BASE.works.map(function (w, i) {
 const parts = w.genre.split(" · ").map(function (g) {
@@ -4556,6 +4563,7 @@ const oldNote = document.querySelector(".reply-note");
 if (oldNote) oldNote.remove();
 actions.appendChild(iconLink(P.kakao, "btn kakao", ICONS.kakao, U.kakao));
 actions.appendChild(iconLink(P.kmong, "btn kmong", ICONS.kmong, U.kmongProfile));
+actions.appendChild(iconLink(P.fiverr, "btn fiverr", ICONS.kmong, U.fiverrProfile));
 if (D.responseNote) actions.parentNode.insertBefore(el("p", "reply-note", D.responseNote), actions.nextSibling);
 const chRoot = document.getElementById("channels");
 chRoot.textContent = "";
