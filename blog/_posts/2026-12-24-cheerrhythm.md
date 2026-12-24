@@ -4,6 +4,7 @@ heading: "힘내라 응원단 (Cheer Beat)"
 description: "박자에 맞춰 터치하며 응원하는 리듬 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "힘내라 응원단"
 game_url: "https://devparktools.github.io/Mini_CheerRhythm/"
+genre: "리듬"
 platform: "Web"
 image: "/blog/img/Mini_CheerRhythm.jpg"
 ---

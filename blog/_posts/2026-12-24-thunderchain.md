@@ -4,6 +4,7 @@ heading: "번개 연결 (Thunder Chain)"
 description: "탭한 곳에 번개를 내려 적을 줄줄이 감전시키는 3D 연쇄 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "번개 연결"
 game_url: "https://devparktools.github.io/ThunderChain/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/ThunderChain.jpg"
 ---

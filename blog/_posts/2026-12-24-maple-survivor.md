@@ -4,6 +4,7 @@ heading: "탕탕메이플 (TangTang Maple)"
 description: "사방에서 몰려오는 몬스터를 쓸어버리며 버티는 서바이버 게임을 메이플스토리 월드에서 만들었습니다. 메이플스토리 월드에서 접속해 즐길 수 있습니다."
 game: "탕탕메이플"
 game_url: "https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/"
+genre: "액션"
 platform: "MapleStory Worlds"
 image: "https://mod-file.dn.nexoncdn.co.kr/game/7b2e9497886d4d94bd0f7a1d8610eccf/20372001443086861_1798004813328_b5d75054-629a-4f2f-9f22-588669596d94.jpg"
 ---

@@ -4,6 +4,7 @@ heading: "모래시계 모험 (Hourglass Quest)"
 description: "검을 들고 마을과 성을 돌아다니는 탑다운 어드벤처입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "모래시계 모험"
 game_url: "https://devparktools.github.io/Mini_SwordAdventure/"
+genre: "RPG·모험"
 platform: "Web"
 image: "/blog/img/Mini_SwordAdventure.jpg"
 ---

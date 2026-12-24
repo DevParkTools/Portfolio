@@ -4,6 +4,7 @@ heading: "드래곤 비행 (Dragon Flight)"
 description: "용을 타고 구름바다를 날아 출근하는 3D 비행 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "드래곤 비행"
 game_url: "https://devparktools.github.io/DragonRide/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/DragonRide.jpg"
 ---

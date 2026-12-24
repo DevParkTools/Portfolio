@@ -4,6 +4,7 @@ heading: "눈물겨운 퇴근길 (Droplet Depths)"
 description: "랜덤 던전에서 눈물 탄환으로 싸우는 탑다운 로그라이크 슈터입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "눈물겨운 퇴근길"
 game_url: "https://devparktools.github.io/Mini_DropletDepths/"
+genre: "슈팅"
 platform: "Web"
 image: "/blog/img/Mini_DropletDepths.jpg"
 ---

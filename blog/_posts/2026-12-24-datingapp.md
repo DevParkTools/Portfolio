@@ -4,6 +4,7 @@ heading: "밀어서 짝 찾기 (Swipe Match)"
 description: "스와이프 방식의 데이팅 앱을 체험해 보는 웹앱입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "밀어서 짝 찾기"
 game_url: "https://devparktools.github.io/Mini_DatingApp/"
+genre: "앱·학습"
 platform: "Web"
 image: "/blog/img/Mini_DatingApp.jpg"
 ---

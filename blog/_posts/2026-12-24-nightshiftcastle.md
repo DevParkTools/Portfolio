@@ -4,6 +4,7 @@ heading: "야근의 성 (Night Castle)"
 description: "연결된 성을 탐험하며 능력을 하나씩 얻는 탐험형 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "야근의 성"
 game_url: "https://devparktools.github.io/Mini_NightShiftCastle/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_NightShiftCastle.jpg"
 ---

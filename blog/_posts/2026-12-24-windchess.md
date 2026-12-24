@@ -4,6 +4,7 @@ heading: "윈드체스 (Wind Chess)"
 description: "귀여운 픽셀아트 캐릭터 블록으로 즐기는 전략 보드게임입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
 game: "윈드체스"
 game_url: "https://play.google.com/store/apps/details?id=com.bluebook.windchess"
+genre: "보드·카드"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/pcsb/AEecphZOwLoyLAYidYPjrDx4eSZHVfwkwvsSMrs4jlWikFD9Jw7Db9fpak1i0jtBveo14KGdUX3zOAV_BLIB1VDJ_ga_1K_T_A=w526"
 ---

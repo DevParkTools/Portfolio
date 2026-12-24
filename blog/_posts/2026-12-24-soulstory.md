@@ -4,6 +4,7 @@ heading: "갈림길 이야기 (Soul Tale)"
 description: "선택에 따라 이야기가 갈라지는 스토리 RPG입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "갈림길 이야기"
 game_url: "https://devparktools.github.io/Mini_SoulStory/"
+genre: "RPG·모험"
 platform: "Web"
 image: "/blog/img/Mini_SoulStory.jpg"
 ---

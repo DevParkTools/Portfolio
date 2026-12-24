@@ -4,6 +4,7 @@ heading: "던전 주먹왕 (Dungeon Brawler)"
 description: "마을에서 퀘스트를 받아 던전을 주먹으로 뚫는 벨트스크롤 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "던전 주먹왕"
 game_url: "https://devparktools.github.io/Mini_BeltFighter/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_BeltFighter.jpg"
 ---

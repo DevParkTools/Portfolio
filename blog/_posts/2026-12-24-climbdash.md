@@ -4,6 +4,7 @@ heading: "정상 도전기 (Peak Dash)"
 description: "대시와 벽점프로 정상을 향해 오르는 픽셀 플랫포머입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "정상 도전기"
 game_url: "https://devparktools.github.io/Mini_ClimbDash/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_ClimbDash.jpg"
 ---

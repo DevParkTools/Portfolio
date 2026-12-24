@@ -4,6 +4,7 @@ heading: "퇴근길 대난투 (Commute Brawl)"
 description: "퇴근길을 막는 상대를 때려눕히는 벨트스크롤 격투 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "퇴근길 대난투"
 game_url: "https://devparktools.github.io/Mini_CommuteBrawl/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_CommuteBrawl.jpg"
 ---

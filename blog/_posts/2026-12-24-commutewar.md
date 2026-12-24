@@ -4,6 +4,7 @@ heading: "퇴근 전쟁 (Chicken Barrage)"
 description: "방을 하나씩 돌파하며 총기를 모으는 탑다운 탄막 슈터입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "퇴근 전쟁"
 game_url: "https://devparktools.github.io/Mini_CommuteWar/"
+genre: "슈팅"
 platform: "Web"
 image: "/blog/img/Mini_CommuteWar.jpg"
 ---

@@ -4,6 +4,7 @@ heading: "동물 합창단 대소동 (Animal Choir Chaos)"
 description: "박자에 맞춰 동물 합창단을 이끄는 3D 리듬 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "동물 합창단 대소동"
 game_url: "https://devparktools.github.io/Mini_AnimalChoir/"
+genre: "리듬"
 platform: "Web"
 image: "/blog/img/Mini_AnimalChoir.jpg"
 ---

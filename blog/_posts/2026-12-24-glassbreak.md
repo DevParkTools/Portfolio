@@ -4,6 +4,7 @@ heading: "유리성 파괴 (Glass Break)"
 description: "쇠공을 당겨 던져 유리성을 와장창 무너뜨리는 3D 파괴 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "유리성 파괴"
 game_url: "https://devparktools.github.io/GlassBreak/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/GlassBreak.jpg"
 ---

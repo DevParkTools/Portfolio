@@ -4,6 +4,7 @@ heading: "무지개 물감 폭탄 (Color Bomb)"
 description: "물감 폭탄을 던져 회색 도시를 무지개로 칠하는 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "무지개 물감 폭탄"
 game_url: "https://devparktools.github.io/ColorBomb/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/ColorBomb.jpg"
 ---

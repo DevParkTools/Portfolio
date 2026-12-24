@@ -4,6 +4,7 @@ heading: "통통 별 튀기기 (Bounce Hop)"
 description: "공을 튕겨 발판을 건너며 별을 모으는 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "통통 별 튀기기"
 game_url: "https://devparktools.github.io/Mini_BounceBall/"
+genre: "캐주얼"
 platform: "Web"
 image: "/blog/img/Mini_BounceBall.jpg"
 ---

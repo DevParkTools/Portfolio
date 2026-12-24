@@ -4,6 +4,7 @@ heading: "벽돌 와르르 (Brick Rush)"
 description: "패들로 공을 튕겨 무지개 벽돌을 깨는 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "벽돌 와르르"
 game_url: "https://devparktools.github.io/Mini_BrickBreaker/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_BrickBreaker.jpg"
 ---

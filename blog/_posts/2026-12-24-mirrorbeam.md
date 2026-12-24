@@ -4,6 +4,7 @@ heading: "거울 레이저 (Mirror Beam)"
 description: "거울을 돌려 빛을 목표까지 잇는 3D 퍼즐입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "거울 레이저"
 game_url: "https://devparktools.github.io/MirrorBeam/"
+genre: "퍼즐"
 platform: "Web"
 image: "/blog/img/MirrorBeam.jpg"
 ---

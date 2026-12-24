@@ -4,6 +4,7 @@ heading: "룬 아센드 (Rune Ascend)"
 description: "원소 카드로 룬을 새기고 융합을 터뜨리며 별의 탑을 오르는 덱빌딩 로그라이크입니다. 구글 플레이에서 설치하거나 웹 브라우저에서 실행할 수 있습니다."
 game: "룬 아센드"
 game_url: "https://runehand-93a17.web.app"
+genre: "보드·카드"
 platform: "Android, Web"
 image: "https://play-lh.googleusercontent.com/exspj5sf31i1APLcLnJN0cc44JiF_rMwRFl_uh-pb7bc74aKTl3psQQcATig64AwrxxrpG3ruwviwTgObFho=w526"
 ---

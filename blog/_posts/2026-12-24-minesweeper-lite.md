@@ -4,6 +4,7 @@ heading: "지뢰찾기 라이트 (Minesweeper Lite)"
 description: "숫자 단서로 숨은 지뢰를 찾아내는 고전 퍼즐입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
 game: "지뢰찾기 라이트"
 game_url: "https://play.google.com/store/apps/details?id=com.spnk.minesweeper"
+genre: "캐주얼"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R_ujj1M7UXavNbwdzWV5I8pdccOiqfzbFxhcnkEsOj8ZRpkHHurJw=w526"
 ---

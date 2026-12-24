@@ -2,8 +2,31 @@
 layout: blog
 ---
 <h1>개발 블로그</h1>
-{% for post in site.posts %}
-<a class="item" href="{{ post.url | relative_url }}"><strong>{{ post.heading | escape }}</strong><br><time>{{ post.date | date: "%Y.%m.%d" }}</time></a>
+{% assign groups = site.posts | group_by: "genre" | sort: "name" %}
+<p>{% for g in groups %}<a href="#{{ g.name | replace: '·', '-' }}">{{ g.name }} {{ g.size }}</a> {% endfor %}</p>
+<p><button type="button" data-p="">전체</button> <button type="button" data-p="Android">안드로이드</button> <button type="button" data-p="Web">웹</button> <button type="button" data-p="Roblox">로블록스</button> <button type="button" data-p="MapleStory">메이플</button></p>
+{% for g in groups %}
+<section>
+<h2 id="{{ g.name | replace: '·', '-' }}">{{ g.name }}</h2>
+{% for post in g.items %}
+<a class="item" data-platform="{{ post.platform }}" href="{{ post.url | relative_url }}"><strong>{{ post.heading | escape }}</strong><br><time>{{ post.platform }}</time></a>
+{% endfor %}
+</section>
 {% else %}
 <p class="empty">아직 작성한 글이 없습니다.</p>
 {% endfor %}
+<script>
+document.querySelectorAll("button[data-p]").forEach(function (b) {
+b.addEventListener("click", function () {
+document.querySelectorAll("section").forEach(function (s) {
+let n = 0;
+s.querySelectorAll(".item").forEach(function (a) {
+const ok = a.dataset.platform.indexOf(b.dataset.p) >= 0;
+a.style.display = ok ? "" : "none";
+if (ok) n++;
+});
+s.hidden = n === 0;
+});
+});
+});
+</script>

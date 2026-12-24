@@ -4,6 +4,7 @@ heading: "푸드 어드벤처 (Food Adventure)"
 description: "클릭으로 3D 음식을 강화해 점점 크게 키우는 방치형 게임입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
 game: "푸드 어드벤처"
 game_url: "https://play.google.com/store/apps/details?id=com.whilili.foodtruck"
+genre: "시뮬레이션"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/suQ7DG8rDIu-tIgpyW0hieDHReGevTPTyvq7LHRCmvRg43mxT_Lp4w1KYbgsHuLrpcrzyx84B8Nptg663FqB=w526"
 ---

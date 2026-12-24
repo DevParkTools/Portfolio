@@ -4,6 +4,7 @@ heading: "블록 쌓기 대결 (Block Rush)"
 description: "블록을 쌓아 줄을 지우는 퍼즐 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "블록 쌓기 대결"
 game_url: "https://devparktools.github.io/Mini_BlockDrop/"
+genre: "퍼즐"
 platform: "Web"
 image: "/blog/img/Mini_BlockDrop.jpg"
 ---

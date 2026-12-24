@@ -4,6 +4,7 @@ heading: "물풍선 대작전 (Splash Arena)"
 description: "물풍선으로 겨루는 2D 픽셀 대전 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "물풍선 대작전"
 game_url: "https://devparktools.github.io/Mini_WaterBalloon/"
+genre: "대전"
 platform: "Web"
 image: "/blog/img/Mini_WaterBalloon.jpg"
 ---

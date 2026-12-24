@@ -4,6 +4,7 @@ heading: "크리스털 핀볼 (Crystal Pinball)"
 description: "수정 구슬이 최대 30개까지 쏟아지는 3D 핀볼입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "크리스털 핀볼"
 game_url: "https://devparktools.github.io/CrystalPinball/"
+genre: "아케이드"
 platform: "Web"
 image: "/blog/img/CrystalPinball.jpg"
 ---

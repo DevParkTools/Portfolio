@@ -4,6 +4,7 @@ heading: "왁스볼 공장 (Wax Ball Factory)"
 description: "왁스볼을 여러 도구로 부수며 스트레스를 푸는 힐링 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "왁스볼 공장"
 game_url: "https://devparktools.github.io/Mini_WaxFactory/"
+genre: "캐주얼"
 platform: "Web"
 image: "/blog/img/Mini_WaxFactory.jpg"
 ---

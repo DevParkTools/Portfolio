@@ -4,6 +4,7 @@ heading: "슬라임 군단 (Slime Army)"
 description: "문을 골라 슬라임을 불리고 성을 무너뜨리는 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "슬라임 군단"
 game_url: "https://devparktools.github.io/SlimeArmy/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/SlimeArmy.jpg"
 ---

@@ -4,6 +4,7 @@ heading: "드래그 앤 터치 (Drag and Touch)"
 description: "터치와 드래그만으로 하는 두뇌 미니게임 8종 모음입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
 game: "드래그 앤 터치"
 game_url: "https://play.google.com/store/apps/details?id=com.unity3d.toucharcade"
+genre: "퍼즐"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/nRd-5sCBjVhzsHcDf9ecIPNI5a_VK9RRz1m07JWJbvzmhDpfaPaqPrgnwjaWGDroYFSbQdwXiOG3svCWNeRkHg=w526"
 ---

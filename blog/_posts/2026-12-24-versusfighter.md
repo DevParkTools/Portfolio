@@ -4,6 +4,7 @@ heading: "맞짱 격투 (Versus Fighter)"
 description: "브라우저에서 바로 즐기는 2.5D 대전 격투 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "맞짱 격투"
 game_url: "https://devparktools.github.io/Mini_VersusFighter/"
+genre: "대전"
 platform: "Web"
 image: "/blog/img/Mini_VersusFighter.jpg"
 ---

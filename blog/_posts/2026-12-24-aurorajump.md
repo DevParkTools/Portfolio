@@ -4,6 +4,7 @@ heading: "오로라 스키점프 (Aurora Ski Jump)"
 description: "타이밍에 맞춰 뛰고 기울기를 맞춰 착지하는 3D 스키점프입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "오로라 스키점프"
 game_url: "https://devparktools.github.io/AuroraJump/"
+genre: "아케이드"
 platform: "Web"
 image: "/blog/img/AuroraJump.jpg"
 ---

@@ -4,6 +4,7 @@ heading: "퇴근 던전 (Overtime Dungeon)"
 description: "랜덤 스테이지를 돌파하며 영구 강화를 쌓는 2D 픽셀 로그라이크 플랫포머입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "퇴근 던전"
 game_url: "https://devparktools.github.io/Mini_OvertimeDungeon/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_OvertimeDungeon.jpg"
 ---

@@ -4,6 +4,7 @@ heading: "괴물 수집 모험 (Monster Quest)"
 description: "몬스터를 모으며 도장에 도전하는 작은 몬스터 RPG입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "괴물 수집 모험"
 game_url: "https://devparktools.github.io/Mini_MonsterQuest/"
+genre: "RPG·모험"
 platform: "Web"
 image: "/blog/img/Mini_MonsterQuest.jpg"
 ---

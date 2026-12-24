@@ -4,6 +4,7 @@ heading: "퇴사광부 (Deep Delve)"
 description: "채굴하고 제작하며 보스에게 도전하는 2D 픽셀 샌드박스입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "퇴사광부"
 game_url: "https://devparktools.github.io/Mini_DeepDelve/"
+genre: "RPG·모험"
 platform: "Web"
 image: "/blog/img/Mini_DeepDelve.jpg"
 ---

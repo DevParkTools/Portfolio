@@ -4,6 +4,7 @@ heading: "비둘기의 모험 (Pigeon Adventure)"
 description: "비둘기가 되어 신비한 도시를 최대한 멀리 날아가는 게임입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
 game: "비둘기의 모험"
 game_url: "https://play.google.com/store/apps/details?id=com.unity3d.doveincity"
+genre: "캐주얼"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC395CQ6TxvfJqR4UioNKPoIUGvRXg5OYXeFujkxQ0SZG3Hzbchkds=w526"
 ---

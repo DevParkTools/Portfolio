@@ -4,6 +4,7 @@ heading: "깨면 레전드 (Super Hard Game)"
 description: "람쥐단의 감시를 벗어나 지구로 향하는 달또의 탈출기를 담은 하드코어 탑뷰 아케이드입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
 game: "깨면 레전드"
 game_url: "https://play.google.com/store/apps/details?id=com.chaosstudio.superhardgame"
+genre: "아케이드"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/zG1d1A8CDoddxX9KH05DHiWlicV1hzUVchyi4-AsT1FxNWcFYOfhjU5spHrpcspQkRUk4oaTIdbg8UiWY3NP=w526"
 ---

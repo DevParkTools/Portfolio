@@ -4,6 +4,7 @@ heading: "꼬물이 정원 (Kkomuri Garden)"
 description: "작고 수상한 생명체를 모으고 키우는 3D 정원 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "꼬물이 정원"
 game_url: "https://devparktools.github.io/Mini_KkomuriGarden/"
+genre: "시뮬레이션"
 platform: "Web"
 image: "/blog/img/Mini_KkomuriGarden.jpg"
 ---

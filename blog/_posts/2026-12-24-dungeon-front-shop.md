@@ -4,6 +4,7 @@ heading: "던전 앞 잡화점 (Dungeon Front Shop)"
 description: "던전 앞의 작은 노점을 전설의 상점으로 키우는 도트 경영 시뮬레이션입니다. 구글 플레이에서 설치하거나 웹 브라우저에서 실행할 수 있습니다."
 game: "던전 앞 잡화점"
 game_url: "https://dungeonfrontshop.web.app"
+genre: "시뮬레이션"
 platform: "Android, Web"
 image: "https://play-lh.googleusercontent.com/iVEMTrp0mzIN_u4LSr8r9RThXoDG2BlPxx2g-5BR94GpFyZ2nmlcDE8D1OtX9bB3umFxelT1Gr_sISOqixwrcsc=w526"
 ---

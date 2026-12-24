@@ -4,6 +4,7 @@ heading: "행성 충돌 (Planet Crash)"
 description: "같은 행성을 합쳐 태양까지 키우는 3D 퍼즐입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "행성 충돌"
 game_url: "https://devparktools.github.io/PlanetMerge/"
+genre: "퍼즐"
 platform: "Web"
 image: "/blog/img/PlanetMerge.jpg"
 ---

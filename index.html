@@ -428,6 +428,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .game.card.gp .shot { background: #0f172a; }
 .game.card.gp .shot img { object-fit: contain; }
 .game.card .play-badge { margin-top: auto; }
+.game-cell { display: flex; flex-direction: column; min-width: 0; }
+.game-cell > .game { flex: 1; width: 100%; }
+.game-cell[hidden] { display: none; }
+.game-cell:has(.pinned) { grid-column: 1 / -1; }
+.post-link { padding: 8px 4px 4px; font-size: 0.75rem; text-align: center; color: var(--sub); }
 .game.card .tag, .games .game.card::after { display: none; }
 .game.card.pinned.hero { display: flex; flex-direction: column; align-items: center; padding: 0 0 12px; gap: 5px; text-align: center; }
 .game.card.pinned.hero[hidden] { display: none; }
@@ -4911,6 +4916,9 @@ const MAPLE_SHOT = "https://mod-file.dn.nexoncdn.co.kr/game/7b2e9497886d4d94bd0f
 
 const ROBLOX_SHOT = "https://tr.rbxcdn.com/180DAY-6860903ea57cba3f4d39feb6b06430e9/768/432/Image/Png/noFilter";
 
+const POSTS = {"퇴근 전쟁":"commutewar","벽돌 와르르":"brickbreaker","무지개 물감 폭탄":"colorbomb","벽돌깨기: 볼 브레이커":"ball-breaker","용암 서핑":"lavasurf","OX 퀴즈":"ox-quiz","모래시계 모험":"swordadventure","비둘기의 모험":"pigeon-adventure","드래그 앤 터치":"drag-and-touch","눈물겨운 퇴근길":"dropletdepths","협곡 듀오전":"arenaduo","유리성 파괴":"glassbreak","우주 펫 키우기":"space-pet","왕국 디펜스 M":"kingdom-defense-m","월요일 파괴자":"mondaybreaker","꼬물이 정원":"kkomurigarden","퇴근 던전":"overtimedungeon","영단어 반복왕":"voca","오로라 스키점프":"aurorajump","괴물 수집 모험":"monsterquest","푸드 어드벤처":"food-adventure","통통 별 튀기기":"bounceball","찾았냥":"seek-cats","윈드체스":"windchess","던전 주먹왕":"beltfighter","쫀득 쿠키 가게":"chewy-cookie-shop","야근의 성":"nightshiftcastle","물풍선 대작전":"waterballoon","행성 충돌":"planetmerge","깨면 레전드":"legend-if-clear","별바다 함대":"starfleet","퇴근길 대난투":"commutebrawl","밀어서 짝 찾기":"datingapp","등불 기사":"lanternknight","지뢰찾기 라이트":"minesweeper-lite","열공 타이머":"studytimer","거울 레이저":"mirrorbeam","힘내라 응원단":"cheerrhythm","크리스털 핀볼":"crystalpinball","퇴사광부":"deepdelve","룬 아센드":"rune-ascend","갈림길 이야기":"soulstory","슬라임 군단":"slimearmy","달려라 총잡이":"rungun","맞짱 격투":"versusfighter","하늘의 에이스":"skyace","삽질 퀘스트":"digquest","왁스볼 공장":"waxfactory","나란히 달리기":"sidebysiderun","영웅 전쟁":"herorts","열받는 미로":"ragemaze","번개 연결":"thunderchain","대포팔 사냥꾼":"armcannon","탕탕메이플":"maple-survivor","동물 합창단 대소동":"animalchoir","정상 도전기":"climbdash","블록 쌓기 대결":"blockdrop","던전 앞 잡화점":"dungeon-front-shop","초고속 질주":"speedrunner","드래곤 비행":"dragonride","데이트 코스 룰렛":"moondate"};
+const POST_LABELS = { ko: "📝 소개 글", en: "📝 Read post", ja: "📝 紹介記事", zh: "📝 介绍文章" };
+
 function buildGame(i) {
 const w = D.works[i];
 const direct = w.url && !w.stores;
@@ -5018,11 +5026,15 @@ const utilGrid = el("div", "games cards");
 const games = [];
 let utilCount = 0;
 for (let i = 0; i < D.works.length; i++) {
-const g = buildGame(i);
+const b = buildGame(i);
+const g = el("div", "game-cell");
+g.appendChild(b);
+const slug = POSTS[BASE.works[i].name];
+if (slug) g.appendChild(link("blog/2026/12/24/" + slug + "/", "post-link", POST_LABELS[document.documentElement.lang.slice(0, 2)] || POST_LABELS.en));
 games.push(g);
-if (g.classList.contains("p-maple")) {
+if (b.classList.contains("p-maple")) {
 topGrid.prepend(g);
-} else if (g.classList.contains("p-roblox")) {
+} else if (b.classList.contains("p-roblox")) {
 topGrid.appendChild(g);
 } else if (D.works[i].kind === "util") {
 utilGrid.appendChild(g);

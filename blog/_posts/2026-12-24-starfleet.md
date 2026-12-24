@@ -4,6 +4,7 @@ heading: "별바다 함대 (Star Fleet)"
 description: "우주를 무대로 한 작은 실시간 전략 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "별바다 함대"
 game_url: "https://devparktools.github.io/Mini_StarFleet/"
+genre: "전략"
 platform: "Web"
 image: "/blog/img/Mini_StarFleet.jpg"
 ---

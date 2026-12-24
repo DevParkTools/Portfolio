@@ -4,6 +4,7 @@ heading: "왕국 디펜스 M (Kingdom Defense M)"
 description: "타워를 세우고 영웅을 이끌어 왕국을 지키는 디펜스 게임입니다. 구글 플레이에서 설치하거나 웹 브라우저에서 실행할 수 있습니다."
 game: "왕국 디펜스 M"
 game_url: "https://kingdom-defense-m.web.app"
+genre: "전략"
 platform: "Android, Web"
 image: "https://play-lh.googleusercontent.com/c5HLH3RC8U1unBhDaeoCyLUDZGsJkCwxa3fR7z5LlCnRaIKTl_90QpiCD1LlZFor7_60efU2DLBndcTA33a-oA=w526"
 ---

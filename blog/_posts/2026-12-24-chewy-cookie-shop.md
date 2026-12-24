@@ -4,6 +4,7 @@ heading: "쫀득 쿠키 가게 (Chewy Cookie Shop)"
 description: "말랑한 반죽을 늘리고 빚어 쿠키를 굽는 3D 쿠키 가게입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "쫀득 쿠키 가게"
 game_url: "https://devparktools.github.io/Chewy-Cookie-Shop/"
+genre: "시뮬레이션"
 platform: "Web"
 image: "/blog/img/Chewy-Cookie-Shop.jpg"
 ---

@@ -4,6 +4,7 @@ heading: "초고속 질주 (Speed Rush)"
 description: "빠르게 달리는 횡스크롤 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "초고속 질주"
 game_url: "https://devparktools.github.io/Mini_SpeedRunner/"
+genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_SpeedRunner.jpg"
 ---

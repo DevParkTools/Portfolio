@@ -4,6 +4,7 @@ heading: "벽돌깨기: 볼 브레이커 (Brick Breaker: Ball Breaker)"
 description: "공을 쏘아 벽돌을 부수는 벽돌깨기 퍼즐입니다. 구글 플레이에서 설치해 안드로이드 기기에서 즐길 수 있습니다."
 game: "벽돌깨기: 볼 브레이커"
 game_url: "https://play.google.com/store/apps/details?id=com.spnk.brickbreaker"
+genre: "퍼즐"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/L10dPTmCigNyZlWkoXllUBI8BGZwYUiiFrbhL664H5emcNo-ZXehpEhrXOZ3FfeldEKfKEpYHWyVEoa_LkDr=w526"
 ---

@@ -4,6 +4,7 @@ heading: "나란히 달리기 (Side by Side Run)"
 description: "화면을 반으로 나눠 둘이 동시에 달리는 3D 러닝 대결입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
 game: "나란히 달리기"
 game_url: "https://devparktools.github.io/Mini_SideBySideRun/"
+genre: "대전"
 platform: "Web"
 image: "/blog/img/Mini_SideBySideRun.jpg"
 ---
