@@ -88,7 +88,7 @@ backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
 .sec-head:first-of-type { margin-top: 4px; }
 .hint { margin: 0 0 10px; color: var(--sub); font-size: 0.82rem; font-weight: 700; }
 .meta .go { margin-left: auto; color: var(--accent); font-weight: 800; white-space: nowrap; }
-.channels { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 12px; }
+.channels { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-top: 12px; }
 .ch { display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 6px 0; border-radius: 12px; color: var(--text); text-decoration: none; }
 .ch:active { background: var(--chip); }
 .ch-dot { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
@@ -510,7 +510,8 @@ channels: [
 { key: "itch", label: "itch.io", url: "https://spnk-games.itch.io/" },
 { key: "youtube", label: "YouTube", url: "https://www.youtube.com/@spnkgames" },
 { key: "tiktok", label: "TikTok", url: "https://www.tiktok.com/@spnkgames" },
-{ key: "x", label: "X", url: "https://x.com/3baf1a" }
+{ key: "x", label: "X", url: "https://x.com/3baf1a" },
+{ key: "blog", label: "Blog", url: "blog/" }
 ]
 },
 responseNote: "",
@@ -4352,6 +4353,7 @@ const STORE_COLORS = { "구글 플레이": "#0f9d58", "스토브 인디": "#ff6a
 const AVATAR_EXT = ["png", "jpg", "jpeg", "webp"];
 const TAB_IDS = ["works", "services"];
 const CH_ICONS = {
+blog: { bg: "#3b5bfd", svg: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>' },
 instagram: { bg: "linear-gradient(45deg, #f9ce34, #ee2a7b 55%, #6228d7)", svg: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.9" fill="#fff" stroke="none"/></svg>' },
 itch: { bg: "#fa5c5c", svg: '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14l2.5 4.5a3 3 0 0 1-5.5 1.5 3 3 0 0 1-4 0 3 3 0 0 1-4 0 3 3 0 0 1-5.5-1.5z"/><path d="M5.5 12.5V20h13v-7.5"/><path d="M10 20v-4h4v4"/></svg>' },
 youtube: { bg: "#ff0000", svg: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4.5" fill="#fff"/><path d="M10 9l5.5 3-5.5 3z" fill="#ff0000"/></svg>' },

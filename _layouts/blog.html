@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% if page.title %}{{ page.title | escape }} | {% endif %}DevPark 개발 블로그</title>
+<meta name="description" content="{% if page.collection == 'posts' %}{{ page.excerpt | strip_html | strip_newlines | strip | truncate: 150 | escape }}{% else %}DevPark가 만든 게임을 소개하는 개발 블로그입니다.{% endif %}">
+<link rel="canonical" href="https://devparktools.github.io{{ page.url | relative_url }}">
 <style>
 :root { --bg: #eef0f5; --card: #ffffff; --text: #12151b; --sub: #5b6472; --line: #e3e6ed; --accent: #3b5bfd; --chip: #eceef4; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111318; --card: #1b1e25; --text: #f2f4f8; --sub: #9ba3b0; --line: #2a2e38; --accent: #7b93ff; --chip: #262a33; } }
