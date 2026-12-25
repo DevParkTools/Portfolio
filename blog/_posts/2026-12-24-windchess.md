@@ -37,6 +37,19 @@ last_modified_at: 2026-12-25
 
 [윈드체스 바로 가기](https://play.google.com/store/apps/details?id=com.bluebook.windchess)
 
+## 개발 이야기: 세로 게임을 PC 가로 화면으로
+
+윈드체스는 원래 세로 모바일 게임이라, 스토브 인디 PC판을 만들 때 16:9 가로 화면이 가장 큰 숙제였습니다.
+
+처음에는 세로 화면을 가운데 두고 양옆을 비우거나 카드를 붙여 봤지만 둘 다 버렸습니다. 결국 모바일 화면의 오브젝트는 그대로 살려 둔 채 보이지만 않게 하고, 그 위에 PC 전용 화면을 새로 얹었습니다. PC 화면의 버튼은 원래 버튼의 동작을 대신 불러 주기 때문에 기존 연결이 깨지지 않았습니다.
+
+막혔던 문제도 있었습니다.
+
+- 에디터에서는 멀쩡한데 Windows 빌드만 로딩에서 멈췄습니다. 로그인 성공 뒤의 플랫폼 분기에 Windows가 빠져 있었습니다
+- 코드로 만든 글자가 통째로 비어 나왔습니다. 문자열 필드의 기본값이 없던 것이 원인이었고, 실제 빌드 화면을 찍어 보고서야 찾았습니다
+
+새 플랫폼을 추가할 때는 플랫폼 분기를 전부 검색하고, 에디터가 아닌 빌드로 확인해야 한다는 점을 배웠습니다.
+
 ## 함께 보면 좋은 게임
 
 - [푸드 어드벤처]({{ '/blog/2026/12/24/food-adventure/' | relative_url }})
@@ -59,5 +72,9 @@ An action board game played with pixel art character blocks. Read the pattern of
 #### How to start
 
 Follow the tutorial quests, practice combinations in adventure mode, then try PVP. Available on Google Play, with a PC version on STOVE Indie.
+
+#### Development notes
+
+Wind Chess started as a portrait mobile game, so the 16:9 PC version was the hard part. I kept the original mobile objects, hid them, and built PC screens on top that forward clicks to the original buttons. Two bugs showed up only in builds: the Windows build froze on loading because a platform branch was missing, and labels created in code came out blank because a string field had no default value.
 
 [Play Wind Chess](https://play.google.com/store/apps/details?id=com.bluebook.windchess)

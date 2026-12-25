@@ -35,6 +35,16 @@ last_modified_at: 2026-12-25
 
 [탕탕메이플 바로 가기](https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/)
 
+## 개발 이야기: 만들면서 부딪힌 것들
+
+탕탕메이플은 메이플스토리 월드 Maker에서 AI 도구(Claude Code)를 함께 써서 만들었습니다. 수정하고, 새로고침하고, 플레이해서 로그를 확인하는 과정을 반복했습니다.
+
+- 특정 무기가 한 번도 공격하지 않는 일이 있었습니다. 데이터 표의 설명에 들어간 쉼표 때문에 열이 밀린 것이었습니다
+- 좁은 화면에서 창이 잘렸습니다. 팝업 애니메이션이 화면에 맞춘 배율을 1로 덮어쓰고 있었습니다
+- 보스는 플레이어 키의 3배 이상이어야 보스처럼 보였습니다
+
+화면에 보이지 않는 오류가 많아서, 확인용 로그를 넣고 한 번의 플레이에서 모아 보는 방식이 가장 도움이 됐습니다.
+
 ## 함께 보면 좋은 게임
 
 - [푸드 어드벤처]({{ '/blog/2026/12/24/food-adventure/' | relative_url }})
@@ -55,5 +65,9 @@ A chain-collision roguelike survivor game, currently in beta on MapleStory World
 - Choose 1 of 3 skills on level up; skills evolve and merge
 - Team up 1 main and 3 sub companions from 32 MapleStory job characters
 - Challenge modes, a 60-floor Mu Lung Dojo, survival ranking, a 120-stage story and a world boss
+
+#### Development notes
+
+Built in MapleStory Worlds Maker together with an AI coding tool. One weapon never attacked because a comma in a data table shifted the columns, and popups were cut off on narrow screens because an animation reset the fitted scale to 1. Bosses only felt like bosses at three times the player's height or more.
 
 [Play TangTang Maple](https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/)
