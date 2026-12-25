@@ -207,6 +207,9 @@ display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overf
 .gp-sec p { margin: 0; font-size: 0.78rem; opacity: 0.92; line-height: 1.45; }
 .games.featured { margin-bottom: 18px; }
 .sec-web { margin-top: 6px; }
+.kits { margin-top: 18px; }
+.kits .games.cards .game .shot { aspect-ratio: 3 / 2; height: auto; }
+.kits a.game { text-decoration: none; color: inherit; }
 .more-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .more { display: block; padding: 11px 6px; border-radius: 12px; background: var(--chip); text-align: center; font-size: 0.82rem; font-weight: 700; }
 .tagline {
@@ -5116,6 +5119,42 @@ b.appendChild(el("span", "tag " + k, w.tag));
 return b;
 }
 
+const KITS = [{"slug": "puzzle-collection", "name": "Puzzle Collection Kit", "store": "430772", "ko": "오프라인 퍼즐 38종을 한 프로젝트에", "en": "38 offline puzzle games in one project", "ja": "38種のオフラインパズルを1つのプロジェクトに", "zh": "38款离线益智游戏合为一个项目"}, {"slug": "tower-defense", "name": "Tower Defense Kit", "store": "435304", "ko": "길·미로·합치기 3가지 모드의 타워 디펜스", "en": "Tower defense with path, maze and merge modes", "ja": "道・迷路・合体の3モードのタワーディフェンス", "zh": "路线、迷宫、合成三种模式的塔防"}, {"slug": "brick-ball", "name": "Brick Ball Kit", "store": "431464", "ko": "벽돌깨기, 볼 슈터, 핀 드롭 로그라이트", "en": "Brick breaker, ball shooter and pin drop roguelite", "ja": "ブロック崩し、ボールシューター、ピンドロップ", "zh": "打砖块、弹球射击与弹珠肉鸽"}, {"slug": "horde-survivor", "name": "Horde Survivor Kit", "store": "431742", "ko": "진화 무기와 보스가 있는 서바이버 게임", "en": "Survivors game with evolving weapons and bosses", "ja": "進化する武器とボスのサバイバーゲーム", "zh": "含进化武器与首领的幸存者游戏"}, {"slug": "town-tycoon", "name": "Town Tycoon Kit", "store": "435050", "ko": "마을을 키우는 타이쿤 게임", "en": "Tycoon game where you grow a town", "ja": "町を育てるタイクーンゲーム", "zh": "经营小镇的大亨游戏"}, {"slug": "coloring", "name": "Coloring Kit", "store": "", "ko": "색칠 게임 5종과 그림 250점", "en": "Five coloring games with 250 pictures", "ja": "塗り絵ゲーム5種と絵250点", "zh": "5种涂色游戏与250幅图"}, {"slug": "endless-runner", "name": "Endless Runner Kit", "store": "", "ko": "3레인 엔드리스 러너", "en": "Three lane endless runner", "ja": "3レーンのエンドレスランナー", "zh": "三车道无尽跑酷"}, {"slug": "idle-fishing", "name": "Idle Fishing Kit", "store": "", "ko": "방치형 낚시 게임", "en": "Idle fishing game", "ja": "放置系の釣りゲーム", "zh": "放置钓鱼游戏"}, {"slug": "card-roguelite", "name": "Card Roguelite Kit", "store": "", "ko": "덱을 만들며 올라가는 카드 로그라이트", "en": "Deck building card roguelite", "ja": "デッキ構築カードローグライト", "zh": "构筑卡组的卡牌肉鸽"}, {"slug": "potion-workshop", "name": "Potion Workshop Kit", "store": "", "ko": "물약을 만들어 파는 가게 경영", "en": "Brew potions and run the shop", "ja": "ポーションを作って売るお店経営", "zh": "调制药水的店铺经营"}, {"slug": "metro-builder", "name": "Metro Builder Kit", "store": "", "ko": "지하철 노선을 그리는 퍼즐 경영", "en": "Draw metro lines and run the trains", "ja": "地下鉄の路線を引くパズル経営", "zh": "规划地铁线路的益智经营"}, {"slug": "snack-stall", "name": "Snack Stall Kit", "store": "", "ko": "요리해서 내는 분식집 경영", "en": "Cook and serve in your snack shop", "ja": "料理して出す屋台経営", "zh": "做菜上菜的小吃店经营"}];
+const KIT_TEXT = {
+ko: { head: "🧩 유니티 에셋 (SPNK Games)", hint: "에셋스토어용으로 만든 게임 템플릿이에요. 웹에서 바로 해 볼 수 있어요", demo: "▶ 웹 데모", store: "에셋스토어" },
+en: { head: "🧩 Unity assets (SPNK Games)", hint: "Game templates made for the Asset Store. Try each one in your browser", demo: "▶ Web demo", store: "Asset Store" },
+ja: { head: "🧩 Unityアセット (SPNK Games)", hint: "アセットストア向けのゲームテンプレートです。ブラウザで試せます", demo: "▶ Webデモ", store: "Asset Store" },
+zh: { head: "🧩 Unity资源 (SPNK Games)", hint: "为 Asset Store 制作的游戏模板，可在浏览器中试玩", demo: "▶ 网页演示", store: "Asset Store" }
+};
+
+function buildKits() {
+const lang = document.documentElement.lang.slice(0, 2);
+const key = KIT_TEXT[lang] ? lang : "en";
+const t = KIT_TEXT[key];
+const box = el("div", "kits");
+box.appendChild(el("h3", "sec-head", t.head));
+box.appendChild(el("p", "hint", t.hint));
+const grid = el("div", "games cards");
+for (let i = 0; i < KITS.length; i++) {
+const k = KITS[i];
+const cell = el("div", "game-cell");
+const card = link("https://spnk-games.itch.io/" + k.slug + "-kit-webgl-demo", "game card playable", "");
+const shot = el("span", "shot");
+const pic = img("assets/kits/" + k.slug + ".jpg", null, k.name, 400, 267, BOX_FALLBACK);
+pic.loading = "lazy";
+shot.appendChild(pic);
+card.appendChild(shot);
+card.appendChild(el("strong", null, k.name));
+card.appendChild(el("span", "gp-desc", k[key]));
+card.appendChild(el("span", "play-badge", t.demo));
+cell.appendChild(card);
+if (k.store) cell.appendChild(link("https://assetstore.unity.com/packages/package/" + k.store, "post-link", t.store));
+grid.appendChild(cell);
+}
+box.appendChild(grid);
+return box;
+}
+
 function buildWorks() {
 const wrap = el("div");
 const search = el("input", "search");
@@ -5198,6 +5237,7 @@ wrap.appendChild(grid);
 const empty = el("p", "empty", U.empty);
 empty.hidden = true;
 wrap.appendChild(empty);
+wrap.appendChild(buildKits());
 wrap.appendChild(utilSlot);
 if (utilCount) {
 utilSlot.appendChild(el("h3", "sec-head", U.secUtils));
