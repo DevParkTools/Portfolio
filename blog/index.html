@@ -4,8 +4,17 @@ layout: blog
 <h1>개발 블로그</h1>
 <p><input type="search" id="q" placeholder="게임 이름 검색" aria-label="게임 이름 검색"></p>
 {% assign groups = site.posts | group_by: "genre" | sort: "name" %}
-<p>{% for g in groups %}<a href="#{{ g.name | replace: '·', '-' }}">{{ g.name }} {{ g.size }}</a> {% endfor %}</p>
-<p><button type="button" data-p="">전체</button> <button type="button" data-p="Android">안드로이드</button> <button type="button" data-p="Web">웹</button> <button type="button" data-p="Roblox">로블록스</button> <button type="button" data-p="MapleStory">메이플</button></p>
+<div id="featured">
+<h2>대표작</h2>
+<div class="featured">
+{% assign picks = "윈드체스,깨면 레전드,푸드 어드벤처,탕탕메이플" | split: "," %}
+{% for name in picks %}{% assign post = site.posts | where: "game", name | first %}{% if post %}
+<a href="{{ post.url | relative_url }}"><img src="{% if post.image contains '://' %}{{ post.image }}{% else %}{{ post.image | relative_url }}{% endif %}" alt="{{ post.game }} 게임 화면" width="526" height="296"><span><strong>{{ post.game }}</strong><small>{{ post.platform }} · {{ post.genre }}</small></span></a>
+{% endif %}{% endfor %}
+</div>
+</div>
+<p class="chips">{% for g in groups %}<a href="#{{ g.name | replace: '·', '-' }}">{{ g.name }} {{ g.size }}</a> {% endfor %}</p>
+<p class="chips"><button type="button" data-p="" aria-pressed="true">전체</button> <button type="button" data-p="Android" aria-pressed="false">안드로이드</button> <button type="button" data-p="Web" aria-pressed="false">웹</button> <button type="button" data-p="Roblox" aria-pressed="false">로블록스</button> <button type="button" data-p="MapleStory" aria-pressed="false">메이플</button></p>
 {% for g in groups %}
 <section>
 <h2 id="{{ g.name | replace: '·', '-' }}">{{ g.name }}</h2>
@@ -21,8 +30,10 @@ const q = document.getElementById("q");
 const buttons = document.querySelectorAll("button[data-p]");
 const sections = document.querySelectorAll("section");
 let platform = "";
+const featured = document.getElementById("featured");
 function apply() {
 const word = q.value.trim().toLowerCase();
+featured.hidden = word !== "" || platform !== "";
 sections.forEach(function (s) {
 let n = 0;
 s.querySelectorAll(".item").forEach(function (a) {
@@ -37,6 +48,7 @@ q.addEventListener("input", apply);
 buttons.forEach(function (b) {
 b.addEventListener("click", function () {
 platform = b.dataset.p;
+buttons.forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
 apply();
 });
 });

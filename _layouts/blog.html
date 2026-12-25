@@ -34,6 +34,17 @@ img { max-width: 100%; height: auto; }
 input[type="search"] { width: 100%; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; }
 .pager { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
 pre { background: var(--chip); padding: 14px; border-radius: 12px; overflow-x: auto; overflow-wrap: normal; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.chips a, .chips button { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 13px; line-height: 1.4; cursor: pointer; }
+.chips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.featured { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 16px 0; }
+.featured a { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; color: var(--text); }
+.featured img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.featured span { display: block; padding: 10px 14px; }
+.featured small { display: block; color: var(--sub); }
+.shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+.shots img { display: block; width: 100%; border-radius: 12px; }
+[hidden] { display: none !important; }
 </style>
 <script>try { const t = localStorage.getItem("theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script>
 </head>
