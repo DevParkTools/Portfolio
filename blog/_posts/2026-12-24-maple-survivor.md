@@ -37,7 +37,7 @@ last_modified_at: 2026-12-25
 
 ## 개발 이야기: 만들면서 부딪힌 것들
 
-탕탕메이플은 메이플스토리 월드 Maker에서 AI 도구(Claude Code)를 함께 써서 만들었습니다. 수정하고, 새로고침하고, 플레이해서 로그를 확인하는 과정을 반복했습니다.
+탕탕메이플은 메이플스토리 월드 Maker에서 만들었습니다. 수정하고, 새로고침하고, 플레이해서 로그를 확인하는 과정을 반복했습니다.
 
 - 특정 무기가 한 번도 공격하지 않는 일이 있었습니다. 데이터 표의 설명에 들어간 쉼표 때문에 열이 밀린 것이었습니다
 - 좁은 화면에서 창이 잘렸습니다. 팝업 애니메이션이 화면에 맞춘 배율을 1로 덮어쓰고 있었습니다
@@ -68,6 +68,6 @@ A chain-collision roguelike survivor game, currently in beta on MapleStory World
 
 #### Development notes
 
-Built in MapleStory Worlds Maker together with an AI coding tool. One weapon never attacked because a comma in a data table shifted the columns, and popups were cut off on narrow screens because an animation reset the fitted scale to 1. Bosses only felt like bosses at three times the player's height or more.
+Built in MapleStory Worlds Maker. One weapon never attacked because a comma in a data table shifted the columns, and popups were cut off on narrow screens because an animation reset the fitted scale to 1. Bosses only felt like bosses at three times the player's height or more.
 
 [Play TangTang Maple](https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/)
