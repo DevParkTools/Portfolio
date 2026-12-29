@@ -35,7 +35,7 @@ image: "/blog/img/ThunderChain.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [벽돌 와르르]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
+- [개학 전날 밤]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
 - [장기자랑 영상 묻으러 간다]({{ '/blog/2026/12/24/digquest/' | relative_url }})
 - [만두 인해전술]({{ '/blog/2026/12/24/slimearmy/' | relative_url }})
 

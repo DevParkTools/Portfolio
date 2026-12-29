@@ -37,7 +37,7 @@ image: "/blog/img/Mini_AnimalChoir.jpg"
 
 - [세자 저하가 가출하셨다]({{ '/blog/2026/12/24/swordadventure/' | relative_url }})
 - [법카가 땅에 묻혔다]({{ '/blog/2026/12/24/deepdelve/' | relative_url }})
-- [힘내라 응원단]({{ '/blog/2026/12/24/cheerrhythm/' | relative_url }})
+- [고백 대행 응원단]({{ '/blog/2026/12/24/cheerrhythm/' | relative_url }})
 
 ---
 

@@ -35,7 +35,7 @@ image: "/blog/img/CrystalPinball.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})
+- [바퀴벌레 나왔다]({{ '/blog/2026/12/24/rungun/' | relative_url }})
 - [국물 사수 배달점프]({{ '/blog/2026/12/24/aurorajump/' | relative_url }})
 - [떡볶이 국물 서핑]({{ '/blog/2026/12/24/lavasurf/' | relative_url }})
 

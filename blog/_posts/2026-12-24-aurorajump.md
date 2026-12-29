@@ -37,7 +37,7 @@ Space나 클릭으로 출발하고, 도약대 끝에서 한 번 더 눌러 점�
 
 - [떡볶이 국물 서핑]({{ '/blog/2026/12/24/lavasurf/' | relative_url }})
 - [팝콘 30알 대탈출]({{ '/blog/2026/12/24/crystalpinball/' | relative_url }})
-- [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})
+- [바퀴벌레 나왔다]({{ '/blog/2026/12/24/rungun/' | relative_url }})
 
 ---
 

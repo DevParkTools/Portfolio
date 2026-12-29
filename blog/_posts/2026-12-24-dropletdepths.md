@@ -36,7 +36,7 @@ image: "/blog/img/Mini_DropletDepths.jpg"
 ## 함께 보면 좋은 게임
 
 - [새 대표님은 닭입니다]({{ '/blog/2026/12/24/commutewar/' | relative_url }})
-- [하늘의 에이스]({{ '/blog/2026/12/24/skyace/' | relative_url }})
+- [명절 잔소리 폭격]({{ '/blog/2026/12/24/skyace/' | relative_url }})
 - [오리알인 줄 알았는데]({{ '/blog/2026/12/24/kkomurigarden/' | relative_url }})
 
 ---

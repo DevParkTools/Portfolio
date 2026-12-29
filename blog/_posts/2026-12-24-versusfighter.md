@@ -1,31 +1,31 @@
 ---
-title: "맞짱 격투 - 웹 대전 게임 (Versus Fighter)"
-heading: "맞짱 격투 (Versus Fighter)"
-description: "브라우저에서 바로 즐기는 2.5D 대전 격투 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
-game: "맞짱 격투"
+title: "리모컨 쟁탈전 - 웹 대전 게임 (Remote Control Rumble)"
+heading: "리모컨 쟁탈전 (Remote Control Rumble)"
+description: "거실 리모컨 하나를 두고 온 가족이 맞붙는 2.5D 대전 격투 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "리모컨 쟁탈전"
 game_url: "https://devparktools.github.io/Mini_VersusFighter/"
 genre: "대전"
 platform: "Web"
 image: "/blog/img/Mini_VersusFighter.jpg"
 ---
 
-맞짱 격투는 브라우저에서 바로 즐기는 2.5D 대전 격투 게임입니다.
+'리모컨 쟁탈전'은 거실 리모컨 하나를 두고 온 가족이 맞붙는 2.5D 대전 격투 게임입니다.
 
-![맞짱 격투 대전 게임 화면]({{ '/blog/img/Mini_VersusFighter.jpg' | relative_url }})
+![리모컨 쟁탈전 대전 게임 화면]({{ '/blog/img/Mini_VersusFighter.jpg' | relative_url }})
 
-## 맞짱 격투 주요 특징
+## 리모컨 쟁탈전 주요 특징
 
 - 스토리와 캐릭터별 아케이드가 있습니다
 - 같은 화면에서 2인 대전을 합니다
 - 연습 모드에서 히트박스를 볼 수 있습니다
 
-## 맞짱 격투 플레이 방법
+## 리모컨 쟁탈전 플레이 방법
 
 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 대전입니다.
 
-[맞짱 격투 바로 가기](https://devparktools.github.io/Mini_VersusFighter/)
+[리모컨 쟁탈전 바로 가기](https://devparktools.github.io/Mini_VersusFighter/)
 
-## 맞짱 격투 조작법과 공략 팁
+## 리모컨 쟁탈전 조작법과 공략 팁
 
 펀치, 킥, 기술로 상대를 쓰러뜨리는 격투 게임입니다. 뒤 방향을 누르면 막습니다.
 
@@ -35,7 +35,7 @@ image: "/blog/img/Mini_VersusFighter.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [물풍선 대작전]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
+- [커플 천국 물폭탄]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
 - [토끼와 거북이 2차전]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
 - [음치 당나귀 합창단]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
 
@@ -43,9 +43,9 @@ image: "/blog/img/Mini_VersusFighter.jpg"
 
 ## English
 
-### Versus Fighter
+### Remote Control Rumble
 
-A 2.5D fighting game you can play right in the browser.
+A 2.5D fighting game where a family brawls over one TV remote.
 
 - Story and character arcade modes
 - Two players on one screen
@@ -59,4 +59,4 @@ A fighting game with punches, kicks and special moves. Hold back to block.
 - Cancel a landed light attack into a heavy or special
 - Use practice mode to check combos and hitboxes
 
-[Play Versus Fighter](https://devparktools.github.io/Mini_VersusFighter/)
+[Play Remote Control Rumble](https://devparktools.github.io/Mini_VersusFighter/)

@@ -35,7 +35,7 @@ WASD로 이동하고 마우스로 조준해 쏘는 슈팅 게임입니다. 터�
 
 ## 함께 보면 좋은 게임
 
-- [하늘의 에이스]({{ '/blog/2026/12/24/skyace/' | relative_url }})
+- [명절 잔소리 폭격]({{ '/blog/2026/12/24/skyace/' | relative_url }})
 - [오리알인 줄 알았는데]({{ '/blog/2026/12/24/kkomurigarden/' | relative_url }})
 - [커피 되기 싫은 물방울]({{ '/blog/2026/12/24/dropletdepths/' | relative_url }})
 

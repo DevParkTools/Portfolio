@@ -36,8 +36,8 @@ image: "/blog/img/Mini_SideBySideRun.jpg"
 ## 함께 보면 좋은 게임
 
 - [음치 당나귀 합창단]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
-- [맞짱 격투]({{ '/blog/2026/12/24/versusfighter/' | relative_url }})
-- [물풍선 대작전]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
+- [리모컨 쟁탈전]({{ '/blog/2026/12/24/versusfighter/' | relative_url }})
+- [커플 천국 물폭탄]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
 
 ---
 

@@ -36,7 +36,7 @@ image: "/blog/img/Mini_OvertimeDungeon.jpg"
 ## 함께 보면 좋은 게임
 
 - [빈자리 하나 남았다]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
-- [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})
+- [바퀴벌레 나왔다]({{ '/blog/2026/12/24/rungun/' | relative_url }})
 - [때밀이 대포]({{ '/blog/2026/12/24/armcannon/' | relative_url }})
 
 ---

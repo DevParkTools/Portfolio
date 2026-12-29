@@ -37,7 +37,7 @@ image: "/blog/img/Mini_LanternKnight.jpg"
 
 - [두부 도시 양념 폭격]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
 - [새벽 3시 모기 전쟁]({{ '/blog/2026/12/24/thunderchain/' | relative_url }})
-- [벽돌 와르르]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
+- [개학 전날 밤]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
 
 ---
 
