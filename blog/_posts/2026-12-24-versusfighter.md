@@ -36,8 +36,8 @@ image: "/blog/img/Mini_VersusFighter.jpg"
 ## 함께 보면 좋은 게임
 
 - [물풍선 대작전]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
-- [나란히 달리기]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
-- [동물 합창단 대소동]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
+- [토끼와 거북이 2차전]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
+- [음치 당나귀 합창단]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
 
 ---
 

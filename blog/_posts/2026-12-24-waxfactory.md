@@ -1,32 +1,32 @@
 ---
-title: "왁스볼 공장 - 웹 캐주얼 게임 (Wax Ball Factory)"
-heading: "왁스볼 공장 (Wax Ball Factory)"
-description: "왁스볼을 여러 도구로 부수며 스트레스를 푸는 힐링 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
-game: "왁스볼 공장"
+title: "쇠똥구리 감정소 - 웹 캐주얼 게임 (Dung Beetle Appraisals)"
+heading: "쇠똥구리 감정소 (Dung Beetle Appraisals)"
+description: "쇠똥구리가 굴려 온 공을 여러 도구로 깨서 안에 든 물건을 감정하는 3D 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "쇠똥구리 감정소"
 game_url: "https://devparktools.github.io/Mini_WaxFactory/"
 genre: "캐주얼"
 platform: "Web"
 image: "/blog/img/Mini_WaxFactory.jpg"
 ---
 
-왁스볼 공장은 왁스볼을 여러 도구로 부수며 스트레스를 푸는 힐링 3D 게임입니다.
+'쇠똥구리 감정소'는 쇠똥구리가 굴려 온 공을 여러 도구로 깨서 안에 든 물건을 감정하는 3D 게임입니다.
 
-![왁스볼 공장 캐주얼 게임 화면]({{ '/blog/img/Mini_WaxFactory.jpg' | relative_url }})
+![쇠똥구리 감정소 캐주얼 게임 화면]({{ '/blog/img/Mini_WaxFactory.jpg' | relative_url }})
 
-## 왁스볼 공장 주요 특징
+## 쇠똥구리 감정소 주요 특징
 
 - 도구를 바꿔 가며 부숩니다
-- 안에서 짧은 운세 문구가 나옵니다
+- 안에서 나온 물건에 감정 결과가 붙습니다
 
-## 왁스볼 공장 플레이 방법
+## 쇠똥구리 감정소 플레이 방법
 
 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 캐주얼입니다.
 
-[왁스볼 공장 바로 가기](https://devparktools.github.io/Mini_WaxFactory/)
+[쇠똥구리 감정소 바로 가기](https://devparktools.github.io/Mini_WaxFactory/)
 
-## 왁스볼 공장 조작법과 공략 팁
+## 쇠똥구리 감정소 조작법과 공략 팁
 
-단단한 왁스볼을 두드려 깨고 안에 든 물건을 꺼내 모읍니다.
+쇠똥구리가 굴려 온 단단한 공을 두드려 깨고 안에 든 물건을 꺼내 모읍니다.
 
 - 1~6 키로 도구를 고르고 드래그로 볼을 돌립니다
 - 누르고 있으면 연속으로 타격합니다
@@ -42,19 +42,19 @@ image: "/blog/img/Mini_WaxFactory.jpg"
 
 ## English
 
-### Wax Ball Factory
+### Dung Beetle Appraisals
 
-A relaxing 3D game where you relieve stress by breaking wax balls with various tools.
+A 3D game where you break open the balls a dung beetle rolls in and appraise what is inside.
 
 - Switch tools as you break them
-- Short fortune messages come out from inside
+- Every item inside gets an appraisal
 
 #### Controls and tips
 
-Smash hard wax balls and collect what is inside.
+Smash hard balls and collect what is inside.
 
 - Keys 1 to 6 pick tools and dragging rotates the ball
 - Hold to strike continuously
 - In the 60-second mode, the more you extract the higher the score
 
-[Play Wax Ball Factory](https://devparktools.github.io/Mini_WaxFactory/)
+[Play Dung Beetle Appraisals](https://devparktools.github.io/Mini_WaxFactory/)

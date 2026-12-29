@@ -34,9 +34,9 @@ image: "/blog/img/Mini_CheerRhythm.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [동물 합창단 대소동]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
+- [음치 당나귀 합창단]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
 - [모래시계 모험]({{ '/blog/2026/12/24/swordadventure/' | relative_url }})
-- [퇴사광부]({{ '/blog/2026/12/24/deepdelve/' | relative_url }})
+- [법카가 땅에 묻혔다]({{ '/blog/2026/12/24/deepdelve/' | relative_url }})
 
 ---
 

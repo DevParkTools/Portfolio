@@ -35,9 +35,9 @@ image: "/blog/img/SlimeArmy.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [야근의 성]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})
-- [열받는 미로]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})
-- [유리성 파괴]({{ '/blog/2026/12/24/glassbreak/' | relative_url }})
+- [사원증 놓고 왔다]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})
+- [2차 가자는 부장님]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})
+- [염소 박치기]({{ '/blog/2026/12/24/glassbreak/' | relative_url }})
 
 ---
 

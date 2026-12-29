@@ -36,7 +36,7 @@ image: "/blog/img/Mini_StarFleet.jpg"
 ## 함께 보면 좋은 게임
 
 - [영웅 전쟁]({{ '/blog/2026/12/24/herorts/' | relative_url }})
-- [왁스볼 공장]({{ '/blog/2026/12/24/waxfactory/' | relative_url }})
+- [쇠똥구리 감정소]({{ '/blog/2026/12/24/waxfactory/' | relative_url }})
 - [통통 별 튀기기]({{ '/blog/2026/12/24/bounceball/' | relative_url }})
 
 ---

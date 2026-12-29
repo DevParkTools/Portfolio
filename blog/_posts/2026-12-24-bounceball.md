@@ -37,7 +37,7 @@ image: "/blog/img/Mini_BounceBall.jpg"
 
 - [거울 레이저]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
 - [블록 쌓기 대결]({{ '/blog/2026/12/24/blockdrop/' | relative_url }})
-- [왁스볼 공장]({{ '/blog/2026/12/24/waxfactory/' | relative_url }})
+- [쇠똥구리 감정소]({{ '/blog/2026/12/24/waxfactory/' | relative_url }})
 
 ---
 

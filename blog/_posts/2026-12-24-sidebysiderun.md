@@ -1,31 +1,31 @@
 ---
-title: "나란히 달리기 - 웹 대전 게임 (Side by Side Run)"
-heading: "나란히 달리기 (Side by Side Run)"
+title: "토끼와 거북이 2차전 - 웹 대전 게임 (Hare vs Tortoise: Rematch)"
+heading: "토끼와 거북이 2차전 (Hare vs Tortoise: Rematch)"
 description: "화면을 반으로 나눠 둘이 동시에 달리는 3D 러닝 대결입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
-game: "나란히 달리기"
+game: "토끼와 거북이 2차전"
 game_url: "https://devparktools.github.io/Mini_SideBySideRun/"
 genre: "대전"
 platform: "Web"
 image: "/blog/img/Mini_SideBySideRun.jpg"
 ---
 
-나란히 달리기는 화면을 반으로 나눠 둘이 동시에 달리는 3D 러닝 대결입니다. 팀장님보다 먼저 퇴근하는 것이 목표입니다.
+'토끼와 거북이 2차전'은 화면을 반으로 나눠 둘이 동시에 달리는 3D 러닝 대결입니다. 낮잠 자다 진 토끼가 거북이에게 재경기를 신청했습니다.
 
-![나란히 달리기 대전 게임 화면]({{ '/blog/img/Mini_SideBySideRun.jpg' | relative_url }})
+![토끼와 거북이 2차전 대전 게임 화면]({{ '/blog/img/Mini_SideBySideRun.jpg' | relative_url }})
 
-## 나란히 달리기 주요 특징
+## 토끼와 거북이 2차전 주요 특징
 
 - AI와 대결할 수 있습니다
 - 한 화면에서 2인 대결을 합니다
 - 보스 레이스가 있습니다
 
-## 나란히 달리기 플레이 방법
+## 토끼와 거북이 2차전 플레이 방법
 
 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 대전입니다.
 
-[나란히 달리기 바로 가기](https://devparktools.github.io/Mini_SideBySideRun/)
+[토끼와 거북이 2차전 바로 가기](https://devparktools.github.io/Mini_SideBySideRun/)
 
-## 나란히 달리기 조작법과 공략 팁
+## 토끼와 거북이 2차전 조작법과 공략 팁
 
 두 명이 나란히 달리며 겨루는 경주 게임입니다. 1P는 A·D와 W, 2P는 방향키를 씁니다.
 
@@ -35,7 +35,7 @@ image: "/blog/img/Mini_SideBySideRun.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [동물 합창단 대소동]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
+- [음치 당나귀 합창단]({{ '/blog/2026/12/24/animalchoir/' | relative_url }})
 - [맞짱 격투]({{ '/blog/2026/12/24/versusfighter/' | relative_url }})
 - [물풍선 대작전]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
 
@@ -43,9 +43,9 @@ image: "/blog/img/Mini_SideBySideRun.jpg"
 
 ## English
 
-### Side by Side Run
+### Hare vs Tortoise: Rematch
 
-A 3D running duel on a split screen. The goal is to leave work before your team leader.
+A 3D running duel on a split screen. The hare who overslept wants a rematch with the tortoise.
 
 - Race against the AI
 - Two players share one screen
@@ -59,4 +59,4 @@ A two-runner race. Player 1 uses A, D and W; player 2 uses the arrows.
 - Press R to rewind
 - Win the boss course
 
-[Play Side by Side Run](https://devparktools.github.io/Mini_SideBySideRun/)
+[Play Hare vs Tortoise: Rematch](https://devparktools.github.io/Mini_SideBySideRun/)

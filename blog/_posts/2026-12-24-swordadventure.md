@@ -35,9 +35,9 @@ image: "/blog/img/Mini_SwordAdventure.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [퇴근 전쟁]({{ '/blog/2026/12/24/commutewar/' | relative_url }})
-- [퇴사광부]({{ '/blog/2026/12/24/deepdelve/' | relative_url }})
-- [눈물겨운 퇴근길]({{ '/blog/2026/12/24/dropletdepths/' | relative_url }})
+- [새 대표님은 닭입니다]({{ '/blog/2026/12/24/commutewar/' | relative_url }})
+- [법카가 땅에 묻혔다]({{ '/blog/2026/12/24/deepdelve/' | relative_url }})
+- [커피 되기 싫은 물방울]({{ '/blog/2026/12/24/dropletdepths/' | relative_url }})
 
 ---
 

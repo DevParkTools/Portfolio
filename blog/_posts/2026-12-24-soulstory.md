@@ -36,8 +36,8 @@ image: "/blog/img/Mini_SoulStory.jpg"
 ## 함께 보면 좋은 게임
 
 - [괴물 수집 모험]({{ '/blog/2026/12/24/monsterquest/' | relative_url }})
-- [나란히 달리기]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
-- [월요일 파괴자]({{ '/blog/2026/12/24/mondaybreaker/' | relative_url }})
+- [토끼와 거북이 2차전]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
+- [회의가 500년째]({{ '/blog/2026/12/24/mondaybreaker/' | relative_url }})
 
 ---
 

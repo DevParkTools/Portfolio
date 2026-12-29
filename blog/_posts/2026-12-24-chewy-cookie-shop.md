@@ -1,30 +1,30 @@
 ---
-title: "쫀득 쿠키 가게 - 웹 시뮬레이션 게임 (Chewy Cookie Shop)"
-heading: "쫀득 쿠키 가게 (Chewy Cookie Shop)"
-description: "말랑한 반죽을 늘리고 빚어 쿠키를 굽는 3D 쿠키 가게입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
-game: "쫀득 쿠키 가게"
+title: "고양이 꾹꾹이 빵집 - 웹 시뮬레이션 게임 (Kneading Cat Bakery)"
+heading: "고양이 꾹꾹이 빵집 (Kneading Cat Bakery)"
+description: "고양이가 앞발로 반죽을 주물러 쿠키를 굽는 3D 빵집 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "고양이 꾹꾹이 빵집"
 game_url: "https://devparktools.github.io/Chewy-Cookie-Shop/"
 genre: "시뮬레이션"
 platform: "Web"
 image: "/blog/img/Chewy-Cookie-Shop.jpg"
 ---
 
-쫀득 쿠키 가게는 말랑한 반죽을 늘리고 빚어 쿠키를 굽는 3D 쿠키 가게입니다.
+'고양이 꾹꾹이 빵집'은 고양이가 앞발로 반죽을 주물러 쿠키를 굽는 3D 빵집 게임입니다.
 
-![쫀득 쿠키 가게 시뮬레이션 게임 화면]({{ '/blog/img/Chewy-Cookie-Shop.jpg' | relative_url }})
+![고양이 꾹꾹이 빵집 시뮬레이션 게임 화면]({{ '/blog/img/Chewy-Cookie-Shop.jpg' | relative_url }})
 
-## 쫀득 쿠키 가게 주요 특징
+## 고양이 꾹꾹이 빵집 주요 특징
 
 - 반죽을 직접 당기고 빚습니다
-- 성향 테스트로 나는 어떤 쿠키인지 알아봅니다
+- 60초 꾹꾹이 테스트로 내 고양이 성격을 알아봅니다
 
-## 쫀득 쿠키 가게 플레이 방법
+## 고양이 꾹꾹이 빵집 플레이 방법
 
 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 시뮬레이션입니다.
 
-[쫀득 쿠키 가게 바로 가기](https://devparktools.github.io/Chewy-Cookie-Shop/)
+[고양이 꾹꾹이 빵집 바로 가기](https://devparktools.github.io/Chewy-Cookie-Shop/)
 
-## 쫀득 쿠키 가게 조작법과 공략 팁
+## 고양이 꾹꾹이 빵집 조작법과 공략 팁
 
 반죽을 당기고 틀의 위치를 잡아 쿠키를 만들어 손님에게 내는 3D 가게 게임입니다. 모바일은 두 손가락으로 동시에 당길 수 있습니다.
 
@@ -34,7 +34,7 @@ image: "/blog/img/Chewy-Cookie-Shop.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [꼬물이 정원]({{ '/blog/2026/12/24/kkomurigarden/' | relative_url }})
+- [오리알인 줄 알았는데]({{ '/blog/2026/12/24/kkomurigarden/' | relative_url }})
 - [오로라 스키점프]({{ '/blog/2026/12/24/aurorajump/' | relative_url }})
 - [용암 서핑]({{ '/blog/2026/12/24/lavasurf/' | relative_url }})
 
@@ -42,12 +42,12 @@ image: "/blog/img/Chewy-Cookie-Shop.jpg"
 
 ## English
 
-### Chewy Cookie Shop
+### Kneading Cat Bakery
 
-A 3D cookie shop where you stretch and shape soft dough and bake cookies.
+A 3D bakery where a cat kneads soft dough with its paws and bakes cookies.
 
 - Pull and shape the dough yourself
-- A personality test tells you which cookie you are
+- A 60-second kneading test tells you your cat personality
 
 #### Controls and tips
 
@@ -57,4 +57,4 @@ Stretch the dough, place the mold and serve cookies in a 3D shop. Two-finger pul
 - Serve quickly because customers get tired of waiting
 - There is a 60-second challenge
 
-[Play Chewy Cookie Shop](https://devparktools.github.io/Chewy-Cookie-Shop/)
+[Play Kneading Cat Bakery](https://devparktools.github.io/Chewy-Cookie-Shop/)

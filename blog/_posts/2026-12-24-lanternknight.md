@@ -36,7 +36,7 @@ image: "/blog/img/Mini_LanternKnight.jpg"
 ## 함께 보면 좋은 게임
 
 - [무지개 물감 폭탄]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
-- [번개 연결]({{ '/blog/2026/12/24/thunderchain/' | relative_url }})
+- [새벽 3시 모기 전쟁]({{ '/blog/2026/12/24/thunderchain/' | relative_url }})
 - [벽돌 와르르]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
 
 ---

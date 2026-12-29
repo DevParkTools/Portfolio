@@ -34,9 +34,9 @@ image: "/blog/img/Mini_BrickBreaker.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [삽질 퀘스트]({{ '/blog/2026/12/24/digquest/' | relative_url }})
+- [장기자랑 영상 묻으러 간다]({{ '/blog/2026/12/24/digquest/' | relative_url }})
 - [슬라임 군단]({{ '/blog/2026/12/24/slimearmy/' | relative_url }})
-- [야근의 성]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})
+- [사원증 놓고 왔다]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})
 
 ---
 

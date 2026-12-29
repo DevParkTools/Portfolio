@@ -34,8 +34,8 @@ image: "/blog/img/Mini_SpeedRunner.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [퇴근 던전]({{ '/blog/2026/12/24/overtimedungeon/' | relative_url }})
-- [퇴근길 대난투]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
+- [화장실 전 층 점검 중]({{ '/blog/2026/12/24/overtimedungeon/' | relative_url }})
+- [빈자리 하나 남았다]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
 - [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})
 
 ---
