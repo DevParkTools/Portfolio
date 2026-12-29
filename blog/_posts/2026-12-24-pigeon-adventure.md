@@ -6,12 +6,12 @@ game: "비둘기의 모험"
 game_url: "https://play.google.com/store/apps/details?id=com.unity3d.doveincity"
 genre: "캐주얼"
 platform: "Android"
-image: "https://play-lh.googleusercontent.com/bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC395CQ6TxvfJqR4UioNKPoIUGvRXg5OYXeFujkxQ0SZG3Hzbchkds=w526"
+image: "https://play-lh.googleusercontent.com/pcsb/AEecphae0a5isEFEpP4d7uVHozCxWWSTuSsZ7AbhU-JJg58JYujJglQcLVTZp5M7FL4pOYaZdX5vbkIH0vw-mbNCo9Vdu0MtMVg=w526"
 ---
 
 비둘기의 모험은 비둘기가 되어 신비한 도시를 최대한 멀리 날아가는 게임입니다.
 
-![비둘기의 모험 캐주얼 게임 화면](https://play-lh.googleusercontent.com/bKIHt-Rt6XGrKHJYIqDpWBKo2KpLl5qC395CQ6TxvfJqR4UioNKPoIUGvRXg5OYXeFujkxQ0SZG3Hzbchkds=w526)
+![비둘기의 모험 캐주얼 게임 화면](https://play-lh.googleusercontent.com/pcsb/AEecphae0a5isEFEpP4d7uVHozCxWWSTuSsZ7AbhU-JJg58JYujJglQcLVTZp5M7FL4pOYaZdX5vbkIH0vw-mbNCo9Vdu0MtMVg=w526)
 
 ## 비둘기의 모험 주요 특징
 

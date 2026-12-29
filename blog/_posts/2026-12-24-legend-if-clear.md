@@ -6,13 +6,13 @@ game: "깨면 레전드"
 game_url: "https://play.google.com/store/apps/details?id=com.chaosstudio.superhardgame"
 genre: "아케이드"
 platform: "Android"
-image: "https://play-lh.googleusercontent.com/zG1d1A8CDoddxX9KH05DHiWlicV1hzUVchyi4-AsT1FxNWcFYOfhjU5spHrpcspQkRUk4oaTIdbg8UiWY3NP=w526"
+image: "https://play-lh.googleusercontent.com/pcsb/AEecphYJ7q3eUp-vEuFIRKu0KjfOONwALMq3qwM96ykQ1eLijq8PC4Bo_abNwIZ6LpqcxlRY-xMRPfLutywE5Zm4x0uypK1G4yo=w526"
 last_modified_at: 2026-12-25
 ---
 
 깨면 레전드는 람쥐단의 감시를 벗어나 지구로 향하는 달또의 탈출기를 담은 하드코어 탑뷰 아케이드입니다.
 
-<div class="shots"><img src="https://play-lh.googleusercontent.com/BTp86I0Id11oIX3mKqo7amoqhaJVIFlO5bZ80Ob2m05EhfY3JwWtrj5T2xV_Q7rT-Om9ZsYkoqXGshxnCqIkow=w526-h296" alt="깨면 레전드 게임 화면 1" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/UIWjuAEl7BwLj2IASkO__uVUr1P_R9oen_ESLkVULSnmtCM_kkWfAp_BtjiC3oV3-TteyLEhnIjwwpW9XCPh=w526-h296" alt="깨면 레전드 게임 화면 2" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/ASyhBoQ-2EMYgl27k13dTj7OvWFndLnGw8ofOfjRyJPsXIK1GDlNK5SdoMUmG13j8n8rk3hgYSpY6yn-o1ZeFA=w526-h296" alt="깨면 레전드 게임 화면 3" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/7UZvNvw1zj8LPLAzW_TT1Ebg2zYma_RKJNNGqIAngGDyJbhhtM4DXS30L0MQgM5Uh4kmnU-lyI4icVaULJEtW4c=w526-h296" alt="깨면 레전드 게임 화면 4" loading="lazy" width="526" height="296"></div>
+<div class="shots"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbbDxwpu5qUmTddgyvqX4zCz3X7k4yaXREFLGz_OlDt0svqzpgPtoGpS-kXy5zp6J0N92C5vT-lryHKV4-k47fMcbU8lCk=w526-h296" alt="깨면 레전드 게임 화면 1" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecpha_Kw3DtKD56ZAT3WBbKQnEqdmLF44a_rnElxaU49OqjzCLZbZ4EQJ6EX5hP5imiLZTii1qhWR7nvq07INUI9TZpGLpb0o0=w526-h296" alt="깨면 레전드 게임 화면 2" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbhbJrwjDIhTqhKMKtNo15dl8B5CCdNSm54g3TsFxlSMCcialhDW6ntY1ROxu3R7yGZ6TdJIzPuq1YLIgtN4phov1IQpQ=w526-h296" alt="깨면 레전드 게임 화면 3" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphaIWvy0p9KZe01VgKBMmO36BvCttMiJwCBQPfdWh7NoCX85OSVkLZ6piV7azYSKBtVRQQME2KFdT1rE6RXDWULhSjr_Y9tI=w526-h296" alt="깨면 레전드 게임 화면 4" loading="lazy" width="526" height="296"></div>
 
 ## 깨면 레전드는 어떤 게임인가요
 

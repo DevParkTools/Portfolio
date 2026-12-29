@@ -6,13 +6,13 @@ game: "푸드 어드벤처"
 game_url: "https://play.google.com/store/apps/details?id=com.whilili.foodtruck"
 genre: "시뮬레이션"
 platform: "Android"
-image: "https://play-lh.googleusercontent.com/suQ7DG8rDIu-tIgpyW0hieDHReGevTPTyvq7LHRCmvRg43mxT_Lp4w1KYbgsHuLrpcrzyx84B8Nptg663FqB=w526"
+image: "https://play-lh.googleusercontent.com/pcsb/AEecpha2NkW7m0KNgdonMRGgVuRtosHICldlqFoED9rqq6Aok6Vs2xQsL9BUmwjbeVGYWZJvvx8QjepVwtRzfasRdX9wAiASzQ=w526"
 last_modified_at: 2026-12-25
 ---
 
 푸드 어드벤처는 클릭으로 3D 음식을 강화해 점점 크게 키우는 방치형 게임입니다.
 
-<div class="shots"><img src="https://play-lh.googleusercontent.com/R_UMRiuD1pFUddNlUuuGWuiCdV5ooodg2Ka4JJe_KbvNpIMuqQXMH3Aq1fxg134YSP6xTt018wIYhTpDWaQm=w526-h296" alt="푸드 어드벤처 게임 화면 1" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/Bk78a9gXv7CE4NxvsdeU4tc91H1SUjSulzHgGEXGRGw9FStzEiLrXBFTo3NiY-QpSiyux_UCurasstGiZ-wBlAg=w526-h296" alt="푸드 어드벤처 게임 화면 2" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/23UvFgDqByt9WN8Q43i1PYJ8zpeEivVT9o2GxoIeYEZNyj0ZhKAxWgiNy8LJTBKjOgNJ1fVpp9tlnJjkGxhl=w526-h296" alt="푸드 어드벤처 게임 화면 3" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/BH8GBn1ililxahQynnMKjQBdts6G5DlTuHwFBtKgfK6TENuxJ1HwuesOnycnPZBScVabPZtOeFD53L74bGRN=w526-h296" alt="푸드 어드벤처 게임 화면 4" loading="lazy" width="526" height="296"></div>
+<div class="shots"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYL8Mk9_V_t_si4jeRcE8sbefOJpNi2UkU9f6QZpdZ3tbHoV6XUIPhvgsgtl9bh050iMzY8xgcyPOhbJo9zBz2DWYMqB5I=w526-h296" alt="푸드 어드벤처 게임 화면 1" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphbN--sJ8nwW_Q9bWrjKRBVukORcX4c1f80dlXzzrIJkLal8c1tHt8C7J5GrzP6sGoele1VEO8qOKYEC7VWdr_xicqYRAnI=w526-h296" alt="푸드 어드벤처 게임 화면 2" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZkG2bNtvTBEifGuhbUxyyO6ixLvGU63r6MiDKz36jZGJUCbD2M233-Y76j1ZlrapZAv7EbN3Zi8R-Ihq5WL-bk2qvkfdd1=w526-h296" alt="푸드 어드벤처 게임 화면 3" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphae_pu8qTbenaD9n2zHb9tYK_CBYHaiyIaJt9RDeMQi8qwqXw7i5-la9iAb8d4ybIyEmFHYuLPZAqXsRU_epYjHydV9OQQ=w526-h296" alt="푸드 어드벤처 게임 화면 4" loading="lazy" width="526" height="296"></div>
 
 ## 푸드 어드벤처는 어떤 게임인가요
 

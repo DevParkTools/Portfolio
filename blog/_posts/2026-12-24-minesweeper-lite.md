@@ -6,12 +6,12 @@ game: "지뢰찾기 라이트"
 game_url: "https://play.google.com/store/apps/details?id=com.spnk.minesweeper"
 genre: "캐주얼"
 platform: "Android"
-image: "https://play-lh.googleusercontent.com/qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R_ujj1M7UXavNbwdzWV5I8pdccOiqfzbFxhcnkEsOj8ZRpkHHurJw=w526"
+image: "https://play-lh.googleusercontent.com/pcsb/AEecpha1KcTNdgL0cRiqqce2rcGx3wUeZ8lp6kb71mfqEbCR_5y4_yU784IawSs8TeFK-w0XFvdq5Cp5Bmu3rQ2GlcMhetySLmRB=w526"
 ---
 
 지뢰찾기 라이트는 숫자 단서로 숨은 지뢰를 찾아내는 고전 퍼즐입니다.
 
-![지뢰찾기 라이트 캐주얼 게임 화면](https://play-lh.googleusercontent.com/qOu_Xu6YwNb7z0liVwuAJTprsrz0RLlA9R_ujj1M7UXavNbwdzWV5I8pdccOiqfzbFxhcnkEsOj8ZRpkHHurJw=w526)
+![지뢰찾기 라이트 캐주얼 게임 화면](https://play-lh.googleusercontent.com/pcsb/AEecpha1KcTNdgL0cRiqqce2rcGx3wUeZ8lp6kb71mfqEbCR_5y4_yU784IawSs8TeFK-w0XFvdq5Cp5Bmu3rQ2GlcMhetySLmRB=w526)
 
 ## 지뢰찾기 라이트 주요 특징
 
