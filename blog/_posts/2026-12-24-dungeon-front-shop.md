@@ -39,7 +39,7 @@ image: "https://play-lh.googleusercontent.com/iVEMTrp0mzIN_u4LSr8r9RThXoDG2BlPxx
 ## 함께 보면 좋은 게임
 
 - [푸드 어드벤처]({{ '/blog/2026/12/24/food-adventure/' | relative_url }})
-- [협곡 듀오전]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})
+- [몇 세트 남으셨어요]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})
 - [깨면 레전드]({{ '/blog/2026/12/24/legend-if-clear/' | relative_url }})
 
 ---

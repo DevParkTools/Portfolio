@@ -34,7 +34,7 @@ image: "/blog/img/Mini_DatingApp.jpg"
 
 ## 함께 보면 좋은 앱
 
-- [별바다 함대]({{ '/blog/2026/12/24/starfleet/' | relative_url }})
+- [조선 우주 수군]({{ '/blog/2026/12/24/starfleet/' | relative_url }})
 - [열공 타이머]({{ '/blog/2026/12/24/studytimer/' | relative_url }})
 - [데이트 코스 룰렛]({{ '/blog/2026/12/24/moondate/' | relative_url }})
 

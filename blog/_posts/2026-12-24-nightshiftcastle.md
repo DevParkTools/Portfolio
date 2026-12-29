@@ -37,7 +37,7 @@ image: "/blog/img/Mini_NightShiftCastle.jpg"
 
 - [2차 가자는 부장님]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})
 - [염소 박치기]({{ '/blog/2026/12/24/glassbreak/' | relative_url }})
-- [초고속 질주]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
+- [탑승 마감 5분 전]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
 
 ---
 

@@ -37,7 +37,7 @@ image: "/blog/img/Mini_DeepDelve.jpg"
 ## 함께 보면 좋은 게임
 
 - [커피 되기 싫은 물방울]({{ '/blog/2026/12/24/dropletdepths/' | relative_url }})
-- [모래시계 모험]({{ '/blog/2026/12/24/swordadventure/' | relative_url }})
+- [세자 저하가 가출하셨다]({{ '/blog/2026/12/24/swordadventure/' | relative_url }})
 - [새 대표님은 닭입니다]({{ '/blog/2026/12/24/commutewar/' | relative_url }})
 
 ---

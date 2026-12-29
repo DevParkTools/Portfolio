@@ -37,9 +37,9 @@ last_modified_at: 2026-12-25
 
 ## 함께 보면 좋은 게임
 
-- [협곡 듀오전]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})
-- [갈림길 이야기]({{ '/blog/2026/12/24/soulstory/' | relative_url }})
-- [괴물 수집 모험]({{ '/blog/2026/12/24/monsterquest/' | relative_url }})
+- [몇 세트 남으셨어요]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})
+- [층간소음 중재위원회]({{ '/blog/2026/12/24/soulstory/' | relative_url }})
+- [외계인의 지구 생물 도감]({{ '/blog/2026/12/24/monsterquest/' | relative_url }})
 
 ---
 

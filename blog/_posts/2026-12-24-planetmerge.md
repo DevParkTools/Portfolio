@@ -37,7 +37,7 @@ image: "/blog/img/PlanetMerge.jpg"
 
 - [가스비 0원 계란프라이]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
 - [블록 쌓기 대결]({{ '/blog/2026/12/24/blockdrop/' | relative_url }})
-- [정상 도전기]({{ '/blog/2026/12/24/climbdash/' | relative_url }})
+- [뒷산인데 풀장비]({{ '/blog/2026/12/24/climbdash/' | relative_url }})
 
 ---
 

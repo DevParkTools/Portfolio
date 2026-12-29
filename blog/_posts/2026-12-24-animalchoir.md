@@ -35,7 +35,7 @@ image: "/blog/img/Mini_AnimalChoir.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [모래시계 모험]({{ '/blog/2026/12/24/swordadventure/' | relative_url }})
+- [세자 저하가 가출하셨다]({{ '/blog/2026/12/24/swordadventure/' | relative_url }})
 - [법카가 땅에 묻혔다]({{ '/blog/2026/12/24/deepdelve/' | relative_url }})
 - [힘내라 응원단]({{ '/blog/2026/12/24/cheerrhythm/' | relative_url }})
 

@@ -35,8 +35,8 @@ image: "/blog/img/Mini_MondayBreaker.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [갈림길 이야기]({{ '/blog/2026/12/24/soulstory/' | relative_url }})
-- [괴물 수집 모험]({{ '/blog/2026/12/24/monsterquest/' | relative_url }})
+- [층간소음 중재위원회]({{ '/blog/2026/12/24/soulstory/' | relative_url }})
+- [외계인의 지구 생물 도감]({{ '/blog/2026/12/24/monsterquest/' | relative_url }})
 - [토끼와 거북이 2차전]({{ '/blog/2026/12/24/sidebysiderun/' | relative_url }})
 
 ---

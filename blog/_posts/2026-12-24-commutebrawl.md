@@ -36,7 +36,7 @@ image: "/blog/img/Mini_CommuteBrawl.jpg"
 ## 함께 보면 좋은 게임
 
 - [달려라 총잡이]({{ '/blog/2026/12/24/rungun/' | relative_url }})
-- [대포팔 사냥꾼]({{ '/blog/2026/12/24/armcannon/' | relative_url }})
+- [때밀이 대포]({{ '/blog/2026/12/24/armcannon/' | relative_url }})
 - [던전 주먹왕]({{ '/blog/2026/12/24/beltfighter/' | relative_url }})
 
 ---

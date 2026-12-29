@@ -36,7 +36,7 @@ image: "/blog/img/MirrorBeam.jpg"
 ## 함께 보면 좋은 게임
 
 - [블록 쌓기 대결]({{ '/blog/2026/12/24/blockdrop/' | relative_url }})
-- [정상 도전기]({{ '/blog/2026/12/24/climbdash/' | relative_url }})
+- [뒷산인데 풀장비]({{ '/blog/2026/12/24/climbdash/' | relative_url }})
 - [1+1 장바구니]({{ '/blog/2026/12/24/planetmerge/' | relative_url }})
 
 ---

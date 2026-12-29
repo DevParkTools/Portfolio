@@ -36,7 +36,7 @@ image: "/blog/img/Mini_BeltFighter.jpg"
 ## 함께 보면 좋은 게임
 
 - [용사장 직화구이]({{ '/blog/2026/12/24/dragonride/' | relative_url }})
-- [등불 기사]({{ '/blog/2026/12/24/lanternknight/' | relative_url }})
+- [이 냄새 어디서 나요]({{ '/blog/2026/12/24/lanternknight/' | relative_url }})
 - [두부 도시 양념 폭격]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
 
 ---

@@ -35,7 +35,7 @@ image: "/blog/img/GlassBreak.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [초고속 질주]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
+- [탑승 마감 5분 전]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
 - [화장실 전 층 점검 중]({{ '/blog/2026/12/24/overtimedungeon/' | relative_url }})
 - [빈자리 하나 남았다]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
 

@@ -35,7 +35,7 @@ last_modified_at: 2026-12-25
 
 ## 함께 보면 좋은 게임
 
-- [협곡 듀오전]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})
+- [몇 세트 남으셨어요]({{ '/blog/2026/12/24/arenaduo/' | relative_url }})
 - [깨면 레전드]({{ '/blog/2026/12/24/legend-if-clear/' | relative_url }})
 - [던전 앞 잡화점]({{ '/blog/2026/12/24/dungeon-front-shop/' | relative_url }})
 

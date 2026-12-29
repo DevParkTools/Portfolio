@@ -1,31 +1,31 @@
 ---
-title: "정상 도전기 - 웹 플랫포머 게임 (Peak Dash)"
-heading: "정상 도전기 (Peak Dash)"
-description: "대시와 벽점프로 정상을 향해 오르는 픽셀 플랫포머입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
-game: "정상 도전기"
+title: "뒷산인데 풀장비 - 웹 플랫포머 게임 (Full Gear, Tiny Hill)"
+heading: "뒷산인데 풀장비 (Full Gear, Tiny Hill)"
+description: "해발 87m 뒷산을 히말라야 장비로 오르는 픽셀 플랫포머입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "뒷산인데 풀장비"
 game_url: "https://devparktools.github.io/Mini_ClimbDash/"
 genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_ClimbDash.jpg"
 ---
 
-정상 도전기는 대시와 벽점프로 정상을 향해 오르는 픽셀 플랫포머입니다.
+'뒷산인데 풀장비'는 해발 87m 뒷산을 히말라야 장비로 오르는 픽셀 플랫포머입니다.
 
-![정상 도전기 플랫포머 게임 화면]({{ '/blog/img/Mini_ClimbDash.jpg' | relative_url }})
+![뒷산인데 풀장비 플랫포머 게임 화면]({{ '/blog/img/Mini_ClimbDash.jpg' | relative_url }})
 
-## 정상 도전기 주요 특징
+## 뒷산인데 풀장비 주요 특징
 
 - 공중에서 8방향으로 한 번 대시합니다
 - 스프링과 가시를 넘습니다
 - 전체화면을 지원합니다
 
-## 정상 도전기 플레이 방법
+## 뒷산인데 풀장비 플레이 방법
 
 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 플랫포머입니다.
 
-[정상 도전기 바로 가기](https://devparktools.github.io/Mini_ClimbDash/)
+[뒷산인데 풀장비 바로 가기](https://devparktools.github.io/Mini_ClimbDash/)
 
-## 정상 도전기 조작법과 공략 팁
+## 뒷산인데 풀장비 조작법과 공략 팁
 
 방향키로 이동하고 Z로 점프, X로 대시합니다. 대시는 8방향이며 공중에서 한 번만 쓸 수 있습니다.
 
@@ -43,9 +43,9 @@ image: "/blog/img/Mini_ClimbDash.jpg"
 
 ## English
 
-### Peak Dash
+### Full Gear, Tiny Hill
 
-A pixel platformer where you climb to the summit with dashes and wall jumps.
+A pixel platformer where you climb an 87 m hill in full Himalayan gear.
 
 - One air dash in 8 directions
 - Get past springs and spikes
@@ -59,4 +59,4 @@ Move with arrows, jump with Z and dash with X. The dash goes in 8 directions, on
 - Press up to climb walls and Z to wall-jump
 - Under spike ceilings, hop short or dash
 
-[Play Peak Dash](https://devparktools.github.io/Mini_ClimbDash/)
+[Play Full Gear, Tiny Hill](https://devparktools.github.io/Mini_ClimbDash/)

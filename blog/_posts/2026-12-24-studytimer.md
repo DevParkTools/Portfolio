@@ -37,7 +37,7 @@ image: "/blog/img/Mini_StudyTimer.jpg"
 
 - [데이트 코스 룰렛]({{ '/blog/2026/12/24/moondate/' | relative_url }})
 - [밀어서 짝 찾기]({{ '/blog/2026/12/24/datingapp/' | relative_url }})
-- [별바다 함대]({{ '/blog/2026/12/24/starfleet/' | relative_url }})
+- [조선 우주 수군]({{ '/blog/2026/12/24/starfleet/' | relative_url }})
 
 ---
 
