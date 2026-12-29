@@ -35,8 +35,8 @@ image: "/blog/img/Chewy-Cookie-Shop.jpg"
 ## 함께 보면 좋은 게임
 
 - [오리알인 줄 알았는데]({{ '/blog/2026/12/24/kkomurigarden/' | relative_url }})
-- [오로라 스키점프]({{ '/blog/2026/12/24/aurorajump/' | relative_url }})
-- [용암 서핑]({{ '/blog/2026/12/24/lavasurf/' | relative_url }})
+- [국물 사수 배달점프]({{ '/blog/2026/12/24/aurorajump/' | relative_url }})
+- [떡볶이 국물 서핑]({{ '/blog/2026/12/24/lavasurf/' | relative_url }})
 
 ---
 

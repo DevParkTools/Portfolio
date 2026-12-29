@@ -37,7 +37,7 @@ image: "/blog/img/ThunderChain.jpg"
 
 - [벽돌 와르르]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
 - [장기자랑 영상 묻으러 간다]({{ '/blog/2026/12/24/digquest/' | relative_url }})
-- [슬라임 군단]({{ '/blog/2026/12/24/slimearmy/' | relative_url }})
+- [만두 인해전술]({{ '/blog/2026/12/24/slimearmy/' | relative_url }})
 
 ---
 

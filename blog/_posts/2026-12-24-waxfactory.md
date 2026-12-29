@@ -35,7 +35,7 @@ image: "/blog/img/Mini_WaxFactory.jpg"
 ## 함께 보면 좋은 게임
 
 - [통통 별 튀기기]({{ '/blog/2026/12/24/bounceball/' | relative_url }})
-- [거울 레이저]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
+- [가스비 0원 계란프라이]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
 - [블록 쌓기 대결]({{ '/blog/2026/12/24/blockdrop/' | relative_url }})
 
 ---

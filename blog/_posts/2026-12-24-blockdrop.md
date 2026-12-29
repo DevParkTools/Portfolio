@@ -35,8 +35,8 @@ image: "/blog/img/Mini_BlockDrop.jpg"
 ## 함께 보면 좋은 게임
 
 - [정상 도전기]({{ '/blog/2026/12/24/climbdash/' | relative_url }})
-- [행성 충돌]({{ '/blog/2026/12/24/planetmerge/' | relative_url }})
-- [거울 레이저]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
+- [1+1 장바구니]({{ '/blog/2026/12/24/planetmerge/' | relative_url }})
+- [가스비 0원 계란프라이]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
 
 ---
 

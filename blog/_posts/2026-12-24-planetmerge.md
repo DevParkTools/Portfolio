@@ -1,41 +1,41 @@
 ---
-title: "행성 충돌 - 웹 퍼즐 게임 (Planet Crash)"
-heading: "행성 충돌 (Planet Crash)"
-description: "같은 행성을 합쳐 태양까지 키우는 3D 퍼즐입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
-game: "행성 충돌"
+title: "1+1 장바구니 - 웹 퍼즐 게임 (Buy One Get One Cart)"
+heading: "1+1 장바구니 (Buy One Get One Cart)"
+description: "같은 식재료를 합쳐 수박까지 키우는 3D 퍼즐입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+game: "1+1 장바구니"
 game_url: "https://devparktools.github.io/PlanetMerge/"
 genre: "퍼즐"
 platform: "Web"
 image: "/blog/img/PlanetMerge.jpg"
 ---
 
-행성 충돌은 같은 행성을 합쳐 태양까지 키우는 3D 퍼즐입니다.
+'1+1 장바구니'는 같은 식재료를 합쳐 수박까지 키우는 3D 퍼즐입니다.
 
-![행성 충돌 퍼즐 게임 화면]({{ '/blog/img/PlanetMerge.jpg' | relative_url }})
+![1+1 장바구니 퍼즐 게임 화면]({{ '/blog/img/PlanetMerge.jpg' | relative_url }})
 
-## 행성 충돌 주요 특징
+## 1+1 장바구니 주요 특징
 
-- 같은 행성끼리 부딪혀 더 큰 행성을 만듭니다
+- 같은 식재료끼리 부딪쳐 더 큰 식재료를 만듭니다
 - 100개 스테이지가 있습니다
 - 10종의 보스가 나옵니다
 
-## 행성 충돌 플레이 방법
+## 1+1 장바구니 플레이 방법
 
 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 퍼즐입니다.
 
-[행성 충돌 바로 가기](https://devparktools.github.io/PlanetMerge/)
+[1+1 장바구니 바로 가기](https://devparktools.github.io/PlanetMerge/)
 
-## 행성 충돌 조작법과 공략 팁
+## 1+1 장바구니 조작법과 공략 팁
 
-같은 행성끼리 합쳐 더 큰 행성을 만들고, 태양까지 키우는 3D 퍼즐입니다.
+같은 식재료끼리 합쳐 더 큰 식재료를 만들고, 수박까지 키우는 3D 퍼즐입니다.
 
-- 큰 행성은 한쪽에 모아 두면 공간 관리가 쉽습니다
+- 큰 식재료는 한쪽에 모아 두면 공간 관리가 쉽습니다
 - 연쇄로 합치면 점수가 더 오릅니다
 - 폭탄 같은 아이템을 위기 때 씁니다
 
 ## 함께 보면 좋은 게임
 
-- [거울 레이저]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
+- [가스비 0원 계란프라이]({{ '/blog/2026/12/24/mirrorbeam/' | relative_url }})
 - [블록 쌓기 대결]({{ '/blog/2026/12/24/blockdrop/' | relative_url }})
 - [정상 도전기]({{ '/blog/2026/12/24/climbdash/' | relative_url }})
 
@@ -43,20 +43,20 @@ image: "/blog/img/PlanetMerge.jpg"
 
 ## English
 
-### Planet Crash
+### Buy One Get One Cart
 
-A 3D puzzle where you merge identical planets until you reach the Sun.
+A 3D puzzle where you merge identical groceries until you get a watermelon.
 
-- Collide matching planets to make bigger ones
+- Collide matching groceries to make bigger ones
 - 100 stages
 - 10 bosses
 
 #### Controls and tips
 
-Merge matching planets into bigger ones until you reach the Sun.
+Merge matching groceries into bigger ones until you get a watermelon.
 
-- Keep large planets on one side to save space
+- Keep large items on one side to save space
 - Chain merges score more
 - Save items such as bombs for emergencies
 
-[Play Planet Crash](https://devparktools.github.io/PlanetMerge/)
+[Play Buy One Get One Cart](https://devparktools.github.io/PlanetMerge/)

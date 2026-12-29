@@ -35,9 +35,9 @@ image: "/blog/img/Mini_BeltFighter.jpg"
 
 ## 함께 보면 좋은 게임
 
-- [드래곤 비행]({{ '/blog/2026/12/24/dragonride/' | relative_url }})
+- [용사장 직화구이]({{ '/blog/2026/12/24/dragonride/' | relative_url }})
 - [등불 기사]({{ '/blog/2026/12/24/lanternknight/' | relative_url }})
-- [무지개 물감 폭탄]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
+- [두부 도시 양념 폭격]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
 
 ---
 

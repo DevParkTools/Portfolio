@@ -36,7 +36,7 @@ image: "/blog/img/Mini_ArmCannon.jpg"
 ## 함께 보면 좋은 게임
 
 - [던전 주먹왕]({{ '/blog/2026/12/24/beltfighter/' | relative_url }})
-- [드래곤 비행]({{ '/blog/2026/12/24/dragonride/' | relative_url }})
+- [용사장 직화구이]({{ '/blog/2026/12/24/dragonride/' | relative_url }})
 - [등불 기사]({{ '/blog/2026/12/24/lanternknight/' | relative_url }})
 
 ---
