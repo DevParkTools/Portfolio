@@ -210,7 +210,8 @@ display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overf
 .games.featured { margin-bottom: 18px; }
 .sec-web { margin-top: 6px; }
 .kits { margin-top: 18px; }
-.kits .games.cards .game .shot { aspect-ratio: 3 / 2; height: auto; }
+.kits .games.cards .game .shot { aspect-ratio: 63 / 50; height: auto; }
+.kit-sub { margin: 14px 0 8px; font-size: 0.9rem; font-weight: 800; }
 .kits a.game { text-decoration: none; color: inherit; }
 .more-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .more { display: block; padding: 11px 6px; border-radius: 12px; background: var(--chip); text-align: center; font-size: 0.82rem; font-weight: 700; }
@@ -5194,28 +5195,24 @@ b.appendChild(el("span", "tag " + k, w.tag));
 return b;
 }
 
-const KITS = [{"slug": "puzzle-collection", "name": "Puzzle Collection Kit", "store": "430772", "ko": "오프라인 퍼즐 38종을 한 프로젝트에", "en": "38 offline puzzle games in one project", "ja": "38種のオフラインパズルを1つのプロジェクトに", "zh": "38款离线益智游戏合为一个项目"}, {"slug": "tower-defense", "name": "Tower Defense Kit", "store": "435304", "ko": "길·미로·합치기 3가지 모드의 타워 디펜스", "en": "Tower defense with path, maze and merge modes", "ja": "道・迷路・合体の3モードのタワーディフェンス", "zh": "路线、迷宫、合成三种模式的塔防"}, {"slug": "brick-ball", "name": "Brick Ball Kit", "store": "431464", "ko": "벽돌깨기, 볼 슈터, 핀 드롭 로그라이트", "en": "Brick breaker, ball shooter and pin drop roguelite", "ja": "ブロック崩し、ボールシューター、ピンドロップ", "zh": "打砖块、弹球射击与弹珠肉鸽"}, {"slug": "horde-survivor", "name": "Horde Survivor Kit", "store": "431742", "ko": "진화 무기와 보스가 있는 서바이버 게임", "en": "Survivors game with evolving weapons and bosses", "ja": "進化する武器とボスのサバイバーゲーム", "zh": "含进化武器与首领的幸存者游戏"}, {"slug": "town-tycoon", "name": "Town Tycoon Kit", "store": "435050", "ko": "마을을 키우는 타이쿤 게임", "en": "Tycoon game where you grow a town", "ja": "町を育てるタイクーンゲーム", "zh": "经营小镇的大亨游戏"}, {"slug": "coloring", "name": "Coloring Kit", "store": "", "ko": "색칠 게임 5종과 그림 250점", "en": "Five coloring games with 250 pictures", "ja": "塗り絵ゲーム5種と絵250点", "zh": "5种涂色游戏与250幅图"}, {"slug": "endless-runner", "name": "Endless Runner Kit", "store": "", "ko": "3레인 엔드리스 러너", "en": "Three lane endless runner", "ja": "3レーンのエンドレスランナー", "zh": "三车道无尽跑酷"}, {"slug": "idle-fishing", "name": "Idle Fishing Kit", "store": "", "ko": "방치형 낚시 게임", "en": "Idle fishing game", "ja": "放置系の釣りゲーム", "zh": "放置钓鱼游戏"}, {"slug": "card-roguelite", "name": "Card Roguelite Kit", "store": "", "ko": "덱을 만들며 올라가는 카드 로그라이트", "en": "Deck building card roguelite", "ja": "デッキ構築カードローグライト", "zh": "构筑卡组的卡牌肉鸽"}, {"slug": "potion-workshop", "name": "Potion Workshop Kit", "store": "", "ko": "물약을 만들어 파는 가게 경영", "en": "Brew potions and run the shop", "ja": "ポーションを作って売るお店経営", "zh": "调制药水的店铺经营"}, {"slug": "metro-builder", "name": "Metro Builder Kit", "store": "", "ko": "지하철 노선을 그리는 퍼즐 경영", "en": "Draw metro lines and run the trains", "ja": "地下鉄の路線を引くパズル経営", "zh": "规划地铁线路的益智经营"}, {"slug": "snack-stall", "name": "Snack Stall Kit", "store": "", "ko": "요리해서 내는 분식집 경영", "en": "Cook and serve in your snack shop", "ja": "料理して出す屋台経営", "zh": "做菜上菜的小吃店经营"}];
+const KITS = [{"slug": "puzzle-collection-kit", "name": "Puzzle Collection Kit", "store": "430772", "ko": "오프라인 퍼즐 38종을 한 프로젝트에", "en": "38 offline puzzle games in one project", "ja": "38種のオフラインパズルを1つのプロジェクトに", "zh": "38款离线益智游戏合为一个项目"}, {"slug": "tower-defense-kit", "name": "Tower Defense Kit", "store": "435304", "ko": "길·미로·합치기 3가지 모드의 타워 디펜스", "en": "Tower defense with path, maze and merge modes", "ja": "道・迷路・合体の3モードのタワーディフェンス", "zh": "路线、迷宫、合成三种模式的塔防"}, {"slug": "brick-ball-kit", "name": "Brick Ball Kit", "store": "431464", "ko": "벽돌깨기, 볼 슈터, 핀 드롭 로그라이트", "en": "Brick breaker, ball shooter and pin drop roguelite", "ja": "ブロック崩し、ボールシューター、ピンドロップ", "zh": "打砖块、弹球射击与弹珠肉鸽"}, {"slug": "horde-survivor-kit", "name": "Horde Survivor Kit", "store": "431742", "ko": "진화 무기와 보스가 있는 서바이버 게임", "en": "Survivors game with evolving weapons and bosses", "ja": "進化する武器とボスのサバイバーゲーム", "zh": "含进化武器与首领的幸存者游戏"}, {"slug": "town-tycoon-kit", "name": "Town Tycoon Kit", "store": "435050", "ko": "마을을 키우는 타이쿤 게임", "en": "Tycoon game where you grow a town", "ja": "町を育てるタイクーンゲーム", "zh": "经营小镇的大亨游戏"}, {"slug": "card-roguelite-kit", "name": "Card Roguelite Kit", "store": "438786", "ko": "덱을 만들며 올라가는 카드 로그라이트", "en": "Deck building card roguelite", "ja": "デッキ構築カードローグライト", "zh": "构筑卡组的卡牌肉鸽"}, {"slug": "coloring-kit", "name": "Coloring Kit", "store": "434874", "ko": "색칠 게임 5종과 그림 250점", "en": "Five coloring games with 250 pictures", "ja": "塗り絵ゲーム5種と絵250点", "zh": "5种涂色游戏与250幅图"}, {"slug": "endless-runner-kit", "name": "Endless Runner Kit", "store": "", "ko": "3레인 엔드리스 러너", "en": "Three lane endless runner", "ja": "3レーンのエンドレスランナー", "zh": "三车道无尽跑酷"}, {"slug": "idle-fishing-kit", "name": "Idle Fishing Kit", "store": "", "ko": "방치형 낚시 게임", "en": "Idle fishing game", "ja": "放置系の釣りゲーム", "zh": "放置钓鱼游戏"}, {"slug": "potion-workshop-kit", "name": "Potion Workshop Kit", "store": "", "ko": "물약을 만들어 파는 가게 경영", "en": "Brew potions and run the shop", "ja": "ポーションを作って売るお店経営", "zh": "调制药水的店铺经营"}, {"slug": "metro-builder-kit", "name": "Metro Builder Kit", "store": "", "ko": "지하철 노선을 그리는 퍼즐 경영", "en": "Draw metro lines and run the trains", "ja": "地下鉄の路線を引くパズル経営", "zh": "规划地铁线路的益智经营"}, {"slug": "snack-stall-kit", "name": "Snack Stall Kit", "store": "", "ko": "요리해서 내는 분식집 경영", "en": "Cook and serve in your snack shop", "ja": "料理して出す屋台経営", "zh": "做菜上菜的小吃店经营"}, {"slug": "cozy-tidy-kit", "name": "Cozy Tidy Kit", "store": "", "ko": "방 6개, 120레벨의 정리 정돈 퍼즐", "en": "Tidy-up puzzle with 6 rooms and 120 levels", "ja": "6部屋・120レベルの片付けパズル", "zh": "6个房间、120关的整理收纳益智游戏"}];
+const VFX = [{"slug": "weather-vfx-pack", "name": "Weather VFX Pack", "store": "330553", "ko": "비·눈·폭풍·오로라 날씨 이펙트 100종", "en": "100 weather effects: rain, snow, storm and aurora", "ja": "雨・雪・嵐・オーロラの天候エフェクト100種", "zh": "雨、雪、风暴、极光等100种天气特效"}, {"slug": "puzzle-tile-burst", "name": "Puzzle Tile Burst", "store": "357008", "ko": "매치3 타일 이펙트 100종과 플레이 데모", "en": "100 match-3 tile effects with a playable demo", "ja": "マッチ3タイルのエフェクト100種とプレイデモ", "zh": "100种三消方块特效，附可玩演示"}, {"slug": "elemental-vfx-pack", "name": "Elemental VFX Pack", "store": "435042", "ko": "불·얼음·물·자연 이펙트 200종", "en": "200 fire, ice, water and nature effects", "ja": "炎・氷・水・自然のエフェクト200種", "zh": "200种火、冰、水、自然特效"}, {"slug": "game-feedback-vfx-pack", "name": "Game Feedback VFX Pack", "store": "435292", "ko": "상태·이모트·보상 이펙트 107종", "en": "107 status, emote and reward effects", "ja": "状態・エモート・報酬のエフェクト107種", "zh": "107种状态、表情、奖励特效"}, {"slug": "combat-action-vfx-pack", "name": "Combat Action VFX Pack", "store": "431738", "ko": "전투·SF·먼지 이펙트 90종", "en": "90 combat, sci-fi and dust effects", "ja": "戦闘・SF・土煙のエフェクト90種", "zh": "90种战斗、科幻、尘土特效"}, {"slug": "cosmic-vfx-pack", "name": "Cosmic VFX Pack", "store": "438506", "ko": "별·공허·행성 이펙트 90종", "en": "90 star, void and planet effects", "ja": "星・虚空・惑星のエフェクト90種", "zh": "90种星辰、虚空、行星特效"}, {"slug": "fantasy-spell-vfx-pack", "name": "Fantasy Spell VFX Pack", "store": "438530", "ko": "마법·신성·암흑 이펙트 90종", "en": "90 magic, holy and dark effects", "ja": "魔法・神聖・闇のエフェクト90種", "zh": "90种魔法、神圣、黑暗特效"}, {"slug": "racing-vfx-pack", "name": "Racing VFX Pack", "store": "438588", "ko": "드리프트·부스트·충돌 이펙트 90종", "en": "90 drift, boost and crash effects", "ja": "ドリフト・ブースト・衝突のエフェクト90種", "zh": "90种漂移、加速、碰撞特效"}, {"slug": "cooking-vfx-pack", "name": "Cooking VFX Pack", "store": "", "ko": "요리·음식 이펙트 120종과 주방 게임", "en": "120 cooking and food effects with a kitchen game", "ja": "料理・食べ物のエフェクト120種とキッチンゲーム", "zh": "120种烹饪与食物特效，附厨房小游戏"}, {"slug": "hit-reactor", "name": "Hit Reactor", "store": "", "ko": "캐릭터가 맞고 비틀거리고 넘어지는 피격 반응 도구", "en": "Tool that makes characters flinch, stagger and fall when hit", "ja": "攻撃を受けたキャラがよろけて倒れるリアクションツール", "zh": "让角色受击后踉跄、倒地的反应工具"}];
 const KIT_TEXT = {
-ko: { head: "🧩 유니티 에셋 (SPNK Games)", hint: "에셋스토어용으로 만든 게임 템플릿이에요. 웹에서 바로 해 볼 수 있어요", demo: "▶ 웹 데모", store: "에셋스토어" },
-en: { head: "🧩 Unity assets (SPNK Games)", hint: "Game templates made for the Asset Store. Try each one in your browser", demo: "▶ Web demo", store: "Asset Store" },
-ja: { head: "🧩 Unityアセット (SPNK Games)", hint: "アセットストア向けのゲームテンプレートです。ブラウザで試せます", demo: "▶ Webデモ", store: "Asset Store" },
-zh: { head: "🧩 Unity资源 (SPNK Games)", hint: "为 Asset Store 制作的游戏模板，可在浏览器中试玩", demo: "▶ 网页演示", store: "Asset Store" }
+ko: { head: "🧩 유니티 에셋 (SPNK Games)", hint: "에셋스토어용으로 만든 게임 템플릿과 이펙트 팩이에요. 웹에서 바로 해 볼 수 있어요", kits: "게임 템플릿", vfx: "이펙트·도구", demo: "▶ 웹 데모", store: "에셋스토어" },
+en: { head: "🧩 Unity assets (SPNK Games)", hint: "Game templates and effect packs made for the Asset Store. Try each one in your browser", kits: "Game templates", vfx: "Effects & tools", demo: "▶ Web demo", store: "Asset Store" },
+ja: { head: "🧩 Unityアセット (SPNK Games)", hint: "アセットストア向けのゲームテンプレートとエフェクトパックです。ブラウザで試せます", kits: "ゲームテンプレート", vfx: "エフェクト・ツール", demo: "▶ Webデモ", store: "Asset Store" },
+zh: { head: "🧩 Unity资源 (SPNK Games)", hint: "为 Asset Store 制作的游戏模板和特效包，可在浏览器中试玩", kits: "游戏模板", vfx: "特效与工具", demo: "▶ 网页演示", store: "Asset Store" }
 };
 
-function buildKits() {
-const lang = document.documentElement.lang.slice(0, 2);
-const key = KIT_TEXT[lang] ? lang : "en";
-const t = KIT_TEXT[key];
-const box = el("div", "kits");
-box.appendChild(el("h3", "sec-head", t.head));
-box.appendChild(el("p", "hint", t.hint));
+function addKitGrid(box, list, title, t, key) {
+box.appendChild(el("h4", "kit-sub", title + " " + list.length));
 const grid = el("div", "games cards");
-for (let i = 0; i < KITS.length; i++) {
-const k = KITS[i];
+for (let i = 0; i < list.length; i++) {
+const k = list[i];
 const cell = el("div", "game-cell");
-const card = link("https://spnk-games.itch.io/" + k.slug + "-kit-webgl-demo", "game card playable", "");
+const card = link("https://spnk-games.itch.io/" + k.slug + "-webgl-demo", "game card playable", "");
 const shot = el("span", "shot");
-const pic = img("assets/kits/" + k.slug + ".jpg", null, k.name, 400, 267, BOX_FALLBACK);
+const pic = img("assets/kits/" + k.slug + ".jpg", null, k.name, 570, 452, BOX_FALLBACK);
 pic.loading = "lazy";
 shot.appendChild(pic);
 card.appendChild(shot);
@@ -5227,6 +5224,17 @@ if (k.store) cell.appendChild(link("https://assetstore.unity.com/packages/packag
 grid.appendChild(cell);
 }
 box.appendChild(grid);
+}
+
+function buildKits() {
+const lang = document.documentElement.lang.slice(0, 2);
+const key = KIT_TEXT[lang] ? lang : "en";
+const t = KIT_TEXT[key];
+const box = el("div", "kits");
+box.appendChild(el("h3", "sec-head", t.head));
+box.appendChild(el("p", "hint", t.hint));
+addKitGrid(box, KITS, t.kits, t, key);
+addKitGrid(box, VFX, t.vfx, t, key);
 return box;
 }
 
