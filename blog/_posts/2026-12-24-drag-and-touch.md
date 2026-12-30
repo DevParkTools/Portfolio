@@ -6,12 +6,12 @@ game: "드래그 앤 터치"
 game_url: "https://play.google.com/store/apps/details?id=com.unity3d.toucharcade"
 genre: "퍼즐"
 platform: "Android"
-image: "https://play-lh.googleusercontent.com/nRd-5sCBjVhzsHcDf9ecIPNI5a_VK9RRz1m07JWJbvzmhDpfaPaqPrgnwjaWGDroYFSbQdwXiOG3svCWNeRkHg=w526"
+image: "https://play-lh.googleusercontent.com/pcsb/AEecphZhOt5hEjVN1a-ywUFS8Twg0Ru3_4jOw9_k712A0a7WX-gOTS6gF2Kck2hmQIFY-y75tgJXniDOJravZ0S-oXrRVegdweg=w526"
 ---
 
 드래그 앤 터치는 터치와 드래그만으로 하는 두뇌 미니게임 8종 모음입니다.
 
-![드래그 앤 터치 퍼즐 게임 화면](https://play-lh.googleusercontent.com/nRd-5sCBjVhzsHcDf9ecIPNI5a_VK9RRz1m07JWJbvzmhDpfaPaqPrgnwjaWGDroYFSbQdwXiOG3svCWNeRkHg=w526)
+![드래그 앤 터치 퍼즐 게임 화면](https://play-lh.googleusercontent.com/pcsb/AEecphZhOt5hEjVN1a-ywUFS8Twg0Ru3_4jOw9_k712A0a7WX-gOTS6gF2Kck2hmQIFY-y75tgJXniDOJravZ0S-oXrRVegdweg=w526)
 
 ## 드래그 앤 터치 주요 특징
 

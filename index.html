@@ -1913,6 +1913,22 @@ icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F200
 url: "https://devparktools.github.io/Mini_StarFleet/"
 },
 {
+name: "신화 대전",
+genre: "전략",
+tag: "NEW",
+desc: "관우와 토르가 맞붙으면 누가 이길까? 신화 속 부대를 배치해 성을 무너뜨리는 실시간 전략 디펜스.",
+icon: "https://play-lh.googleusercontent.com/pcsb/AEecphaxZeP_Y_qRgpGyTlVvYgbgLIWlG0lx6tLnNZsHdkSv9uvpGO9cFBjY9TpPi8jAJtBid1RIAoL2MD29AbHzBRCdG9qtUas=s128",
+stores: [{ label: "구글 플레이", url: "https://play.google.com/store/apps/details?id=com.spnk.mythbattle" }]
+},
+{
+name: "오공의 모험",
+genre: "액션",
+tag: "NEW",
+desc: "손오공, 관우, 토르가 한 팀으로! 세 신화를 넘나드는 도트 횡스크롤 액션 모험.",
+icon: "https://play-lh.googleusercontent.com/pcsb/AEecphZlQUFgyM4ZLosuU4oT0L-nidyvY4RAM4bpHjx27LjcNs2jTaDoD9o0ss2lJEzsMLvOSfG0c9Oc7W5hDdoiXfQHwGvv3vQ8=s128",
+stores: [{ label: "구글 플레이", url: "https://play.google.com/store/apps/details?id=com.spnk.wukongadventure" }]
+},
+{
 name: "던전 앞 잡화점",
 genre: "시뮬레이션",
 desc: "던전 앞 작은 노점을 전설의 상점으로! 출퇴근길 10분 도트 경영 시뮬레이션.",
@@ -2205,6 +2221,8 @@ descs: [
 "A metroidvania: grab a plunger and head into the sewers to find the source of the neighborhood stink.",
 "A date-course recommendation roulette app you can use right in your browser.",
 "A mini real-time strategy game: turtle ships in space fend off alien octopuses stealing brass bowls.",
+"Who wins when Guan Yu meets Thor? Deploy mythical troops and bring down the castle in this real-time strategy defense game.",
+"Wukong, Guan Yu and Thor team up! A pixel side-scrolling action adventure across three mythologies.",
 "Turn a tiny stall outside the dungeon into a legendary shop! A 10-minute pixel shop-management sim for your commute.",
 "A deck-building roguelike where you inscribe runes with element cards and trigger fusions. Climb the Tower of Stars with six classes.",
 "Build towers and lead your heroes to defend the kingdom from the oncoming enemy waves!",
@@ -2975,6 +2993,8 @@ descs: [
 "ラバーカップを手に、町内の悪臭の元を探して下水道へ降りる探索アクション。",
 "ブラウザですぐ使える、デートコースをルーレットで選ぶアプリ。",
 "真鍮の器を盗む宇宙タコを亀甲船で食い止めるミニリアルタイム戦略ゲーム。",
+"関羽とトールが戦ったら勝つのはどっち？神話の部隊を配置して城を崩すリアルタイム戦略ディフェンス。",
+"孫悟空、関羽、トールがひとつのチームに！三つの神話を駆けるドット横スクロールアクションアドベンチャー。",
 "ダンジョン前の小さな屋台を伝説のお店に育てよう！通勤時間に10分で遊べるドット経営シミュレーション。",
 "属性カードでルーンを刻み、融合を炸裂させるデッキ構築ローグライク。6つの職業で星の塔を登ろう。",
 "タワーを建て、英雄を率いて、押し寄せる敵から王国を守れ！",
@@ -3745,6 +3765,8 @@ descs: [
 "拿起马桶搋，下到下水道寻找小区恶臭源头的探索动作游戏。",
 "在浏览器中即可使用的约会路线推荐轮盘应用。",
 "驾驶龟船抵御偷铜碗的外星章鱼的迷你即时战略游戏。",
+"关羽对上托尔，谁会赢？部署神话部队、攻破城堡的即时战略防御游戏。",
+"孙悟空、关羽、托尔组成一队！穿越三大神话的像素横版动作冒险。",
 "把地下城前的小摊打造成传说中的商店！通勤路上10分钟的像素经营模拟游戏。",
 "用元素卡牌刻下符文并引爆融合的构筑类Roguelike。选择六种职业登上星之塔。",
 "建造防御塔，率领英雄，守护王国抵御汹涌而来的敌人！",
@@ -4580,7 +4602,7 @@ if (partial) return tr || [];
 return tr && tr.length === base.length ? tr : base;
 }
 
-const NAME_EN = {"팝콘 30알 대탈출":"30 Kernels Escape","염소 박치기":"Headbutt Goat","국물 사수 배달점프":"Don't Spill the Soup","가스비 0원 계란프라이":"Zero Gas Bill Fried Egg","두부 도시 양념 폭격":"Tofu City Seasoning Strike","만두 인해전술":"Dumpling Stampede","떡볶이 국물 서핑":"Tteokbokki Surfing","1+1 장바구니":"Buy One Get One Cart","용사장 직화구이":"Dragon's Flame Grill","새벽 3시 모기 전쟁":"3 AM Mosquito War","고양이 꾹꾹이 빵집":"Kneading Cat Bakery","음치 당나귀 합창단":"Tone-Deaf Donkey Choir","오리알인 줄 알았는데":"That's Not a Duck","쇠똥구리 감정소":"Dung Beetle Appraisals","토끼와 거북이 2차전":"Hare vs Tortoise: Rematch","고백 대행 응원단":"Confession Cheer Squad","층간소음 중재위원회":"Noisy Neighbor Mediator","뒷산인데 풀장비":"Full Gear, Tiny Hill","커플 천국 물폭탄":"Couples Get Soaked","몇 세트 남으셨어요":"How Many Sets Left?","세자 저하가 가출하셨다":"The Runaway Crown Prince","돼지우리 내 방":"My Room Is a Dungeon","이 냄새 어디서 나요":"What's That Smell?","이삿짐 다 들어간다":"It'll All Fit","명절 잔소리 폭격":"Holiday Nagging Barrage","바퀴벌레 나왔다":"There's a Roach!","때밀이 대포":"Scrub Cannon","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","리모컨 쟁탈전":"Remote Control Rumble","운동장 찜 전쟁":"Recess Turf War","탑승 마감 5분 전":"Gate Closes in 5","조선 우주 수군":"Joseon Space Navy","바닥은 용암이다":"The Floor Is Lava","개학 전날 밤":"Night Before School","외계인의 지구 생물 도감":"Alien Field Guide to Earth","회의가 500년째":"The 500-Year Meeting","2차 가자는 부장님":"No Second Round, Boss","새 대표님은 닭입니다":"Our New CEO Is a Chicken","사원증 놓고 왔다":"I Forgot My ID Badge","빈자리 하나 남았다":"One Seat Left","화장실 전 층 점검 중":"Every Restroom Is Closed","커피 되기 싫은 물방울":"Don't Brew Me","법카가 땅에 묻혔다":"Buried Company Card","장기자랑 영상 묻으러 간다":"Bury the Talent Show Tape"};
+const NAME_EN = {"신화 대전":"Myth Battle","오공의 모험":"Wukong Adventure","팝콘 30알 대탈출":"30 Kernels Escape","염소 박치기":"Headbutt Goat","국물 사수 배달점프":"Don't Spill the Soup","가스비 0원 계란프라이":"Zero Gas Bill Fried Egg","두부 도시 양념 폭격":"Tofu City Seasoning Strike","만두 인해전술":"Dumpling Stampede","떡볶이 국물 서핑":"Tteokbokki Surfing","1+1 장바구니":"Buy One Get One Cart","용사장 직화구이":"Dragon's Flame Grill","새벽 3시 모기 전쟁":"3 AM Mosquito War","고양이 꾹꾹이 빵집":"Kneading Cat Bakery","음치 당나귀 합창단":"Tone-Deaf Donkey Choir","오리알인 줄 알았는데":"That's Not a Duck","쇠똥구리 감정소":"Dung Beetle Appraisals","토끼와 거북이 2차전":"Hare vs Tortoise: Rematch","고백 대행 응원단":"Confession Cheer Squad","층간소음 중재위원회":"Noisy Neighbor Mediator","뒷산인데 풀장비":"Full Gear, Tiny Hill","커플 천국 물폭탄":"Couples Get Soaked","몇 세트 남으셨어요":"How Many Sets Left?","세자 저하가 가출하셨다":"The Runaway Crown Prince","돼지우리 내 방":"My Room Is a Dungeon","이 냄새 어디서 나요":"What's That Smell?","이삿짐 다 들어간다":"It'll All Fit","명절 잔소리 폭격":"Holiday Nagging Barrage","바퀴벌레 나왔다":"There's a Roach!","때밀이 대포":"Scrub Cannon","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","리모컨 쟁탈전":"Remote Control Rumble","운동장 찜 전쟁":"Recess Turf War","탑승 마감 5분 전":"Gate Closes in 5","조선 우주 수군":"Joseon Space Navy","바닥은 용암이다":"The Floor Is Lava","개학 전날 밤":"Night Before School","외계인의 지구 생물 도감":"Alien Field Guide to Earth","회의가 500년째":"The 500-Year Meeting","2차 가자는 부장님":"No Second Round, Boss","새 대표님은 닭입니다":"Our New CEO Is a Chicken","사원증 놓고 왔다":"I Forgot My ID Badge","빈자리 하나 남았다":"One Seat Left","화장실 전 층 점검 중":"Every Restroom Is Closed","커피 되기 싫은 물방울":"Don't Brew Me","법카가 땅에 묻혔다":"Buried Company Card","장기자랑 영상 묻으러 간다":"Bury the Talent Show Tape"};
 
 function localize(lang) {
 LANG = lang;
@@ -5082,6 +5104,8 @@ return false;
 const SHOTS = new Set(["Mini_ArenaDuo","AuroraJump","Chewy-Cookie-Shop","ColorBomb","CrystalPinball","DragonRide","GlassBreak","LavaSurf","Mini_AnimalChoir","Mini_ArmCannon","Mini_BeltFighter","Mini_BlockDrop","Mini_BounceBall","Mini_BrickBreaker","Mini_CheerRhythm","Mini_ClimbDash","Mini_CommuteBrawl","Mini_CommuteWar","Mini_DatingApp","Mini_DeepDelve","Mini_DigQuest","Mini_DropletDepths","Mini_HeroRTS","Mini_KkomuriGarden","Mini_LanternKnight","Mini_MondayBreaker","Mini_MonsterQuest","Mini_NightShiftCastle","Mini_OvertimeDungeon","Mini_RageMaze","Mini_RunGun","Mini_SideBySideRun","Mini_SkyAce","Mini_SoulStory","Mini_SpeedRunner","Mini_StarFleet","Mini_StudyTimer","Mini_SwordAdventure","Mini_VersusFighter","Mini_Voca","Mini_WaterBalloon","Mini_WaxFactory","MirrorBeam","MoonDate","PlanetMerge","SlimeArmy","ThunderChain"]);
 
 const GP_SHOTS = {
+mythbattle: ["pcsb/AEecphZXm7PCFcMydj6qhDhZE4TFGk6_wuGZtfv69UFxqtIExmtN19ip1cWmeAGFjrdDGTVcY25C5KAVSKvXzXor1hDOJHXvrC4", "pcsb/AEecphYdQmrkvWvHS1U2rNgcoDVu_HWeqEAawFmUbVb7UOOo2-uJjemkPd7JOfm8guRTQS3ApwabYZLqTtvqRVzHMOP2vCSTp4Y", "pcsb/AEecphZu9CSbdnTsV-ZlLXog2pcspoVRIL3znA_66FHTpNx9yYAQkkZ_mYmM2hqtUwdSklGyAXE4OVopMmIH6cFondYQpW4I3mk"],
+wukongadventure: ["pcsb/AEecphZukkPKnxCPCBgCplguayv4GJgKEK31kAojgwKqNedUK3I2CBW6mudRgcDuvHR7FtdJWJhylcNDkO74rZI9ycmRnlF9F-M", "pcsb/AEecphZCM63_w0g6dDHTTKvM5dU5-wc9dIXwyQ0f5iYrd-3enTV_JeaE7KUkJ_ueL1K3YMoMEVLuDVpYYckRmGbEyoktdBIM18g", "pcsb/AEecphajeiGk3Po2linImvM79hWUb-O2EGOZmbaYw34TB42MhXWTYxIimD3eYtpsZY7U16aOn7ZFLRwg-6OaHSV9nHaB0wohKwA"],
 windchess: ["pcsb/AEecphZOwLoyLAYidYPjrDx4eSZHVfwkwvsSMrs4jlWikFD9Jw7Db9fpak1i0jtBveo14KGdUX3zOAV_BLIB1VDJ_ga_1K_T_A", "pcsb/AEecphZ4Su441oRTPYhXB73oJ84VqgFS1oQDAzmji3eNEox5w4_xU84k4u2OkCKQi6S4i2CZDzwG3pNIEvC9a8Oq2Fi9cuR0HoM", "pcsb/AEecphZtmp7NZxRtOFgIfc1ay9JiXXrAwzlg9KbqkEUcYzyptOdZtXDQQXhGKPTqB3UN4hy92K_GAsnUoervcVCeyMF4gs2XhSse"],
 superhardgame: ["pcsb/AEecphYJ7q3eUp-vEuFIRKu0KjfOONwALMq3qwM96ykQ1eLijq8PC4Bo_abNwIZ6LpqcxlRY-xMRPfLutywE5Zm4x0uypK1G4yo", "pcsb/AEecphbbDxwpu5qUmTddgyvqX4zCz3X7k4yaXREFLGz_OlDt0svqzpgPtoGpS-kXy5zp6J0N92C5vT-lryHKV4-k47fMcbU8lCk", "pcsb/AEecpha_Kw3DtKD56ZAT3WBbKQnEqdmLF44a_rnElxaU49OqjzCLZbZ4EQJ6EX5hP5imiLZTii1qhWR7nvq07INUI9TZpGLpb0o0"],
 gosuoflife: ["JksOrHLRwulnsyijgahM1-1HRD1aK8Vlj_bGYALEBrogytAyIdtSqIwfe5mMrPX7xKhECKN5aJZBNdOBGgc6", "SE1GSJ3gM6Zf2cDwOeX0ihTCY15xfpxLbIpMXgr4WsQbS_J2aR7zW0aEMwtvBdMbRfwsFzchYokS0I1xFskjhnU", "TcETIg7EUFyCNli6z66Yy9sjV7B2EvGHBTqM6X5UIPv_I-Txc9tHNENtQjqqE03LJnaTH2BGQufb0WUeIN8eSbY"],
@@ -5092,7 +5116,7 @@ kingdomdefensem: ["c5HLH3RC8U1unBhDaeoCyLUDZGsJkCwxa3fR7z5LlCnRaIKTl_90QpiCD1LlZ
 minesweeper: ["pcsb/AEecpha1KcTNdgL0cRiqqce2rcGx3wUeZ8lp6kb71mfqEbCR_5y4_yU784IawSs8TeFK-w0XFvdq5Cp5Bmu3rQ2GlcMhetySLmRB", "pcsb/AEecphawl-5wpt2DnqHayQ01jUoXTzWRxLwCr-UyoPxsSSYDR0iZZR86jtnzd4MOxn7zhuleWTUBPPzm0UPl_7hzqje17zIWEg", "pcsb/AEecphYUaru0471PxiVTI9y3tpjiwtuyjI0x9o_qXwIZR_47P1xmoF5WFClpsBfYAyHnvGYuqsS68FhD6pV-nhTqWOk9e25s8Aw"],
 runehand: ["exspj5sf31i1APLcLnJN0cc44JiF_rMwRFl_uh-pb7bc74aKTl3psQQcATig64AwrxxrpG3ruwviwTgObFho", "7m6cXxdFEN8822I6ZrOp0G8iwWtZ5KO1iIzWDRenyfVW6AZpf9ILQtGQG012VHIQon293_Cpb6wpeJPjhIMsAw", "av0PIZxForepUxH_EaNR8lhIS6XHWryXQQUQqhepMkxhSgGZVrEDkOclNSMwX_aQ8w80LVETV2gxySTGp7DOyg"],
 doveincity: ["pcsb/AEecphae0a5isEFEpP4d7uVHozCxWWSTuSsZ7AbhU-JJg58JYujJglQcLVTZp5M7FL4pOYaZdX5vbkIH0vw-mbNCo9Vdu0MtMVg", "pcsb/AEecphb1rxkAaMgQ8w1UGfQTijCTyVfQdmGf56JawRCt09jDfBC9LzBY-n8nS7hsf3ZKKcrweuY8A7dFzf5OdDC47ERPjLwYuHU", "pcsb/AEecphaPmW9Gs9qPJto0wEUpIffBy1mqLE_FZM2cVT7e-3zAVw4efkLOu28TsQKg82ymddiHCHwNN3iGD7oZx3oEy0AAGuIVFQ"],
-toucharcade: ["nRd-5sCBjVhzsHcDf9ecIPNI5a_VK9RRz1m07JWJbvzmhDpfaPaqPrgnwjaWGDroYFSbQdwXiOG3svCWNeRkHg", "UUd8pJYuTtlZ9tjtE_XjLhqzEqG78x1wNdG_9yT_2ETFwaHje4q0xZAeXMoHVOI2HI5GvD_VDd7SARDDtBgByg", "oS4CzohE3bSEKDk5f434OyvWqYRo06SR9yjYvgKMkrHEW4MLBqinXr43n44EOg5o_91dQSuKo7YKW2asFzAx3rY"],
+toucharcade: ["pcsb/AEecphZhOt5hEjVN1a-ywUFS8Twg0Ru3_4jOw9_k712A0a7WX-gOTS6gF2Kck2hmQIFY-y75tgJXniDOJravZ0S-oXrRVegdweg", "pcsb/AEecphbyWiNEVM9K-VI63drW38gZQcfxNgwsVa0DwUQ3FozLmg-D2MFU25w9e0v9OnT2JySGQ0g6pfYX7Wl-JaWHv0XmHGeO1LM", "pcsb/AEecphbcpUiisMbAZoaGPx5yNbJ3UyewY5htUeVY-hPpm0CEvfoPU9Y75Cpiuri8rm3aFtZz2lOf4-i8i-5ISy-6GBM_Kk2-8Q"],
 foodtruck: ["pcsb/AEecpha2NkW7m0KNgdonMRGgVuRtosHICldlqFoED9rqq6Aok6Vs2xQsL9BUmwjbeVGYWZJvvx8QjepVwtRzfasRdX9wAiASzQ", "pcsb/AEecphYL8Mk9_V_t_si4jeRcE8sbefOJpNi2UkU9f6QZpdZ3tbHoV6XUIPhvgsgtl9bh050iMzY8xgcyPOhbJo9zBz2DWYMqB5I", "pcsb/AEecphbN--sJ8nwW_Q9bWrjKRBVukORcX4c1f80dlXzzrIJkLal8c1tHt8C7J5GrzP6sGoele1VEO8qOKYEC7VWdr_xicqYRAnI"]
 };
 
