@@ -416,11 +416,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .game.card::after { top: 6px; right: 6px; padding: 2px 6px; border-radius: 999px; background: rgba(255, 255, 255, 0.92); -webkit-background-clip: border-box; background-clip: border-box; }
 .game.card.p-both::after { color: #15803d; }
 .game.card .tag { z-index: 1; }
-.game.card.pinned { grid-column: 1 / -1; display: grid; grid-template-columns: 76px minmax(0, 1fr); column-gap: 12px; row-gap: 4px; align-items: center; justify-items: start; padding: 16px 14px 12px; text-align: left; }
-.game.card.pinned[hidden] { display: none; }
-.game.card.pinned .shot { grid-column: 1; grid-row: 1 / span 4; width: 76px; aspect-ratio: 1; background: none; }
-.game.card.pinned strong, .game.card.pinned .gp-desc { padding: 0; min-height: 0; }
-.game.card.pinned .play-badge { margin-top: 0; }
 .panel [hidden] { display: none !important; }
 .game.card[hidden] { display: none; }
 .btn .ico3d { flex: 0 0 auto; width: 30px; height: 30px; margin-right: 6px; }
@@ -439,13 +434,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .game-cell { display: flex; flex-direction: column; min-width: 0; }
 .game-cell > .game { flex: 1; width: 100%; }
 .game-cell[hidden] { display: none; }
-.game-cell:has(.pinned) { grid-column: 1 / -1; }
 .post-link { padding: 8px 4px 4px; font-size: 0.75rem; text-align: center; color: var(--sub); }
 .game.card .tag, .games .game.card::after { display: none; }
-.game.card.pinned.hero { display: flex; flex-direction: column; align-items: center; padding: 0 0 12px; gap: 5px; text-align: center; }
-.game.card.pinned.hero[hidden] { display: none; }
-.game.card.pinned.hero .shot { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px 10px 0 0; background: var(--chip); }
-.game.card.pinned.hero .gp-desc { padding: 0 12px; }
 .sheet-cta .btn { padding: 0 4px; white-space: nowrap; font-size: 0.82rem; }
 .sheet-cta .btn .ico3d { width: 24px; height: 24px; margin-right: 4px; }
 .top-games { margin-bottom: 12px; }
@@ -461,11 +451,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media (max-width: 400px) { .plat { padding: 0 1px; font-size: 0.7rem; letter-spacing: -0.04em; white-space: nowrap; } }
 @media (max-width: 559px) {
 .games.cards { gap: 6px; }
-.game.card:not(.pinned) { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
-.game.card:not(.pinned) strong { padding: 0 3px; font-size: 0.72rem; line-height: 1.3; }
-.game.card:not(.pinned) .gp-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 4.2em; padding: 0 5px; font-size: 0.6rem; }
-.game.card:not(.pinned)::after { top: 3px; right: 3px; padding: 1px 4px; font-size: 0.42rem; }
-.game.card:not(.pinned) .play-badge { max-width: calc(100% - 6px); white-space: normal; }
+.game.card { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+.game.card strong { padding: 0 3px; font-size: 0.72rem; line-height: 1.3; }
+.game.card .gp-desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 4.2em; padding: 0 5px; font-size: 0.6rem; }
+.game.card::after { top: 3px; right: 3px; padding: 1px 4px; font-size: 0.42rem; }
+.game.card .play-badge { max-width: calc(100% - 6px); white-space: normal; }
 }
 </style>
 <link rel="canonical" href="https://devparktools.github.io/Portfolio/">
@@ -1561,7 +1551,17 @@ name: "탕탕메이플",
 genre: "메이플 월드 · 서바이버",
 desc: "몰려오는 몬스터를 탕탕 쓸어버리는 메이플스토리 월드 서바이버 게임.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fdba74%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f97316%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2226%22%20r%3D%2212%22%20fill%3D%22%23fef3c7%22%2F%3E%3Cpath%20d%3D%22M0%20100Q40%2084%2070%2098T128%2092V128H0Z%22%20fill%3D%22%2365a30d%22%2F%3E%3Cpath%20d%3D%22M64%2018L74%2042L98%2036L86%2058L102%2074L74%2072V98H54V72L26%2074L42%2058L30%2036L54%2042Z%22%20fill%3D%22%23dc2626%22%20stroke%3D%22%237f1d1d%22%20stroke-width%3D%223%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cg%20fill%3D%22%23fff%22%20stroke%3D%22%237c2d12%22%20stroke-width%3D%223%22%3E%3Cellipse%20cx%3D%2224%22%20cy%3D%22100%22%20rx%3D%2213%22%20ry%3D%2210%22%2F%3E%3Cellipse%20cx%3D%22104%22%20cy%3D%22104%22%20rx%3D%2213%22%20ry%3D%2210%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%237c2d12%22%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2298%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%2229%22%20cy%3D%2298%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22102%22%20r%3D%222%22%2F%3E%3Ccircle%20cx%3D%22109%22%20cy%3D%22102%22%20r%3D%222%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M44%2052l-8-4M84%2050l8-6M64%2012v-6%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E",
-url: "https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/"
+url: "https://maplestoryworlds.nexon.com/ko/play/7b2e9497886d4d94bd0f7a1d8610eccf/",
+shot: "https://mod-file.dn.nexoncdn.co.kr/game/7b2e9497886d4d94bd0f7a1d8610eccf/20372001443086861_1798004813328_b5d75054-629a-4f2f-9f22-588669596d94.jpg?s=640x360&t=crop&q=90&f=webp"
+},
+{
+name: "THE LAST SEAT (지하철 출퇴근)",
+genre: "메이플 월드 · 로그라이트",
+tag: "NEW",
+desc: "승객의 몸짓을 읽고 내릴 사람을 맞혀 빈자리를 차지하는 메이플스토리 월드 만원 지하철 게임.",
+icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22%231e293b%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2218%22%20width%3D%2284%22%20height%3D%2284%22%20rx%3D%2216%22%20fill%3D%22%23fef3c7%22/%3E%3Crect%20x%3D%2232%22%20y%3D%2230%22%20width%3D%2264%22%20height%3D%2236%22%20rx%3D%226%22%20fill%3D%22%2364748b%22/%3E%3Cpath%20d%3D%22M64%2030v36%22%20stroke%3D%22%23fef3c7%22%20stroke-width%3D%225%22/%3E%3Ccircle%20cx%3D%2238%22%20cy%3D%2284%22%20r%3D%227%22%20fill%3D%22%23f59e0b%22/%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2284%22%20r%3D%227%22%20fill%3D%22%23f59e0b%22/%3E%3Cpath%20d%3D%22M40%20102l-10%2014M88%20102l10%2014%22%20stroke%3D%22%23f59e0b%22%20stroke-width%3D%226%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E",
+url: "https://maplestoryworlds.nexon.com/ko/play/24c0c745750c4326acaa889e7eda3fbb",
+shot: "https://mod-file.dn.nexoncdn.co.kr/game/24c0c745750c4326acaa889e7eda3fbb/20372001443086861_1798005761110_013adf7f-ea78-4979-b6a5-efd254d9c914.png?s=640x360&t=crop&q=90&f=webp"
 },
 {
 name: "국물 사수 배달점프",
@@ -1624,7 +1624,8 @@ name: "우주 펫 키우기",
 genre: "Roblox · 방치형",
 desc: "알을 부화시켜 펫을 모으고 합성하며 달·화성을 탐험하는 로블록스 우주 펫 게임.",
 icon: "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23312e81%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237c3aed%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2222%22%20r%3D%222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22108%22%20cy%3D%2218%22%20r%3D%222.5%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%22112%22%20cy%3D%2260%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2214%22%20cy%3D%2270%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2234%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2230%22%20r%3D%2214%22%20fill%3D%22%23fbbf24%22%2F%3E%3Cellipse%20cx%3D%2292%22%20cy%3D%2230%22%20rx%3D%2224%22%20ry%3D%225%22%20fill%3D%22none%22%20stroke%3D%22%23fde68a%22%20stroke-width%3D%223%22%20transform%3D%22rotate%28-20%2092%2030%29%22%2F%3E%3Cpath%20d%3D%22M-10%20118Q64%2078%20138%20118V140H-10Z%22%20fill%3D%22%234c1d95%22%2F%3E%3Ccircle%20cx%3D%2230%22%20cy%3D%22108%22%20r%3D%223%22%20fill%3D%22%236d28d9%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22104%22%20r%3D%224%22%20fill%3D%22%236d28d9%22%2F%3E%3Cpath%20d%3D%22M44%2066L40%2044L54%2056ZM84%2066L88%2044L74%2056Z%22%20fill%3D%22%23f9a8d4%22%2F%3E%3Cellipse%20cx%3D%2264%22%20cy%3D%2282%22%20rx%3D%2230%22%20ry%3D%2226%22%20fill%3D%22%23f9a8d4%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2282%22%20r%3D%2234%22%20fill%3D%22%23c7d2fe%22%20opacity%3D%22.22%22%20stroke%3D%22%23e0e7ff%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2253%22%20cy%3D%2280%22%20r%3D%225%22%20fill%3D%22%23312e81%22%2F%3E%3Ccircle%20cx%3D%2275%22%20cy%3D%2280%22%20r%3D%225%22%20fill%3D%22%23312e81%22%2F%3E%3Ccircle%20cx%3D%2255%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2277%22%20cy%3D%2278%22%20r%3D%221.6%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M58%2092Q64%2098%2070%2092%22%20fill%3D%22none%22%20stroke%3D%22%23312e81%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M64%2056V46%22%20stroke%3D%22%23fde68a%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2243%22%20r%3D%224%22%20fill%3D%22%23fde68a%22%2F%3E%3C%2Fsvg%3E",
-url: "https://www.roblox.com/ko/games/118325758250889/unnamed"
+url: "https://www.roblox.com/ko/games/118325758250889/unnamed",
+shot: "https://tr.rbxcdn.com/180DAY-6860903ea57cba3f4d39feb6b06430e9/768/432/Image/Png/noFilter"
 },
 {
 name: "용사장 직화구이",
@@ -2035,6 +2036,7 @@ ui: {
 secGames: "🎮 게임",
 secUtils: "🧰 유틸리티",
 secPlay: "▶ 구글 플레이 출시작",
+secEtc: "🎮 메이플스토리 월드 · 로블록스",
 secWeb: "🌐 웹에서 바로 플레이",
 hintPlay: "스토어에서 받아 즐기는 대표 게임이에요. 카드를 누르면 상세와 스토어 링크가 열려요",
 gpBadge: "구글 플레이 ▶",
@@ -2104,6 +2106,7 @@ ui: {
 secGames: "🎮 Games",
 secUtils: "🧰 Utilities",
 secPlay: "▶ Released on Google Play",
+secEtc: "🎮 MapleStory Worlds · Roblox",
 secWeb: "🌐 Play instantly on the web",
 hintPlay: "My main games, available on the store. Tap a card for details and store links",
 gpBadge: "Google Play ▶",
@@ -2165,7 +2168,7 @@ sold: "{n} sold",
 negotiable: "Negotiable",
 cats: { "전체": "All", "바로 플레이": "Play now", "구글 플레이": "Google Play", "액션": "Action", "RPG·전략": "RPG · Strategy", "퍼즐·캐주얼": "Puzzle · Casual" },
 stores: { "구글 플레이": "Google Play", "스토브 인디": "STOVE Indie", "스팀": "Steam" },
-genres: { "웹": "Web", "AOS": "AOS", "RPG": "RPG", "모험": "Adventure", "전략": "Strategy", "액션": "Action", "리듬": "Rhythm", "플랫포머": "Platformer", "대전": "Versus", "시뮬레이션": "Simulation", "카드": "Card", "아케이드": "Arcade", "보드게임": "Board game", "방치형": "Idle", "퍼즐": "Puzzle", "캐주얼": "Casual", "퀴즈": "Quiz", "메이플 월드": "Maple World", "서바이버": "Survivor", "슈팅": "Shooter", "앱": "App", "학습": "Learning" }
+genres: { "웹": "Web", "AOS": "AOS", "RPG": "RPG", "모험": "Adventure", "전략": "Strategy", "액션": "Action", "리듬": "Rhythm", "플랫포머": "Platformer", "대전": "Versus", "시뮬레이션": "Simulation", "카드": "Card", "아케이드": "Arcade", "보드게임": "Board game", "방치형": "Idle", "퍼즐": "Puzzle", "캐주얼": "Casual", "퀴즈": "Quiz", "메이플 월드": "Maple World", "서바이버": "Survivor", "로그라이트": "Roguelite", "슈팅": "Shooter", "앱": "App", "학습": "Learning" }
 },
 about: [
 { icon: "•", text: "45+ releases on Google Play, App Store, Steam and STOVE Indie" },
@@ -2174,6 +2177,7 @@ about: [
 ],
 descs: [
 "A MapleStory Worlds survivor game where you mow down waves of monsters.",
+"A crowded-subway game on MapleStory Worlds: read the passengers' body language, guess who gets off and grab the seat.",
 "A 3D ski jump where you deliver a bowl of spicy noodle soup without spilling it. 12 courses and 6 tricks.",
 "A 3D puzzle: bend sunlight to fry an egg and save on the gas bill. 200 levels, time attack and a daily puzzle.",
 "A 3D game: the whole city is plain tofu, so bomb it with chili paste and soy sauce.",
@@ -2876,6 +2880,7 @@ ui: {
 secGames: "🎮 ゲーム",
 secUtils: "🧰 ユーティリティ",
 secPlay: "▶ Google Play配信作品",
+secEtc: "🎮 メイプルストーリーワールド · Roblox",
 secWeb: "🌐 Webですぐ遊べる",
 hintPlay: "ストアで配信中の代表作です。カードをタップすると詳細とストアリンクが開きます",
 gpBadge: "Google Play ▶",
@@ -2937,7 +2942,7 @@ sold: "{n}件販売",
 negotiable: "要相談",
 cats: { "전체": "すべて", "바로 플레이": "すぐプレイ", "구글 플레이": "Google Play", "액션": "アクション", "RPG·전략": "RPG・戦略", "퍼즐·캐주얼": "パズル・カジュアル" },
 stores: { "구글 플레이": "Google Play", "스토브 인디": "STOVE Indie", "스팀": "Steam" },
-genres: { "웹": "Web", "AOS": "AOS", "RPG": "RPG", "모험": "アドベンチャー", "전략": "戦略", "액션": "アクション", "리듬": "リズム", "플랫포머": "プラットフォーマー", "대전": "対戦", "시뮬레이션": "シミュレーション", "카드": "カード", "아케이드": "アーケード", "보드게임": "ボードゲーム", "방치형": "放置型", "퍼즐": "パズル", "캐주얼": "カジュアル", "퀴즈": "クイズ", "메이플 월드": "メイプルワールド", "서바이버": "サバイバー", "슈팅": "シューティング", "앱": "アプリ", "학습": "学習" }
+genres: { "웹": "Web", "AOS": "AOS", "RPG": "RPG", "모험": "アドベンチャー", "전략": "戦略", "액션": "アクション", "리듬": "リズム", "플랫포머": "プラットフォーマー", "대전": "対戦", "시뮬레이션": "シミュレーション", "카드": "カード", "아케이드": "アーケード", "보드게임": "ボードゲーム", "방치형": "放置型", "퍼즐": "パズル", "캐주얼": "カジュアル", "퀴즈": "クイズ", "메이플 월드": "メイプルワールド", "서바이버": "サバイバー", "로그라이트": "ローグライト", "슈팅": "シューティング", "앱": "アプリ", "학습": "学習" }
 },
 about: [
 { icon: "•", text: "Google Play・App Store・Steam・STOVE Indieで45本以上リリース" },
@@ -2946,6 +2951,7 @@ about: [
 ],
 descs: [
 "押し寄せるモンスターを一掃する、メイプルストーリーワールドのサバイバーゲーム。",
+"乗客のしぐさから降りる人を見抜いて空席を取る、メイプルストーリーワールドの満員電車ゲーム。",
 "チャンポン一杯をスキージャンプで配達し、スープを守る3Dゲーム。12コースと6種のトリック。",
 "ガス代を節約するため光を曲げて卵を焼く3Dパズル。200レベル、タイムアタック、今日のパズル。",
 "住民全員が豆腐の街にコチュジャンと醤油を投げつけて味付けする3Dゲーム。",
@@ -3648,6 +3654,7 @@ ui: {
 secGames: "🎮 游戏",
 secUtils: "🧰 实用工具",
 secPlay: "▶ Google Play 上架作品",
+secEtc: "🎮 新枫之谷世界 · Roblox",
 secWeb: "🌐 网页即点即玩",
 hintPlay: "商店中的主打游戏。点击卡片查看详情和商店链接",
 gpBadge: "Google Play ▶",
@@ -3709,7 +3716,7 @@ sold: "已售{n}单",
 negotiable: "面议",
 cats: { "전체": "全部", "바로 플레이": "立即游玩", "구글 플레이": "Google Play", "액션": "动作", "RPG·전략": "RPG · 策略", "퍼즐·캐주얼": "益智 · 休闲" },
 stores: { "구글 플레이": "Google Play", "스토브 인디": "STOVE Indie", "스팀": "Steam" },
-genres: { "웹": "网页", "AOS": "AOS", "RPG": "RPG", "모험": "冒险", "전략": "策略", "액션": "动作", "리듬": "节奏", "플랫포머": "平台跳跃", "대전": "对战", "시뮬레이션": "模拟经营", "카드": "卡牌", "아케이드": "街机", "보드게임": "桌游", "방치형": "放置", "퍼즐": "益智", "캐주얼": "休闲", "퀴즈": "问答", "메이플 월드": "新枫之谷世界", "서바이버": "生存", "슈팅": "射击", "앱": "应用", "학습": "学习" }
+genres: { "웹": "网页", "AOS": "AOS", "RPG": "RPG", "모험": "冒险", "전략": "策略", "액션": "动作", "리듬": "节奏", "플랫포머": "平台跳跃", "대전": "对战", "시뮬레이션": "模拟经营", "카드": "卡牌", "아케이드": "街机", "보드게임": "桌游", "방치형": "放置", "퍼즐": "益智", "캐주얼": "休闲", "퀴즈": "问答", "메이플 월드": "新枫之谷世界", "서바이버": "生存", "로그라이트": "轻度肉鸽", "슈팅": "射击", "앱": "应用", "학습": "学习" }
 },
 about: [
 { icon: "•", text: "在 Google Play、App Store、Steam、STOVE Indie 发布 45 款以上" },
@@ -3718,6 +3725,7 @@ about: [
 ],
 descs: [
 "横扫蜂拥而来的怪物,新枫之谷世界的生存游戏。",
+"观察乘客的动作，猜出谁要下车并抢到空座的新枫之谷世界拥挤地铁游戏。",
 "端着一碗海鲜辣汤面用跳台滑雪送外卖、守住汤汁的3D游戏。12条赛道和6种特技。",
 "为了省燃气费，折射光线来煎蛋的3D益智游戏。200关、限时挑战和每日谜题。",
 "向全民都是豆腐的城市投掷辣椒酱和酱油来调味的3D游戏。",
@@ -4603,7 +4611,7 @@ if (partial) return tr || [];
 return tr && tr.length === base.length ? tr : base;
 }
 
-const NAME_EN = {"신화 대전":"Myth Battle","오공의 모험":"Wukong Adventure","팝콘 30알 대탈출":"30 Kernels Escape","염소 박치기":"Headbutt Goat","국물 사수 배달점프":"Don't Spill the Soup","가스비 0원 계란프라이":"Zero Gas Bill Fried Egg","두부 도시 양념 폭격":"Tofu City Seasoning Strike","만두 인해전술":"Dumpling Stampede","떡볶이 국물 서핑":"Tteokbokki Surfing","1+1 장바구니":"Buy One Get One Cart","용사장 직화구이":"Dragon's Flame Grill","새벽 3시 모기 전쟁":"3 AM Mosquito War","고양이 꾹꾹이 빵집":"Kneading Cat Bakery","음치 당나귀 합창단":"Tone-Deaf Donkey Choir","오리알인 줄 알았는데":"That's Not a Duck","쇠똥구리 감정소":"Dung Beetle Appraisals","토끼와 거북이 2차전":"Hare vs Tortoise: Rematch","고백 대행 응원단":"Confession Cheer Squad","층간소음 중재위원회":"Noisy Neighbor Mediator","뒷산인데 풀장비":"Full Gear, Tiny Hill","커플 천국 물폭탄":"Couples Get Soaked","몇 세트 남으셨어요":"How Many Sets Left?","세자 저하가 가출하셨다":"The Runaway Crown Prince","돼지우리 내 방":"My Room Is a Dungeon","이 냄새 어디서 나요":"What's That Smell?","이삿짐 다 들어간다":"It'll All Fit","명절 잔소리 폭격":"Holiday Nagging Barrage","바퀴벌레 나왔다":"There's a Roach!","때밀이 대포":"Scrub Cannon","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","리모컨 쟁탈전":"Remote Control Rumble","운동장 찜 전쟁":"Recess Turf War","탑승 마감 5분 전":"Gate Closes in 5","조선 우주 수군":"Joseon Space Navy","바닥은 용암이다":"The Floor Is Lava","개학 전날 밤":"Night Before School","외계인의 지구 생물 도감":"Alien Field Guide to Earth","회의가 500년째":"The 500-Year Meeting","2차 가자는 부장님":"No Second Round, Boss","새 대표님은 닭입니다":"Our New CEO Is a Chicken","사원증 놓고 왔다":"I Forgot My ID Badge","빈자리 하나 남았다":"One Seat Left","화장실 전 층 점검 중":"Every Restroom Is Closed","커피 되기 싫은 물방울":"Don't Brew Me","법카가 땅에 묻혔다":"Buried Company Card","장기자랑 영상 묻으러 간다":"Bury the Talent Show Tape"};
+const NAME_EN = {"신화 대전":"Myth Battle","오공의 모험":"Wukong Adventure","THE LAST SEAT (지하철 출퇴근)":"THE LAST SEAT","팝콘 30알 대탈출":"30 Kernels Escape","염소 박치기":"Headbutt Goat","국물 사수 배달점프":"Don't Spill the Soup","가스비 0원 계란프라이":"Zero Gas Bill Fried Egg","두부 도시 양념 폭격":"Tofu City Seasoning Strike","만두 인해전술":"Dumpling Stampede","떡볶이 국물 서핑":"Tteokbokki Surfing","1+1 장바구니":"Buy One Get One Cart","용사장 직화구이":"Dragon's Flame Grill","새벽 3시 모기 전쟁":"3 AM Mosquito War","고양이 꾹꾹이 빵집":"Kneading Cat Bakery","음치 당나귀 합창단":"Tone-Deaf Donkey Choir","오리알인 줄 알았는데":"That's Not a Duck","쇠똥구리 감정소":"Dung Beetle Appraisals","토끼와 거북이 2차전":"Hare vs Tortoise: Rematch","고백 대행 응원단":"Confession Cheer Squad","층간소음 중재위원회":"Noisy Neighbor Mediator","뒷산인데 풀장비":"Full Gear, Tiny Hill","커플 천국 물폭탄":"Couples Get Soaked","몇 세트 남으셨어요":"How Many Sets Left?","세자 저하가 가출하셨다":"The Runaway Crown Prince","돼지우리 내 방":"My Room Is a Dungeon","이 냄새 어디서 나요":"What's That Smell?","이삿짐 다 들어간다":"It'll All Fit","명절 잔소리 폭격":"Holiday Nagging Barrage","바퀴벌레 나왔다":"There's a Roach!","때밀이 대포":"Scrub Cannon","데이트 코스 룰렛":"Date Roulette","밀어서 짝 찾기":"Swipe Match","열공 타이머":"Study Timer","영단어 반복왕":"Voca Loop","리모컨 쟁탈전":"Remote Control Rumble","운동장 찜 전쟁":"Recess Turf War","탑승 마감 5분 전":"Gate Closes in 5","조선 우주 수군":"Joseon Space Navy","바닥은 용암이다":"The Floor Is Lava","개학 전날 밤":"Night Before School","외계인의 지구 생물 도감":"Alien Field Guide to Earth","회의가 500년째":"The 500-Year Meeting","2차 가자는 부장님":"No Second Round, Boss","새 대표님은 닭입니다":"Our New CEO Is a Chicken","사원증 놓고 왔다":"I Forgot My ID Badge","빈자리 하나 남았다":"One Seat Left","화장실 전 층 점검 중":"Every Restroom Is Closed","커피 되기 싫은 물방울":"Don't Brew Me","법카가 땅에 묻혔다":"Buried Company Card","장기자랑 영상 묻으러 간다":"Bury the Talent Show Tape"};
 
 function localize(lang) {
 LANG = lang;
@@ -5130,10 +5138,6 @@ if (m && GP_SHOTS[m[1]]) return GP_SHOTS[m[1]].map(function (s) { return "https:
 return [];
 }
 
-const MAPLE_SHOT = "https://mod-file.dn.nexoncdn.co.kr/game/7b2e9497886d4d94bd0f7a1d8610eccf/20372001443086861_1798004813328_b5d75054-629a-4f2f-9f22-588669596d94.jpg";
-
-const ROBLOX_SHOT = "https://tr.rbxcdn.com/180DAY-6860903ea57cba3f4d39feb6b06430e9/768/432/Image/Png/noFilter";
-
 const POSTS = {"새 대표님은 닭입니다":"commutewar","개학 전날 밤":"brickbreaker","두부 도시 양념 폭격":"colorbomb","벽돌깨기: 볼 브레이커":"ball-breaker","떡볶이 국물 서핑":"lavasurf","OX 퀴즈":"ox-quiz","세자 저하가 가출하셨다":"swordadventure","비둘기의 모험":"pigeon-adventure","드래그 앤 터치":"drag-and-touch","커피 되기 싫은 물방울":"dropletdepths","몇 세트 남으셨어요":"arenaduo","염소 박치기":"glassbreak","우주 펫 키우기":"space-pet","왕국 디펜스 M":"kingdom-defense-m","회의가 500년째":"mondaybreaker","오리알인 줄 알았는데":"kkomurigarden","화장실 전 층 점검 중":"overtimedungeon","영단어 반복왕":"voca","국물 사수 배달점프":"aurorajump","외계인의 지구 생물 도감":"monsterquest","푸드 어드벤처":"food-adventure","바닥은 용암이다":"bounceball","찾았냥":"seek-cats","윈드체스":"windchess","돼지우리 내 방":"beltfighter","고양이 꾹꾹이 빵집":"chewy-cookie-shop","사원증 놓고 왔다":"nightshiftcastle","커플 천국 물폭탄":"waterballoon","1+1 장바구니":"planetmerge","깨면 레전드":"legend-if-clear","조선 우주 수군":"starfleet","빈자리 하나 남았다":"commutebrawl","밀어서 짝 찾기":"datingapp","이 냄새 어디서 나요":"lanternknight","지뢰찾기 라이트":"minesweeper-lite","열공 타이머":"studytimer","가스비 0원 계란프라이":"mirrorbeam","고백 대행 응원단":"cheerrhythm","팝콘 30알 대탈출":"crystalpinball","법카가 땅에 묻혔다":"deepdelve","룬 아센드":"rune-ascend","층간소음 중재위원회":"soulstory","만두 인해전술":"slimearmy","바퀴벌레 나왔다":"rungun","리모컨 쟁탈전":"versusfighter","명절 잔소리 폭격":"skyace","장기자랑 영상 묻으러 간다":"digquest","쇠똥구리 감정소":"waxfactory","토끼와 거북이 2차전":"sidebysiderun","운동장 찜 전쟁":"herorts","2차 가자는 부장님":"ragemaze","새벽 3시 모기 전쟁":"thunderchain","때밀이 대포":"armcannon","탕탕메이플":"maple-survivor","음치 당나귀 합창단":"animalchoir","뒷산인데 풀장비":"climbdash","이삿짐 다 들어간다":"blockdrop","던전 앞 잡화점":"dungeon-front-shop","탑승 마감 5분 전":"speedrunner","용사장 직화구이":"dragonride","데이트 코스 룰렛":"moondate"};
 const POST_LABELS = { ko: "📝 소개 글", en: "📝 Read post", ja: "📝 紹介記事", zh: "📝 介绍文章" };
 
@@ -5164,10 +5168,8 @@ box.appendChild(pic);
 b.appendChild(box);
 } else {
 b.classList.add("card");
-if (plat === "maple" || plat === "roblox") b.classList.add("pinned");
-const src = plat === "maple" ? MAPLE_SHOT : plat === "roblox" ? ROBLOX_SHOT : SHOTS.has(repo) ? "assets/shots/" + repo + ".jpg" : null;
+const src = w.shot ? w.shot : SHOTS.has(repo) ? "assets/shots/" + repo + ".jpg" : null;
 const hasShot = src !== null;
-if (plat === "maple" || plat === "roblox") b.classList.add("hero");
 const box = el("span", hasShot ? "shot" : "shot noshot");
 const pic = img(src || w.icon, null, w.name, hasShot ? 400 : 64, hasShot ? 300 : 64, BOX_FALLBACK);
 pic.loading = "lazy";
@@ -5264,6 +5266,8 @@ platBtns.push(t);
 platRow.appendChild(t);
 }
 wrap.appendChild(platRow);
+const etcHead = el("h3", "sec-head", U.secEtc);
+wrap.appendChild(etcHead);
 const topGrid = el("div", "games cards top-games");
 wrap.appendChild(topGrid);
 const utilSlot = el("div");
@@ -5303,9 +5307,7 @@ g.appendChild(b);
 const slug = POSTS[BASE.works[i].name];
 if (slug) g.appendChild(link("blog/2026/12/24/" + slug + "/", "post-link", POST_LABELS[document.documentElement.lang.slice(0, 2)] || POST_LABELS.en));
 games.push(g);
-if (b.classList.contains("p-maple")) {
-topGrid.prepend(g);
-} else if (b.classList.contains("p-roblox")) {
+if (b.classList.contains("p-maple") || b.classList.contains("p-roblox")) {
 topGrid.appendChild(g);
 } else if (D.works[i].kind === "util") {
 utilGrid.appendChild(g);
@@ -5344,6 +5346,7 @@ if (ok) total++;
 games[i].hidden = !ok;
 }
 gpBox.hidden = curPlat === "web" || curPlat === "etc";
+etcHead.hidden = curPlat !== "all" && curPlat !== "etc";
 webHead.hidden = !webOn;
 webHint.hidden = !webOn;
 chips.hidden = !webOn;
@@ -5367,15 +5370,17 @@ return;
 gpBox.hidden = true;
 chips.hidden = true;
 webHint.hidden = true;
-let web = 0, util = 0, total = 0;
+let web = 0, util = 0, etc = 0, total = 0;
 for (let i = 0; i < games.length; i++) {
 const ok = keys[i].indexOf(q) >= 0;
 games[i].hidden = !ok;
 if (!ok) continue;
 total++;
 if (BASE.works[i].kind === "util") util++;
+else if (kinds[i] === "etc") etc++;
 else if (!isGP(BASE.works[i])) web++;
 }
+etcHead.hidden = etc === 0;
 webHead.hidden = web === 0;
 utilSlot.hidden = util === 0;
 empty.hidden = total > 0;
