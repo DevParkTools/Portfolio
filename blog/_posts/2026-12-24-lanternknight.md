@@ -1,43 +1,48 @@
 ---
 title: "이 냄새 어디서 나요 - 웹 액션 게임 (What's That Smell?)"
 heading: "이 냄새 어디서 나요 (What's That Smell?)"
-description: "뚫어뻥을 들고 악취의 근원을 찾아 하수구를 탐험하는 액션 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+description: "동네 악취의 근원을 찾아 뚫어뻥 하나로 하수구를 탐험하는 액션 게임입니다. 조작법, 비법과 평상, 온라인 결투를 소개합니다."
 game: "이 냄새 어디서 나요"
 game_url: "https://devparktools.github.io/Mini_LanternKnight/"
 genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_LanternKnight.jpg"
+last_modified_at: 2026-12-31
 ---
 
-'이 냄새 어디서 나요'는 뚫어뻥을 들고 악취의 근원을 찾아 하수구를 탐험하는 액션 게임입니다.
+동네 사람들이 삼 년째 서로 의심만 하고 있습니다. '이 냄새 어디서 나요'는 뚫어뻥 하나를 들고 하수구로 내려가 냄새의 근원을 찾는 탐험 액션 게임입니다.
 
-![이 냄새 어디서 나요 액션 게임 화면]({{ '/blog/img/Mini_LanternKnight.jpg' | relative_url }})
+![이 냄새 어디서 나요 게임 화면]({{ '/blog/img/Mini_LanternKnight.jpg' | relative_url }})
 
-## 이 냄새 어디서 나요 주요 특징
+## 이 냄새 어디서 나요, 어떤 게임인가요
 
-- 향기탄을 쏘고 길게 눌러 회복합니다
-- 공중에서 급강하 공격을 합니다
-- 평상에서 다시 시작합니다
+어두운 하수구를 걷다 보면 미끄럼 슬리퍼와 통통 장화를 얻고, 못 가던 길이 열립니다. 공병을 모아 철물점 사장님에게 가면 뚫어뻥을 고쳐 줍니다. 분위기는 진지한데 냄새 이야기뿐이라 묘하게 웃깁니다. 냄새의 정체는 직접 확인해 보세요.
 
-## 이 냄새 어디서 나요 플레이 방법
+- 평상에 앉으면 회복하고 비법을 바꿀 수 있습니다
+- 숨겨진 자루에 공병이 들어 있습니다
+- 귀를 기울이면 이웃의 속마음이 들립니다
 
-별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
+## 조작법과 공략 팁
+
+방향키 이동, Z 점프, X 공격, C 대시, A 분사입니다. A를 짧게 누르면 향기탄, 길게 누르면 치유, 공중에서 아래와 함께 누르면 급강하입니다. 새 구역에 들어가면 평상부터 찾고, Tab 지도에서 안 가 본 길을 확인하세요.
+
+## 온라인 대전
+
+냄새의 근원을 두고 뚫어뻥으로 겨룹니다. 상대의 생명 12칸을 먼저 비우면 이기고, 모은 향기는 A로 분사합니다.
+
+친구에게 코드를 보내 함께하거나 무작위 상대와 붙을 수 있고, 상대가 없으면 AI가 대신 나옵니다.
+
+## 바로 해 보기
+
+설치 없이 PC와 휴대폰 브라우저에서 바로 열립니다. 휴대폰에서는 화면 회전 버튼으로 세로와 가로를 바꿀 수 있습니다.
 
 [이 냄새 어디서 나요 바로 가기](https://devparktools.github.io/Mini_LanternKnight/)
 
-## 이 냄새 어디서 나요 조작법과 공략 팁
-
-뚫어뻥으로 하수구를 탐험하는 액션 게임입니다. 이동은 방향키, 점프 Z, 공격 X, 대시 C, 분사 A입니다.
-
-- 공중에서 Z를 한 번 더 누르면 2단 점프, 벽에 붙은 채 누르면 벽 점프입니다
-- A를 길게 누르면 치유, 짧게 누르면 향기탄입니다
-- Tab으로 지도를 열고 평상에 앉아 비법을 바꿉니다
-
 ## 함께 보면 좋은 게임
 
-- [두부 도시 양념 폭격]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
-- [새벽 3시 모기 전쟁]({{ '/blog/2026/12/24/thunderchain/' | relative_url }})
-- [개학 전날 밤]({{ '/blog/2026/12/24/brickbreaker/' | relative_url }})
+- [탑승 마감 5분 전]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
+- [세자 저하가 가출하셨다]({{ '/blog/2026/12/24/swordadventure/' | relative_url }})
+- [조선 우주 수군]({{ '/blog/2026/12/24/starfleet/' | relative_url }})
 
 ---
 
@@ -45,18 +50,14 @@ image: "/blog/img/Mini_LanternKnight.jpg"
 
 ### What's That Smell?
 
-An action game where you take a plunger into the sewers to find the source of a stink.
+For three years the neighbors have blamed one another for the smell. Take a plunger into the sewers and find where it really comes from.
 
-- Shoot scent shots and hold to heal
-- Plunge attack from the air
-- Restart from a wooden bench
+- Find slippers to dash and boots to double jump
+- Rest on benches to heal and swap charms
+- Trade empty bottles for plunger upgrades
 
-#### Controls and tips
+Online, duel with plungers and empty your rival's 12 lives first.
 
-Explore the sewers with a plunger. Arrows move, Z jumps, X attacks, C dashes and A sprays.
-
-- Press Z again in mid-air to double jump, or on a wall to wall-jump
-- Hold A to heal and tap it for a scent shot
-- Tab opens the map
+Play with a friend code, a random opponent or AI.
 
 [Play What's That Smell?](https://devparktools.github.io/Mini_LanternKnight/)

@@ -1,43 +1,48 @@
 ---
 title: "사원증 놓고 왔다 - 웹 액션 게임 (I Forgot My ID Badge)"
 heading: "사원증 놓고 왔다 (I Forgot My ID Badge)"
-description: "두고 온 사원증을 찾아 밤의 회사 건물을 탐험하며 능력을 하나씩 얻는 탐험형 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+description: "사원증을 두고 온 직원이 밤의 회사에 숨어드는 탐험 액션 게임입니다. 새 능력으로 길을 여는 방법과 120초 온라인 경쟁을 소개합니다."
 game: "사원증 놓고 왔다"
 game_url: "https://devparktools.github.io/Mini_NightShiftCastle/"
 genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_NightShiftCastle.jpg"
+last_modified_at: 2026-12-31
 ---
 
-'사원증 놓고 왔다'는 두고 온 사원증을 찾아 밤의 회사 건물을 탐험하며 능력을 하나씩 얻는 탐험형 액션입니다.
+책상은 옥상 바로 아래층인데 사원증이 그 책상 위에 있습니다. '사원증 놓고 왔다'는 사원증 없이 밤의 회사에 숨어들어 사원증을 되찾는 탐험 액션 게임입니다.
 
-![사원증 놓고 왔다 액션 게임 화면]({{ '/blog/img/Mini_NightShiftCastle.jpg' | relative_url }})
+![사원증 놓고 왔다 게임 화면]({{ '/blog/img/Mini_NightShiftCastle.jpg' | relative_url }})
 
-## 사원증 놓고 왔다 주요 특징
+## 사원증 놓고 왔다, 어떤 게임인가요
 
-- 상사를 쓰러뜨리면 새 능력이 열립니다
-- 벽을 타고 차오르며 길을 찾습니다
-- 클리어 후 더 강한 적에게 다시 도전합니다
+로비 게이트는 사번을 묻고, 엘리베이터는 사원증을 찍어야 움직입니다. 보스를 쓰러뜨려 대시, 이단 점프, 벽 타기 같은 출입 권한을 얻으면 지나쳤던 곳이 하나씩 열립니다. '당기는 문을 밀었음' 같은 사인을 읽는 재미도 있습니다.
 
-## 사원증 놓고 왔다 플레이 방법
+- 새 능력을 얻을 때마다 갈 수 있는 층이 넓어집니다
+- 야간 순찰 시간에는 적이 강해지는 대신 보상이 두 배입니다
+- 한 번 깨면 더 강한 적과 다시 도전합니다
 
-별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
+## 조작법과 공략 팁
+
+X로 점프하고 Z로 공격합니다. M은 지도, H는 회복약입니다. 대시로 공격을 스치면 시간이 느려지고 MP가 찹니다. 같은 적을 10, 30, 70마리 잡을 때마다 공격력이 오르니, 막히면 익숙한 구역에서 준비하세요.
+
+## 온라인 대전
+
+같은 회사에 120초 동안 숨어들어 많이 돌아다니고 많이 물리친 쪽이 이깁니다. 400점마다 상대에게 박쥐를 보냅니다.
+
+친구에게 코드를 보내 함께하거나 무작위 상대와 붙을 수 있고, 상대가 없으면 AI가 대신 나옵니다.
+
+## 바로 해 보기
+
+설치 없이 PC와 휴대폰 브라우저에서 바로 열립니다. 휴대폰에서는 화면 회전 버튼으로 세로와 가로를 바꿀 수 있습니다.
 
 [사원증 놓고 왔다 바로 가기](https://devparktools.github.io/Mini_NightShiftCastle/)
 
-## 사원증 놓고 왔다 조작법과 공략 팁
-
-회사 건물을 탐험하며 보스를 쓰러뜨리고 새 능력을 얻어 다음 구역을 여는 액션 게임입니다. 점프는 X, 공격은 Z입니다.
-
-- 대시, 이단 점프, 벽 타기를 얻으면 갈 수 없던 곳이 열립니다
-- 대시로 공격을 스치면 슬로모션과 함께 MP가 회복됩니다
-- 같은 적을 여러 번 처치하면 공격력이 오릅니다
-
 ## 함께 보면 좋은 게임
 
-- [2차 가자는 부장님]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})
-- [염소 박치기]({{ '/blog/2026/12/24/glassbreak/' | relative_url }})
-- [탑승 마감 5분 전]({{ '/blog/2026/12/24/speedrunner/' | relative_url }})
+- [새 대표님은 닭입니다]({{ '/blog/2026/12/24/commutewar/' | relative_url }})
+- [장기자랑 영상 묻으러 간다]({{ '/blog/2026/12/24/digquest/' | relative_url }})
+- [빈자리 하나 남았다]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
 
 ---
 
@@ -45,18 +50,14 @@ image: "/blog/img/Mini_NightShiftCastle.jpg"
 
 ### I Forgot My ID Badge
 
-An exploration action game where you explore the office at night to recover your ID badge and gain abilities one by one.
+Your ID badge is on your desk, and your desk is on the top floor. Sneak into the office at night and take it back in this exploration action game.
 
-- Defeating a boss unlocks a new ability
-- Cling to and climb walls to find the way
-- Face stronger enemies again after clearing
+- Beat bosses to earn dash, double jump and wall climb access
+- Night patrols are tougher but pay double
+- Graze an attack while dashing to slow time and refill MP
 
-#### Controls and tips
+Online, explore and fight in the same building for 120 seconds. Every 400 points sends a bat to your rival.
 
-Explore the office building, defeat bosses and gain abilities that open new areas. X jumps and Z attacks.
-
-- Dash, double jump and wall climb open new paths
-- Grazing an attack with a dash slows time and restores MP
-- Repeat kills of one enemy raise attack
+Play with a friend code, a random opponent or AI.
 
 [Play I Forgot My ID Badge](https://devparktools.github.io/Mini_NightShiftCastle/)

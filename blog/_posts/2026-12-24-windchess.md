@@ -1,39 +1,34 @@
 ---
 title: "윈드체스 - 안드로이드 보드게임 (Wind Chess)"
 heading: "윈드체스 (Wind Chess)"
-description: "픽셀아트 캐릭터 블록으로 겨루는 전략 보드게임 윈드체스입니다. PVP 대결, 유물과 별 3개 목표가 있는 모험 모드, 스토리를 소개합니다."
+description: "픽셀아트 캐릭터 블록으로 겨루는 전략 보드게임 윈드체스입니다. PVP와 모험 모드, 두 세계의 이야기, 개발 과정을 소개합니다."
 game: "윈드체스"
 game_url: "https://play.google.com/store/apps/details?id=com.bluebook.windchess"
 genre: "보드·카드"
 platform: "Android"
 image: "https://play-lh.googleusercontent.com/pcsb/AEecphZOwLoyLAYidYPjrDx4eSZHVfwkwvsSMrs4jlWikFD9Jw7Db9fpak1i0jtBveo14KGdUX3zOAV_BLIB1VDJ_ga_1K_T_A=w526"
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
-윈드체스는 픽셀아트 캐릭터 블록으로 즐기는 액션 모바일 보드게임입니다. 매 판 달라지는 패턴을 읽고, 내가 고른 빌드로 돌파합니다.
+한 수 앞을 읽는 쪽이 이깁니다. 윈드체스는 픽셀아트 캐릭터 블록으로 전략을 짜고 다른 플레이어와 겨루는 모바일 보드게임입니다.
 
-<div class="shots"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ4Su441oRTPYhXB73oJ84VqgFS1oQDAzmji3eNEox5w4_xU84k4u2OkCKQi6S4i2CZDzwG3pNIEvC9a8Oq2Fi9cuR0HoM=w526-h296" alt="윈드체스 게임 화면 1" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZtmp7NZxRtOFgIfc1ay9JiXXrAwzlg9KbqkEUcYzyptOdZtXDQQXhGKPTqB3UN4hy92K_GAsnUoervcVCeyMF4gs2XhSse=w526-h296" alt="윈드체스 게임 화면 2" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZCePkcZWcu2N9bjhiFgzpdtx0fkRKH-KtXV7-rvVDji0L2fm6HcxX8ePq4kfGXJoMW_yNwqwenM8kOj_gdU04C7XFOcFm-=w526-h296" alt="윈드체스 게임 화면 3" loading="lazy" width="526" height="296"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphYMaFQY3I7Rk-1kU8Llf-5DIzMuHGr0ZbyRMn_eAAKvvbn3C_RO8H4bHkwbHT3_2O792NzLvcLqF5sqRe8X3bjhAe3kFKs=w526-h296" alt="윈드체스 게임 화면 4" loading="lazy" width="526" height="296"></div>
+<div class="shots" style="grid-template-columns:repeat(auto-fit,minmax(140px,1fr))"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZOwLoyLAYidYPjrDx4eSZHVfwkwvsSMrs4jlWikFD9Jw7Db9fpak1i0jtBveo14KGdUX3zOAV_BLIB1VDJ_ga_1K_T_A=w526" alt="윈드체스 게임 화면 1" loading="lazy" width="526" height="935"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ4Su441oRTPYhXB73oJ84VqgFS1oQDAzmji3eNEox5w4_xU84k4u2OkCKQi6S4i2CZDzwG3pNIEvC9a8Oq2Fi9cuR0HoM=w526" alt="윈드체스 게임 화면 2" loading="lazy" width="526" height="935"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZtmp7NZxRtOFgIfc1ay9JiXXrAwzlg9KbqkEUcYzyptOdZtXDQQXhGKPTqB3UN4hy92K_GAsnUoervcVCeyMF4gs2XhSse=w526" alt="윈드체스 게임 화면 3" loading="lazy" width="526" height="935"><img src="https://play-lh.googleusercontent.com/pcsb/AEecphZCePkcZWcu2N9bjhiFgzpdtx0fkRKH-KtXV7-rvVDji0L2fm6HcxX8ePq4kfGXJoMW_yNwqwenM8kOj_gdU04C7XFOcFm-=w526" alt="윈드체스 게임 화면 4" loading="lazy" width="526" height="935"></div>
 
-## 윈드체스는 어떤 게임인가요
+## 윈드체스, 어떤 게임인가요
 
-- 캐릭터 블록의 조합과 타이밍에 따라 플레이 방식이 달라집니다
-- 다른 플레이어와 겨루는 PVP가 있습니다
-- 팀을 이끌고 성장하며 인연을 쌓는 스토리가 있습니다
+매 판 달라지는 패턴을 읽고, 어떤 블록을 언제 쓸지 정합니다. 대결 뒤에는 이야기가 이어집니다. 크리스탈하임과 라프스하운이라는 두 세계 사이에 전쟁이 다가오고, 플레이어는 중립국 위원회의 감독관으로 팀을 이끕니다.
 
-## 최근 업데이트
+- 블록 조합과 타이밍으로 나만의 빌드를 만듭니다
+- 유물과 별 3개 목표가 있는 모험 모드가 있습니다
+- 주간, 특별, 시즌 이벤트가 열립니다
 
-- 튜토리얼 퀘스트를 따라가면 기능이 순서대로 열립니다
-- 대전 속도가 빨라지고 진행이 짧아졌습니다
-- 유물과 별 3개 목표가 있는 모험 모드를 더했습니다
-- 주간·특별·시즌 이벤트를 추가했습니다
+## 조작법과 공략 팁
 
-## 처음 시작하는 분께
+튜토리얼 퀘스트를 따라가면 기능이 차례로 열립니다. 모험 모드에서 별 3개를 노리며 블록 조합을 익힌 다음 PVP로 넘어가는 순서를 권합니다. 스토브 인디에는 가로 화면으로 만든 PC판도 있습니다.
 
-튜토리얼 퀘스트를 먼저 따라간 뒤, 모험 모드에서 별 3개를 노리며 블록 조합을 익히고 PVP에 도전하는 순서를 권합니다.
+## 바로 해 보기
 
-## 플레이하기
-
-구글 플레이에서 설치할 수 있고, 스토브 인디에는 PC판이 있습니다.
+구글 플레이에서 설치할 수 있습니다.
 
 [윈드체스 바로 가기](https://play.google.com/store/apps/details?id=com.bluebook.windchess)
 
@@ -52,9 +47,9 @@ last_modified_at: 2026-12-25
 
 ## 함께 보면 좋은 게임
 
-- [푸드 어드벤처]({{ '/blog/2026/12/24/food-adventure/' | relative_url }})
+- [오공의 모험]({{ '/blog/2026/12/31/wukong-adventure/' | relative_url }})
+- [신화 대전]({{ '/blog/2026/12/31/myth-battle/' | relative_url }})
 - [깨면 레전드]({{ '/blog/2026/12/24/legend-if-clear/' | relative_url }})
-- [던전 앞 잡화점]({{ '/blog/2026/12/24/dungeon-front-shop/' | relative_url }})
 
 ---
 
@@ -62,16 +57,13 @@ last_modified_at: 2026-12-25
 
 ### Wind Chess
 
-An action board game played with pixel art character blocks. Read the pattern of each match and break through with your own build.
+The player who reads one move ahead wins. Wind Chess is a strategic board game played with pixel art character blocks.
 
-- Block combinations and timing change the way you play
-- Face other players in PVP
-- A story about leading and growing a team
-- Recent updates added tutorial quests, faster matches, an adventure mode with relics and three-star goals, and new events
+- PVP matches where block choice and timing decide the game
+- Adventure mode with relics and three-star goals
+- A story about two worlds on the edge of war
 
-#### How to start
-
-Follow the tutorial quests, practice combinations in adventure mode, then try PVP. Available on Google Play, with a PC version on STOVE Indie.
+Follow the tutorial quests first, practice in adventure mode, then try PVP. A PC version is on STOVE Indie.
 
 #### Development notes
 

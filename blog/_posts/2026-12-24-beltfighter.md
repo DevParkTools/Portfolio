@@ -1,42 +1,48 @@
 ---
 title: "돼지우리 내 방 - 웹 액션 게임 (My Room Is a Dungeon)"
 heading: "돼지우리 내 방 (My Room Is a Dungeon)"
-description: "가족에게 심부름을 받아 엉망이 된 방을 치우는 벨트스크롤 액션입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+description: "석 달 안 치운 방이 던전이 된 벨트 액션 RPG입니다. 심부름과 구역, 장비 강화 요령, 90초 남매 청소 대결을 소개합니다."
 game: "돼지우리 내 방"
 game_url: "https://devparktools.github.io/Mini_BeltFighter/"
 genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_BeltFighter.jpg"
+last_modified_at: 2026-12-31
 ---
 
-'돼지우리 내 방'은 가족에게 심부름을 받아 엉망이 된 방을 치우는 벨트스크롤 액션입니다.
+석 달 동안 방을 안 치웠더니 쓰레기가 알아서 걸어 다닙니다. '돼지우리 내 방'은 잠옷 차림에 빗자루를 들고 내 방을 정복하는 벨트 액션 RPG입니다.
 
-![돼지우리 내 방 액션 게임 화면]({{ '/blog/img/Mini_BeltFighter.jpg' | relative_url }})
+![돼지우리 내 방 게임 화면]({{ '/blog/img/Mini_BeltFighter.jpg' | relative_url }})
 
-## 돼지우리 내 방 주요 특징
+## 돼지우리 내 방, 어떤 게임인가요
 
-- 가족에게 말을 걸어 심부름을 받습니다
-- 구역마다 대왕이 기다립니다
-- 난이도를 차례로 엽니다
+거실에서 엄마에게 심부름을 받고 방으로 들어갑니다. 빨래 산에는 석 달 묵은 빨래 대왕이, 침대 밑에는 먼지 여왕이 있습니다. 책상 밑 우유는 말을 하기 시작했고, 옷장 끝에는 중학교 2학년 때의 내가 갇혀 있습니다. 다 치우면 엄마가 검사합니다.
 
-## 돼지우리 내 방 플레이 방법
+- 가족이 저마다 다른 심부름을 줍니다
+- 구역마다 대왕을 쓰러뜨려야 다음이 열립니다
+- 아빠가 본드로 장비를 강화해 줍니다
 
-별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
+## 조작법과 공략 팁
+
+머리 위에 느낌표가 있는 가족에게 대화 버튼이나 Space로 말을 겁니다. 곰인형으로 먼저 연습해 보세요. 강화는 실패하면 용돈만 날리니 밥값 200원은 남겨 두고 하는 것이 좋습니다.
+
+## 온라인 대전
+
+90초 동안 쓰레기를 더 많이 치우면 이깁니다. 6마리마다 상대 방에 쓰레기를 던집니다.
+
+친구에게 코드를 보내 함께하거나 무작위 상대와 붙을 수 있고, 상대가 없으면 AI가 대신 나옵니다.
+
+## 바로 해 보기
+
+설치 없이 PC와 휴대폰 브라우저에서 바로 열립니다. 휴대폰에서는 화면 회전 버튼으로 세로와 가로를 바꿀 수 있습니다.
 
 [돼지우리 내 방 바로 가기](https://devparktools.github.io/Mini_BeltFighter/)
 
-## 돼지우리 내 방 조작법과 공략 팁
-
-집에서 가족에게 심부름을 받고 덤비는 빨래와 쓰레기를 치우는 벨트 액션입니다. 머리 위에 느낌표가 있는 인물에게 대화 버튼(PC는 Space)으로 말을 겁니다.
-
-- 강화는 실패하면 용돈을 잃으니 여유 있을 때 시도합니다
-- 구역은 이전 단계를 클리어해야 열립니다
-
 ## 함께 보면 좋은 게임
 
-- [용사장 직화구이]({{ '/blog/2026/12/24/dragonride/' | relative_url }})
-- [이 냄새 어디서 나요]({{ '/blog/2026/12/24/lanternknight/' | relative_url }})
-- [두부 도시 양념 폭격]({{ '/blog/2026/12/24/colorbomb/' | relative_url }})
+- [바퀴벌레 나왔다]({{ '/blog/2026/12/24/rungun/' | relative_url }})
+- [이삿짐 다 들어간다]({{ '/blog/2026/12/24/blockdrop/' | relative_url }})
+- [바닥은 용암이다]({{ '/blog/2026/12/24/bounceball/' | relative_url }})
 
 ---
 
@@ -44,17 +50,14 @@ image: "/blog/img/Mini_BeltFighter.jpg"
 
 ### My Room Is a Dungeon
 
-A side-scrolling action game where you take chores from your family and clean a room that fights back.
+Three months without cleaning, and now the trash walks by itself. Take a broom and conquer your own room in this beat 'em up RPG.
 
-- Talk to your family to get chores
-- A boss waits in every area
-- Difficulties unlock in order
+- Family members hand out errands and gear upgrades
+- Defeat the laundry king and the dust queen
+- The wardrobe hides your middle-school self
 
-#### Controls and tips
+Online, clean up more trash in 90 seconds. Every 6 defeated throws some into your rival's room.
 
-A belt-scroll action game where you take chores from your family and clear out laundry and trash. Talk with the dialog button or Space.
-
-- A failed upgrade costs allowance
-- Areas unlock in order
+Play with a friend code, a random opponent or AI.
 
 [Play My Room Is a Dungeon](https://devparktools.github.io/Mini_BeltFighter/)

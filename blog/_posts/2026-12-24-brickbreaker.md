@@ -1,42 +1,48 @@
 ---
 title: "개학 전날 밤 - 웹 액션 게임 (Night Before School)"
 heading: "개학 전날 밤 (Night Before School)"
-description: "지우개를 튕겨 밀린 방학 숙제를 부수는 게임입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+description: "개학 전날 밤에 밀린 숙제를 지우개로 부수는 벽돌깨기 액션 게임입니다. 아이템과 보스, 숙제 떠넘기기 대결을 소개합니다."
 game: "개학 전날 밤"
 game_url: "https://devparktools.github.io/Mini_BrickBreaker/"
 genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_BrickBreaker.jpg"
+last_modified_at: 2026-12-31
 ---
 
-'개학 전날 밤'은 지우개를 튕겨 밀린 방학 숙제를 부수는 게임입니다.
+내일이 개학인데 일기가 한 달 치 밀렸습니다. '개학 전날 밤'은 연필로 지우개를 튕겨 밀린 숙제를 지워 나가는 벽돌깨기 게임입니다.
 
-![개학 전날 밤 액션 게임 화면]({{ '/blog/img/Mini_BrickBreaker.jpg' | relative_url }})
+![개학 전날 밤 게임 화면]({{ '/blog/img/Mini_BrickBreaker.jpg' | relative_url }})
 
-## 개학 전날 밤 주요 특징
+## 개학 전날 밤, 어떤 게임인가요
 
-- 터치하면 연필이 움직이며 지우개를 쏩니다
-- 보스가 연속으로 나오는 도전이 있습니다
+웨이브가 지날수록 숙제가 한 줄씩 내려오고, 가만히 있지 않고 오답까지 던집니다. '엄마 찬스', '형이 대신 써준다', '자석 필통' 같은 도움을 받아 가며 아침이 오기 전에 끝내야 합니다. 한 줄 남은 줄 알았는데 숙제가 더 있을 때도 있습니다.
 
-## 개학 전날 밤 플레이 방법
+- 벼락치기가 발동하면 점수가 두 배입니다
+- '한 달 밀린 일기', '그림일기', '담임 선생님'이 보스로 나옵니다
+- '엄마의 용서', '문방구 단골' 같은 특전이 있습니다
 
-별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
+## 조작법과 공략 팁
+
+PC는 방향키로 이동하고 Space로 발사합니다. Q는 레이저, M은 자석입니다. 모바일은 아무 데나 밀면 연필이 따라 움직입니다. 옆쪽에 틈을 내서 지우개를 숙제 위로 올려 보내면 알아서 많이 지워집니다.
+
+## 온라인 대전
+
+2분 동안 숙제를 더 많이 지우면 이깁니다. 2,000점마다 상대 숙제가 한 줄씩 늘어납니다.
+
+친구에게 코드를 보내 함께하거나 무작위 상대와 붙을 수 있고, 상대가 없으면 AI가 대신 나옵니다.
+
+## 바로 해 보기
+
+설치 없이 PC와 휴대폰 브라우저에서 바로 열립니다. 휴대폰에서는 화면 회전 버튼으로 세로와 가로를 바꿀 수 있습니다.
 
 [개학 전날 밤 바로 가기](https://devparktools.github.io/Mini_BrickBreaker/)
 
-## 개학 전날 밤 조작법과 공략 팁
-
-연필로 지우개를 받아 숙제를 부수는 게임입니다. PC는 방향키로 이동하고 Space로 발사하며, 모바일은 화면을 터치해 연필을 옮깁니다.
-
-- Q는 레이저, M은 자석, P는 일시정지입니다
-- 웨이브가 지나면 숙제가 내려오고 공격도 합니다
-- 벼락치기 시간에는 점수가 두 배입니다
-
 ## 함께 보면 좋은 게임
 
-- [장기자랑 영상 묻으러 간다]({{ '/blog/2026/12/24/digquest/' | relative_url }})
-- [만두 인해전술]({{ '/blog/2026/12/24/slimearmy/' | relative_url }})
-- [사원증 놓고 왔다]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})
+- [운동장 찜 전쟁]({{ '/blog/2026/12/24/herorts/' | relative_url }})
+- [고백 대행 응원단]({{ '/blog/2026/12/24/cheerrhythm/' | relative_url }})
+- [커플 천국 물폭탄]({{ '/blog/2026/12/24/waterballoon/' | relative_url }})
 
 ---
 
@@ -44,17 +50,14 @@ image: "/blog/img/Mini_BrickBreaker.jpg"
 
 ### Night Before School
 
-A game where you bounce an eraser with a pencil to smash overdue homework.
+School starts tomorrow and a month of homework is still waiting. Bounce an eraser off your pencil and wipe it all out.
 
-- Touch to move the pencil and launch
-- A challenge with back-to-back bosses
+- Homework moves down each wave and throws wrong answers
+- Cramming time doubles your score
+- Send the eraser above the pile through a side gap
 
-#### Controls and tips
+Online, erase more in two minutes. Every 2,000 points adds a row to your rival's homework.
 
-Keep the eraser up with your pencil and smash homework. Use arrows and Space on PC, or touch on mobile.
-
-- Q fires the laser, M is the magnet, P pauses
-- Homework descends and attacks in later waves
-- Cram time doubles your score
+Play with a friend code, a random opponent or AI.
 
 [Play Night Before School](https://devparktools.github.io/Mini_BrickBreaker/)

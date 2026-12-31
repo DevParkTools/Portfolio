@@ -1,43 +1,48 @@
 ---
 title: "화장실 전 층 점검 중 - 웹 액션 게임 (Every Restroom Is Closed)"
 heading: "화장실 전 층 점검 중 (Every Restroom Is Closed)"
-description: "화장실이 급한 신입사원이 랜덤 스테이지를 돌파하며 영구 강화를 쌓는 2D 픽셀 로그라이크 플랫포머입니다. 별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다."
+description: "전 층 화장실이 점검 중인 건물을 돌파하는 로그라이크 액션 게임입니다. 회피 요령, 영구 강화, 120초 화장실 선착순 대결을 소개합니다."
 game: "화장실 전 층 점검 중"
 game_url: "https://devparktools.github.io/Mini_OvertimeDungeon/"
 genre: "액션"
 platform: "Web"
 image: "/blog/img/Mini_OvertimeDungeon.jpg"
+last_modified_at: 2026-12-31
 ---
 
-'화장실 전 층 점검 중'은 화장실이 급한 신입사원이 랜덤 스테이지를 돌파하며 영구 강화를 쌓는 2D 픽셀 로그라이크 플랫포머입니다.
+오늘따라 전 층 화장실이 동시에 점검에 들어갔습니다. '화장실 전 층 점검 중'은 급한 신입사원이 빈칸을 찾아 건물을 돌파하는 로그라이크 액션 게임입니다.
 
-![화장실 전 층 점검 중 액션 게임 화면]({{ '/blog/img/Mini_OvertimeDungeon.jpg' | relative_url }})
+![화장실 전 층 점검 중 게임 화면]({{ '/blog/img/Mini_OvertimeDungeon.jpg' | relative_url }})
 
-## 화장실 전 층 점검 중 주요 특징
+## 화장실 전 층 점검 중, 어떤 게임인가요
 
-- 베기와 구르기로 싸웁니다
-- 쓰러져도 강화는 남습니다
-- 키보드와 터치를 지원합니다
+줄 선 사람을 모두 보내야 다음 문이 열립니다. 새치기 좀비, 노크 중독자, 재촉 박쥐, 신문 든 팀장이 차례로 막아서고, 마지막 칸에는 부장님이 있습니다. 방을 넘길 때마다 '유산균 과다복용' 같은 강화를 하나씩 고릅니다.
 
-## 화장실 전 층 점검 중 플레이 방법
+- 쓰러져도 모은 용역비로 능력을 영구히 올립니다
+- 판마다 고르는 강화가 달라집니다
+- 맞기 직전에 돌진하면 완벽 회피가 됩니다
 
-별도 설치 없이 웹 브라우저에서 바로 실행할 수 있습니다. 장르는 액션입니다.
+## 조작법과 공략 팁
+
+A·D로 이동하고 Space 점프, J 공격, K 휴지, L 돌진, H 생수입니다. 모바일은 공격 버튼을 누르고 있으면 계속 공격합니다. 적이 번쩍이는 순간에 돌진하고, 세제 통 옆으로 적을 모아 한꺼번에 터뜨리면 수월합니다.
+
+## 온라인 대전
+
+같은 복도를 120초 동안 돌파해 줄 선 사람을 많이 보낸 쪽이 이깁니다. 500점마다 상대 앞에 새치기를 보냅니다.
+
+친구에게 코드를 보내 함께하거나 무작위 상대와 붙을 수 있고, 상대가 없으면 AI가 대신 나옵니다.
+
+## 바로 해 보기
+
+설치 없이 PC와 휴대폰 브라우저에서 바로 열립니다. 휴대폰에서는 화면 회전 버튼으로 세로와 가로를 바꿀 수 있습니다.
 
 [화장실 전 층 점검 중 바로 가기](https://devparktools.github.io/Mini_OvertimeDungeon/)
 
-## 화장실 전 층 점검 중 조작법과 공략 팁
-
-전 층이 점검 중인 건물에서 화장실을 찾는 액션 게임입니다. A·D로 이동하고 Space 점프, J 공격, L 회피, H 커피 회복입니다.
-
-- 모바일은 공격 버튼을 누르고 있으면 연속 공격합니다
-- 폭발 통은 공격해서 터뜨릴 수 있습니다
-- 체력이 낮으면 커피 버튼으로 회복합니다
-
 ## 함께 보면 좋은 게임
 
-- [빈자리 하나 남았다]({{ '/blog/2026/12/24/commutebrawl/' | relative_url }})
-- [바퀴벌레 나왔다]({{ '/blog/2026/12/24/rungun/' | relative_url }})
-- [때밀이 대포]({{ '/blog/2026/12/24/armcannon/' | relative_url }})
+- [법카가 땅에 묻혔다]({{ '/blog/2026/12/24/deepdelve/' | relative_url }})
+- [2차 가자는 부장님]({{ '/blog/2026/12/24/ragemaze/' | relative_url }})
+- [사원증 놓고 왔다]({{ '/blog/2026/12/24/nightshiftcastle/' | relative_url }})
 
 ---
 
@@ -45,18 +50,14 @@ image: "/blog/img/Mini_OvertimeDungeon.jpg"
 
 ### Every Restroom Is Closed
 
-A 2D pixel roguelike platformer where a new hire looks for a working restroom, clearing random stages and stack permanent upgrades.
+Every restroom in the building is closed for maintenance, all at once. Fight through the queue in this roguelike about a very urgent new hire.
 
-- Fight by slashing and rolling
-- Upgrades remain after you fall
-- Keyboard and touch are supported
+- Beat line-cutting zombies, nonstop knockers and the manager in the last stall
+- Pick an upgrade after each room and keep permanent ones
+- Dash just before a hit for a perfect dodge
 
-#### Controls and tips
+Online, clear the same hallway for 120 seconds. Every 500 points sends a line-cutter to your rival.
 
-Search a building where every restroom is closed. A and D move, Space jumps, J attacks, L dodges and H drinks coffee.
-
-- On mobile, hold attack for continuous hits
-- Attack explosive barrels to blow them up
-- Heal with coffee when low
+Play with a friend code, a random opponent or AI.
 
 [Play Every Restroom Is Closed](https://devparktools.github.io/Mini_OvertimeDungeon/)
